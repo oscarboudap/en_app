@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "topic": "string",
+    "text": "string",
+    "gap": {
+      "choices": "string[]",
+      "answer": "string"
+    }
+  },
+  "items": [
+    {
+      "id": "mc1",
+      "topic": "education",
+      "text": "The museum introduced evening opening hours, ______ has attracted many visitors who work during the day.",
+      "gap": {
+        "choices": [
+          "which",
+          "what",
+          "who"
+        ],
+        "answer": "which"
+      }
+    },
+    {
+      "id": "mc2",
+      "topic": "technology",
+      "text": "It took us ages to get there because we got stuck ______ a traffic jam.",
+      "gap": {
+        "choices": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "in"
+      }
+    },
+    {
+      "id": "mc3",
+      "topic": "culture",
+      "text": "The report was concise; ______, it covered every major concern.",
+      "gap": {
+        "choices": [
+          "nevertheless",
+          "despite",
+          "whereas"
+        ],
+        "answer": "nevertheless"
+      }
+    },
+    {
+      "id": "mc4",
+      "topic": "society",
+      "text": "By the time the guests arrived, we ______ all the food.",
+      "gap": {
+        "choices": [
+          "had prepared",
+          "have prepared",
+          "were preparing"
+        ],
+        "answer": "had prepared"
+      }
+    },
+    {
+      "id": "mc5",
+      "topic": "work",
+      "text": "I would rather you ______ the issue with the manager directly.",
+      "gap": {
+        "choices": [
+          "discussed",
+          "will discuss",
+          "to discuss"
+        ],
+        "answer": "discussed"
+      }
+    },
+    {
+      "id": "mc6",
+      "topic": "education",
+      "text": "Not only ______ the deadline, but she also improved the final draft.",
+      "gap": {
+        "choices": [
+          "did she meet",
+          "she met",
+          "met she"
+        ],
+        "answer": "did she meet"
+      }
+    },
+    {
+      "id": "mc7",
+      "topic": "technology",
+      "text": "The proposal was rejected ______ its potential benefits.",
+      "gap": {
+        "choices": [
+          "despite",
+          "although",
+          "however"
+        ],
+        "answer": "despite"
+      }
+    },
+    {
+      "id": "mc8",
+      "topic": "culture",
+      "text": "There is little point ______ about a decision that cannot be changed.",
+      "gap": {
+        "choices": [
+          "worrying",
+          "to worry",
+          "worry"
+        ],
+        "answer": "worrying"
+      }
+    },
+    {
+      "id": "mc9",
+      "topic": "society",
+      "text": "The course provides students ______ practical experience.",
+      "gap": {
+        "choices": [
+          "with",
+          "for",
+          "of"
+        ],
+        "answer": "with"
+      }
+    },
+    {
+      "id": "mc10",
+      "topic": "work",
+      "text": "Had they checked the timetable, they ______ the last train.",
+      "gap": {
+        "choices": [
+          "would not have missed",
+          "will not miss",
+          "would not miss"
+        ],
+        "answer": "would not have missed"
+      }
+    },
+    {
+      "id": "mc11",
+      "topic": "education",
+      "text": "The new policy is intended to prevent costs ______ unnecessarily.",
+      "gap": {
+        "choices": [
+          "from rising",
+          "to rise",
+          "rise"
+        ],
+        "answer": "from rising"
+      }
+    },
+    {
+      "id": "mc12",
+      "topic": "technology",
+      "text": "Only after the meeting ______ how serious the problem was.",
+      "gap": {
+        "choices": [
+          "did I realise",
+          "I realised",
+          "I did realised"
+        ],
+        "answer": "did I realise"
+      }
+    },
+    {
+      "id": "mc13",
+      "topic": "culture",
+      "text": "She has been working here ______ she graduated.",
+      "gap": {
+        "choices": [
+          "since",
+          "for",
+          "during"
+        ],
+        "answer": "since"
+      }
+    },
+    {
+      "id": "mc14",
+      "topic": "society",
+      "text": "The lecturer recommended ______ the article before the seminar.",
+      "gap": {
+        "choices": [
+          "reading",
+          "to read",
+          "read"
+        ],
+        "answer": "reading"
+      }
+    },
+    {
+      "id": "mc15",
+      "topic": "work",
+      "text": "No sooner ______ the station than it began to pour with rain.",
+      "gap": {
+        "choices": [
+          "had we left",
+          "we had left",
+          "did we leave"
+        ],
+        "answer": "had we left"
+      }
+    },
+    {
+      "id": "mc16",
+      "topic": "education",
+      "text": "The company is looking for someone ______ experience matches the role.",
+      "gap": {
+        "choices": [
+          "whose",
+          "which",
+          "who"
+        ],
+        "answer": "whose"
+      }
+    },
+    {
+      "id": "mc17",
+      "topic": "technology",
+      "text": "He apologised ______ the inconvenience caused by the delay.",
+      "gap": {
+        "choices": [
+          "for",
+          "about",
+          "of"
+        ],
+        "answer": "for"
+      }
+    },
+    {
+      "id": "mc18",
+      "topic": "culture",
+      "text": "If I ______ about the change, I would have brought the correct documents.",
+      "gap": {
+        "choices": [
+          "had known",
+          "knew",
+          "would know"
+        ],
+        "answer": "had known"
+      }
+    },
+    {
+      "id": "mc19",
+      "topic": "society",
+      "text": "The concert was cancelled, ______ disappointed thousands of fans.",
+      "gap": {
+        "choices": [
+          "which",
+          "what",
+          "that"
+        ],
+        "answer": "which"
+      }
+    },
+    {
+      "id": "mc20",
+      "topic": "work",
+      "text": "Despite ______ exhausted, the team continued working.",
+      "gap": {
+        "choices": [
+          "being",
+          "be",
+          "was"
+        ],
+        "answer": "being"
+      }
+    }
+  ]
+}

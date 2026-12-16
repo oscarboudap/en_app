@@ -111,6 +111,10 @@ input.gap{display:inline-block;width:8ch;min-height:32px;padding:2px 6px;margin:
 input.gap.ok{background:var(--ok);color:var(--bg)}
 input.gap.bad{background:var(--bad);color:var(--bg)}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
+.heatmap{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;margin-top:12px}
+.heat{aspect-ratio:1;border:1px solid var(--mut);background:var(--bg)}
+.heat.h1{background:var(--r-s)}.heat.h2{background:var(--r-o)}.heat.h3{background:var(--acc)}
+.timer-readout{font:700 18px var(--f-m)}
 .spin{display:inline-block;width:14px;height:14px;border:3px solid var(--mut);border-top-color:var(--acc);border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:middle}
 @keyframes sp{to{transform:rotate(360deg)}}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:10px 16px;font:700 12px var(--f-m);z-index:50;max-width:90vw}

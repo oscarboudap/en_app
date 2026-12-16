@@ -1,5 +1,5 @@
 import { reviewItem, isDue } from './scheduler.js';
-import { loadState, saveState } from './storage.js';
+import { loadState, saveState, loadApiKey, saveApiKey } from './storage.js';
 import { normaliseAnswer } from './answer-checking.js';
 
 (function(){
@@ -72,228 +72,20 @@ function speak(text,rate){
 }
 
 /* ---------- content ---------- */
-var RAW={
-vocab:[
-["reluctant","adj","reacio/a","{friend} was reluctant to admit that {pet} had outsmarted him."],
-["thrive","v","prosperar; sentirse a gusto","{pet} thrives on chaos and cardboard boxes."],
-["overwhelmed","adj","abrumado/a","I felt overwhelmed by the 14 tabs I had open."],
-["hinder","v","obstaculizar","Slow wifi hinders my progress more than my grammar does."],
-["undermine","v","socavar, minar","Constant interruptions undermine your confidence."],
-["striking","adj","llamativo, sorprendente","There is a striking similarity between that riff and early Arctic Monkeys."],
-["cope with","phr v","sobrellevar, hacer frente a","How do you cope with Monday mornings and a cat on your face?"],
-["flaw","n","defecto, fallo","The plan has one fatal flaw: it relies on {friend} being on time."],
-["landmark","n/adj","hito; histórico","It was a landmark album for British indie rock."],
-["bear in mind","phr","tener en cuenta","Bear in mind that the final starts at nine."],
-["shrug off","phr v","restar importancia a","She shrugged off the criticism and kept playing."],
-["fierce","adj","feroz, intenso","The rivalry in our Sunday five-a-side league is fierce."],
-["stumble upon","phr v","encontrar por casualidad","I stumbled upon a brilliant band while looking for a phone charger."],
-["meaningful","adj","significativo","Make your practice meaningful, not just long."],
-["outcome","n","resultado","The outcome of the match surprised everyone, especially the goalkeeper."],
-["considerable","adj","considerable","It took a considerable amount of coffee to finish that report."],
-["rely on","phr v","depender de, confiar en","You can't rely on autocorrect to save you."],
-["gradually","adv","poco a poco","Gradually, my listening improved and the panic faded."],
-["insight","n","idea reveladora, perspectiva","The documentary gave me real insight into how films are edited."],
-["tackle","v","abordar, afrontar","Let's tackle the hardest exercise first."],
-["appeal","v/n","atraer; atractivo","Pineapple on pizza does not appeal to me."],
-["drawback","n","inconveniente","The only drawback is the six-hour flight."],
-["render","v","volver, dejar (+ adj)","The glitch rendered the app completely useless."],
-["prone to","adj","propenso/a a","I'm prone to losing my keys in my own flat."],
-["trivial","adj","trivial, insignificante","Don't argue over trivial things like who finishes the {food}."],
-["rigorous","adj","riguroso/a","The exam was rigorous but fair."],
-["mediocre","adj","mediocre","The sequel was mediocre at best."],
-["seamless","adj","fluido, sin fisuras","The band made a seamless transition between songs."],
-["pitfall","n","trampa, peligro","A common pitfall is translating word for word."],
-["endeavour","n","esfuerzo, empeño","Learning a language is a lifelong endeavour."],
-["compelling","adj","convincente; absorbente","A compelling plot kept me up until 3 a.m."],
-["plausible","adj","plausible","His excuse sounded plausible until {pet} knocked the proof off the shelf."],
-["notorious","adj","de mala fama","The stage was notorious for its terrible sound."],
-["scarce","adj","escaso/a","Good seats were scarce, so we stood."],
-["breakthrough","n","avance decisivo","Learning to think in English was my breakthrough."],
-["fluctuate","v","fluctuar","My motivation fluctuates with the weather."],
-["reckon","v","creer, suponer (coloq.)","I reckon {sis} will win the quiz tonight."],
-["sceptical","adj","escéptico/a","I'm sceptical about miracle diets and miracle apps."],
-["foster","v","fomentar","Good teachers foster curiosity."],
-["reinforce","v","reforzar","Songs reinforce vocabulary better than lists do."],
-["oblige","v","obligar","I felt obliged to laugh at his joke."],
-["spot","v","divisar, detectar","Can you spot the mistake in this sentence?"],
-["lenient","adj","indulgente","The referee was far too lenient."],
-["vague","adj","vago/a, impreciso/a","Her answer was vague, which is never a good sign."],
-["whereas","conj","mientras que","I love {food}, whereas {friend} prefers pasta."],
-["hardly ever","adv","casi nunca","{friend} hardly ever replies on time."],
-["hence","adv","por lo tanto","It was cheap, hence the huge queue."],
-["sneak","v","colarse, moverse a hurtadillas","{pet} sneaked into my suitcase again."],
-["flaky","adj","informal: poco fiable","{friend} is flaky: he cancels ten minutes before."],
-["hassle","n","molestia, lío","Parking was a real hassle."],
-["knackered","adj","UK, coloq.: hecho/a polvo","After the match I was absolutely knackered."],
-["grab","v","coger, agarrar","Let's grab a coffee before the gig."],
-["crave","v","ansiar, tener antojo de","I crave croquetas after midnight."],
-["skim","v","leer por encima","Skim the text first, then read it closely."],
-["stand out","phr v","destacar","Her voice really stands out on that track."],
-["give up","phr v","rendirse, dejarlo","Don't give up halfway through the chorus."],
-["put up with","phr v","aguantar, soportar","I can't put up with loud chewing during a film."],
-["come across","phr v","encontrarse con; parecer","He comes across as shy, but he is hilarious."],
-["turn out","phr v","resultar, acabar siendo","It turned out the file was empty."],
-["get away with","phr v","salirse con la suya","{pet} gets away with everything."]
-],
-reform:[
-{id:"r1",topic:"Passive",s:"The band cancelled the gig at the last minute.",i:"Turn it into the passive.",m:["The gig was cancelled by the band at the last minute.","The gig was cancelled at the last minute."],r:"Passive = be + past participle. The 'by' agent is optional when it is obvious or unimportant."},
-{id:"r2",topic:"Passive",s:"People say that {pet} hates Mondays.",i:"Start with '{pet}'.",m:["{pet} is said to hate Mondays."],r:"Personal passive with reporting verbs: subject + is said / thought / believed + to-infinitive."},
-{id:"r3",topic:"Conditionals",s:"If I had known the exam was today, I would have revised.",i:"Start with 'Had'.",m:["Had I known the exam was today, I would have revised."],r:"Third conditional can drop 'if' and invert: Had + subject + past participle."},
-{id:"r4",topic:"Conditionals",s:"If you don't send the file, I can't open it.",i:"Use 'unless'.",m:["Unless you send the file, I can't open it.","I can't open it unless you send the file."],r:"'Unless' means 'if ... not', so the verb after it stays positive."},
-{id:"r5",topic:"Inversion",s:"I had barely sat down when the fire alarm went off.",i:"Start with 'Barely'.",m:["Barely had I sat down when the fire alarm went off."],r:"Negative adverbials at the start trigger inversion: auxiliary before subject."},
-{id:"r6",topic:"Inversion",s:"You will rarely find a better {food} than my gran's.",i:"Start with 'Rarely'.",m:["Rarely will you find a better {food} than my gran's."],r:"Rarely / seldom / never at the start of a clause: auxiliary + subject + verb."},
-{id:"r7",topic:"Inversion",s:"I didn't realise until later that my phone was on silent.",i:"Start with 'Not until'.",m:["Not until later did I realise that my phone was on silent."],r:"'Not until' + time phrase, then auxiliary + subject. The auxiliary carries the tense."},
-{id:"r8",topic:"Reported speech",s:"\"I'll call you tomorrow,\" said {friend}.",i:"Report it, starting with '{friend} said'.",m:["{friend} said (that) he would call me the next day.","{friend} said (that) he would call me the following day."],r:"Backshift will → would, and shift the time words: tomorrow → the next / following day."},
-{id:"r9",topic:"Reported speech",s:"\"Why didn't you reply?\" she asked me.",i:"Report it, starting with 'She asked me'.",m:["She asked me why I hadn't replied.","She asked me why I had not replied."],r:"Reported questions use statement order (no do/did, no inversion) and backshift the tense."},
-{id:"r10",topic:"Relative clauses",s:"The singer is from Sheffield. I met her last year.",i:"Join them with a relative clause.",m:["The singer I met last year is from Sheffield.","The singer (whom) I met last year is from Sheffield.","The singer that I met last year is from Sheffield."],r:"A defining relative clause identifies the noun. The relative pronoun can be dropped when it is the object."},
-{id:"r11",topic:"Relative clauses",s:"My flatmate owns six guitars. He never plays any of them.",i:"Join them using 'none of which'.",m:["My flatmate owns six guitars, none of which he ever plays.","My flatmate owns six guitars, none of which he plays."],r:"Quantifier + of + which/whom introduces a non-defining clause, separated by a comma."},
-{id:"r12",topic:"Linkers",s:"The tickets were expensive. We went anyway.",i:"Use 'Despite'.",m:["Despite the tickets being expensive, we went anyway.","Despite the expensive tickets, we went anyway.","Despite the tickets being expensive, we went."],r:"Despite + noun phrase or -ing form (never a full clause with a finite verb)."},
-{id:"r13",topic:"Linkers",s:"He trained hard because he wanted to win the five-a-side final.",i:"Use 'so as to'.",m:["He trained hard so as to win the five-a-side final."],r:"'So as to' + base verb expresses purpose, and the subject of both parts must be the same."},
-{id:"r14",topic:"Wishes",s:"I regret not learning to drive earlier.",i:"Use 'I wish'.",m:["I wish I had learned to drive earlier.","I wish I had learnt to drive earlier."],r:"Wish + past perfect for regrets about the past."},
-{id:"r15",topic:"Wishes",s:"It's annoying that you always leave 14 tabs open.",i:"Use 'I wish'.",m:["I wish you wouldn't always leave 14 tabs open.","I wish you wouldn't leave 14 tabs open all the time."],r:"Wish + would for annoying habits or things we want someone to change."},
-{id:"r16",topic:"Causative",s:"A technician fixed my laptop yesterday.",i:"Use 'have'.",m:["I had my laptop fixed yesterday."],r:"Causative: have + object + past participle when someone else does the job for us."},
-{id:"r17",topic:"Cleft",s:"{friend}'s lateness annoys me most.",i:"Start with 'What'.",m:["What annoys me most is {friend}'s lateness."],r:"Wh-cleft: What + clause + be + focused element. It puts the emphasis at the end."},
-{id:"r18",topic:"Cleft",s:"I lost my keys, not my phone.",i:"Start with 'It was'.",m:["It was my keys that I lost, not my phone.","It was my keys I lost, not my phone."],r:"It-cleft: It + be + focused element + that-clause, good for contrast."},
-{id:"r19",topic:"Modals",s:"I'm sure he forgot the password.",i:"Use 'must'.",m:["He must have forgotten the password."],r:"Deduction about the past: must / can't / might + have + past participle."},
-{id:"r20",topic:"Modals",s:"Perhaps the train was delayed.",i:"Use 'might'.",m:["The train might have been delayed."],r:"Possibility about the past: might + have + past participle. A passive adds 'been'."},
-{id:"r21",topic:"Participles",s:"As I was walking home, I realised I had forgotten my keys.",i:"Use an -ing clause.",m:["Walking home, I realised I had forgotten my keys.","Walking home, I realised I'd forgotten my keys."],r:"A participle clause replaces the 'as' clause when both actions share the same subject."},
-{id:"r22",topic:"Comparisons",s:"The sequel isn't as good as the original.",i:"Use 'than'.",m:["The original is better than the sequel."],r:"Not as + adj + as can be flipped: swap the subjects and use the comparative + than."}
-],
-wo:[
-{id:"w1",rule:"Frequency adverbs",es:"Siempre llego tarde los lunes.",a:["I always arrive late on Mondays","On Mondays I always arrive late"]},
-{id:"w2",rule:"Indirect questions",es:"¿Sabes a qué hora empieza el concierto?",a:["Do you know what time the concert starts"]},
-{id:"w3",rule:"Inversion",es:"No solo es listo, sino también amable.",a:["Not only is he clever but he is also kind","Not only is he clever but also kind"]},
-{id:"w4",rule:"Inversion",es:"Apenas había llegado cuando empezó a llover.",a:["Hardly had I arrived when it started to rain","Barely had I arrived when it started to rain"]},
-{id:"w5",rule:"Reported speech",es:"Ella me dijo que no sabía dónde estaba mi gato.",a:["She told me she didn't know where my cat was","She told me that she didn't know where my cat was"]},
-{id:"w6",rule:"Phrasal verbs",es:"Apaga la luz, por favor.",a:["Turn off the light please","Turn the light off please","Please turn off the light","Please turn the light off"]},
-{id:"w7",rule:"Adjective order",es:"Mi hermana tiene un precioso coche antiguo rojo.",a:["My sister has a lovely old red car"]},
-{id:"w8",rule:"So / neither",es:"Yo tampoco he visto esa serie.",a:["Neither have I seen that series","I haven't seen that series either","I have not seen that series either"]},
-{id:"w9",rule:"Enough / too",es:"No es lo bastante grande para todos.",a:["It isn't big enough for everyone","It is not big enough for everyone"]},
-{id:"w10",rule:"Cleft sentences",es:"Lo que me molesta es su impuntualidad.",a:["What annoys me is his lateness","What annoys me is his unpunctuality"]},
-{id:"w11",rule:"Inversion",es:"Nunca había oído una canción tan buena.",a:["Never had I heard such a good song","I had never heard such a good song"]},
-{id:"w12",rule:"Conditionals",es:"Si hubiera sabido la verdad, te lo habría dicho.",a:["If I had known the truth I would have told you","Had I known the truth I would have told you","I would have told you if I had known the truth"]},
-{id:"w13",rule:"Causative",es:"Hizo que le arreglaran el portátil.",a:["He had his laptop fixed","He got his laptop fixed"]},
-{id:"w14",rule:"Prepositions",es:"¿A quién le diste el regalo?",a:["Who did you give the present to","To whom did you give the present"]},
-{id:"w15",rule:"Frequency adverbs",es:"{pet} siempre duerme sobre el teclado.",a:["{pet} always sleeps on the keyboard","{pet} sleeps on the keyboard all the time"]},
-{id:"w16",rule:"Comparatives",es:"Cuanto más practico, mejor hablo.",a:["The more I practise the better I speak","The more I practice the better I speak"]}
-],
-dict:[
-"{pet} knocked my coffee off the desk and then looked at me as if I had done it.",
-"Had I known the final would be so close, I would have left the office earlier.",
-"Not only did {friend} arrive late, but he also forgot the tickets.",
-"Despite the rain, the five-a-side match went ahead on Sunday morning.",
-"I reckon the new Charli xcx single is going to be everywhere by Friday.",
-"She has been learning the guitar for three months, and she is already playing better than I ever could.",
-"It turned out that the file had been sitting in my downloads folder all along.",
-"What I can't put up with is people who chew loudly during a film.",
-"Whereas my sister prefers subtitles, I would rather hear the original voices.",
-"If it weren't for my phone alarm, I would never wake up before noon.",
-"The more I listen to British accents, the less I panic when people speak fast.",
-"We were about to give up when the waiter finally brought the croquetas."
-],
-colloq:[
-["gonna","going to","voy a / vas a…","I'm gonna learn this song by Friday."],
-["wanna","want to","querer","Do you wanna grab a coffee?"],
-["gotta","have got to","tener que","I gotta go, the match starts at nine."],
-["dunno","I don't know","ni idea","Dunno, ask {friend}."],
-["lemme","let me","déjame","Lemme check my calendar."],
-["gimme","give me","dame","Gimme five minutes."],
-["kinda","kind of","algo así, un poco","It's kinda annoying, to be honest."],
-["'cause","because","porque","I stayed in 'cause it was pouring."],
-["ain't","isn't / haven't / am not","no (muy coloquial)","That ain't right."],
-["innit","isn't it","¿verdad? (UK)","Cold today, innit?"],
-["y'know","you know","¿sabes? / o sea","It's, y'know, complicated."],
-["shoulda","should have","debería haber","I shoulda called you."],
-["d'you","do you","¿tú…?","D'you fancy a pizza?"],
-["whatcha","what are you","¿qué estás…?","Whatcha doing tonight?"],
-["mate","friend","colega (UK)","Cheers, mate."],
-["cuppa","cup of tea","una taza de té","Fancy a cuppa?"],
-["proper","really (UK)","muy, de verdad","That gig was proper good."],
-["knackered","exhausted","hecho polvo","I'm absolutely knackered."],
-["sorted","solved, arranged","arreglado, listo","Tickets? Sorted."],
-["cheers","thanks","gracias; también 'salud'","Cheers for the lift!"]
-],
-gram:[
-{id:"g1",title:"Basic order: S + V + O + manner, place, time",blocks:[
- [["{friend}","s"],["plays","v"],["the guitar","o"],["badly","a","manner"],["in the kitchen","a","place"],["every night","a","time"]],
- [["We","s"],["watched","v"],["the final","o"],["quietly","a","manner"],["at home","a","place"],["last night","a","time"]]],
- trick:"Manner, then Place, then Time. Say M-P-T and the order sticks. Short before long."},
-{id:"g2",title:"Frequency adverbs go in the middle",blocks:[
- [["She","s"],["always","a","frequency"],["forgets","v"],["her charger","o"]],
- [["She","s"],["has","aux"],["never","a","frequency"],["been","v"],["late","o"]]],
- trick:"Before the main verb, but after am / is / are and after the first auxiliary."},
-{id:"g3",title:"Questions: auxiliary before the subject",blocks:[
- [["What","q"],["did","aux"],["{friend}","s"],["break","v"]],
- [["Who","q"],["broke","v"],["the speaker","o"]],
- [["Have","aux"],["you","s"],["finished","v"],["the exercise","o"]]],
- trick:"Question word, auxiliary, subject, verb. If the question word IS the subject (Who broke it?), there is no auxiliary."},
-{id:"g4",title:"Indirect questions go back to statement order",blocks:[
- [["Do you know","sub"],["what time","q"],["the concert","s"],["starts","v"]],
- [["I wonder","sub"],["where","q"],["{pet}","s"],["is hiding","v"]]],
- trick:"After 'Do you know…' or 'I wonder…', drop do/does/did and don't invert. Treat it as a normal sentence."},
-{id:"g5",title:"Negation: one negative per clause",blocks:[
- [["I","s"],["haven't","neg"],["seen","v"],["anything","o"],["like it","a"]],
- [["I","s"],["have","aux"],["seen","v"],["nothing","neg"],["like it","a"]]],
- trick:"Pick one: 'I haven't seen anything' or 'I have seen nothing'. Never both ('I haven't seen nothing')."},
-{id:"g6",title:"Subordinate clauses keep S + V inside",blocks:[
- [["Although it was raining","sub","concession clause"],["we","s"],["played","v"],["the match","o"],["because it mattered","sub","reason clause"]]],
- trick:"Inside the clause, order stays Subject + Verb. If the clause comes first, put a comma after it."},
-{id:"g7",title:"C1: negative openers invert",blocks:[
- [["Never","neg"],["have","aux"],["I","s"],["heard","v"],["such a good song","o"]],
- [["Not only","neg"],["did","aux"],["{friend}","s"],["arrive","v"],["late","a","time"],["but he also forgot the tickets","sub","second clause"]]],
- trick:"Negative or restrictive word first? Treat the sentence like a question: auxiliary, then subject."}
-],
-roles:{s:"subject",v:"verb",o:"object",a:"adverbial",q:"question word",aux:"auxiliary",sub:"clause / link",neg:"negative"},
-idioms:[
-["spill the beans","derramar las judías","contar un secreto","{friend} spilled the beans about the surprise party."],
-["break the ice","romper el hielo","relajar el ambiente inicial","{pet} was the perfect way to break the ice."],
-["a piece of cake","un trozo de tarta","pan comido","The exam was a piece of cake."],
-["under the weather","bajo el tiempo","pachucho, malo","I'm a bit under the weather today."],
-["hit the nail on the head","dar en la cabeza del clavo","dar en el clavo","You hit the nail on the head with that diagnosis."],
-["once in a blue moon","una vez en una luna azul","de uvas a peras","{friend} replies once in a blue moon."],
-["cost an arm and a leg","costar un brazo y una pierna","costar un ojo de la cara","The tickets cost an arm and a leg."],
-["let the cat out of the bag","soltar al gato de la bolsa","irse de la lengua","Who let the cat out of the bag?"],
-["bite the bullet","morder la bala","armarse de valor y hacerlo","I had to bite the bullet and call the dentist."],
-["the ball is in your court","la pelota está en tu pista","te toca decidir a ti","I've made my offer, so the ball is in your court."],
-["kill two birds with one stone","matar dos pájaros de una piedra","matar dos pájaros de un tiro","Cycling to work kills two birds with one stone."],
-["beat around the bush","golpear alrededor del arbusto","andarse por las ramas","Stop beating around the bush and tell me."],
-["call it a day","llamarlo un día","dejarlo por hoy","We're knackered, so let's call it a day."],
-["on the fence","en la valla","indeciso/a","I'm still on the fence about going."],
-["a blessing in disguise","una bendición disfrazada","mal que por bien venga","Missing that train was a blessing in disguise."],
-["burn the midnight oil","quemar el aceite de medianoche","trasnochar trabajando","I burned the midnight oil to finish the report."],
-["cut corners","cortar esquinas","hacer algo a medias para ahorrar esfuerzo","Never cut corners on safety."],
-["get cold feet","tener los pies fríos","echarse atrás por miedo","He got cold feet the night before the gig."],
-["go the extra mile","ir la milla extra","esforzarse más de lo esperado","{sis} always goes the extra mile for her friends."],
-["hit the sack","golpear el saco","irse a dormir","I'm going to hit the sack."],
-["jump on the bandwagon","saltar al carro de la banda","subirse al carro (de lo que está de moda)","Everyone jumped on the bandwagon after the viral video."],
-["miss the boat","perder el barco","perder la oportunidad","If you don't book now, you'll miss the boat."],
-["on the ball","en la pelota","espabilado/a, atento/a","The new intern is really on the ball."],
-["pull someone's leg","tirar de la pierna a alguien","tomarle el pelo a alguien","Are you serious or are you pulling my leg?"],
-["see eye to eye","ver ojo a ojo","estar de acuerdo","{friend} and I don't always see eye to eye."],
-["speak of the devil","hablando del diablo","hablando del rey de Roma","Speak of the devil, here comes {friend}, late as usual."],
-["the last straw","la última paja","la gota que colma el vaso","When {pet} ate my charger, that was the last straw."],
-["throw in the towel","tirar la toalla","rendirse","Don't throw in the towel yet."],
-["wrap your head around","envolver tu cabeza alrededor de","llegar a entender algo complicado","I can't wrap my head around this tense."],
-["back to square one","de vuelta a la casilla uno","volver a empezar","The file got deleted, so it's back to square one."]
-],
-artists:[
-{n:"Arctic Monkeys",why:"Indie rock from Sheffield. Great for fast delivery, northern English accent and sharp everyday vocabulary."},
-{n:"Justin Bieber",why:"Pop with very clear diction. Good for phrasal verbs, contractions and everyday phrases."},
-{n:"Charli xcx",why:"UK pop and club music. Great for slang, attitude and rhythm that speeds up and slows down."}
-]
-};
+var RAW={};
 var D=null,P=null;
 function build(){
   var j=JSON.stringify(RAW).replace(/\{(pet|friend|sis|food)\}/g,function(m,k){return JSON.stringify(String(P[k]||'')).slice(1,-1)});
   D=JSON.parse(j);
 }
 async function loadContent(){
-  var files=['vocab','transformations','word-order','dictations','grammar-lessons','idioms'];
-  var banks=await Promise.all(files.map(async function(name){
+  var files=['vocab','transformations','word-order','dictations','grammar-lessons','idioms','cloze','multiple-choice-cloze','word-formation','collocations','phrasal-verbs','listening-texts','writing-prompts','curriculum'];
+  var results=await Promise.all([Promise.all(files.map(async function(name){
     var response=await fetch('data/'+name+'.json');
     if(!response.ok)throw new Error('No se pudo cargar el banco: '+name);
-    return response.json();
-  }));
+    var bank=await response.json();if(!Array.isArray(bank.items)||bank.items.length<20)throw new Error('El banco '+name+' no cumple el formato esperado');return bank;
+  })),fetch('data/support.json').then(function(response){if(!response.ok)throw new Error('No se pudo cargar el banco complementario');return response.json()})]);
+  var banks=results[0],support=results[1];
   var data={};files.forEach(function(name,index){data[name]=banks[index].items});
   RAW.vocab=data.vocab.map(function(x){return [x.term,x.pos,x.translation,x.example]});
   RAW.reform=data.transformations;
@@ -301,18 +93,19 @@ async function loadContent(){
   RAW.dict=data.dictations.map(function(x){return x.text});
   RAW.gram=data['grammar-lessons'];
   RAW.idioms=data.idioms.map(function(x){return [x.phrase,x.literal,x.meaning,x.example]});
+  RAW.roles=support.roles;RAW.colloq=support.colloquial;RAW.artists=support.artists;
+  RAW.banks=data;RAW.curriculum=data.curriculum;
 }
 
 /* ---------- state ---------- */
 var LS='english-setlist-v1';
-function defState(){return {v:1,upd:0,profile:{pet:'Kernel',friend:'Dani',sis:'Laia',food:'tortilla'},goal:100,days:{},cards:{},words:[],errors:[],extraEx:[],extraWO:[],woOk:{},songs:[],idiomsAdded:[],artists:[],exDone:{}}}
+function defState(){return {v:2,upd:0,startDate:todayStr(),profile:{pet:'Kernel',friend:'Dani',sis:'Laia',food:'tortilla'},goal:100,days:{},cards:{},errors:[],extraEx:[],extraWO:[],woOk:{},songs:[],idiomsAdded:[],artists:[],exDone:{},sessionPlans:{},lastBackup:0,lessonIndex:0}}
 var S=defState();
-try{var raw=localStorage.getItem(LS);if(raw){S=Object.assign(defState(),JSON.parse(raw))}}catch(e){}
-P=S.profile;build();
-var db=null,uid=null,sample=null,saveT=null,dirty=false,saving=false,where='navegador';
-var ui={tab:'today',rx:0,rf:'All',rv:['','',''],rres:null,vmode:'cards',vq:[],vi:0,flip:false,vsearch:'',wres:null,di:0,dres:null,wi:0,wf:'All',wbuilt:[],wpool:[],wres2:null,song:null,sres:{},gq:null,gi:0,gstate:null,isearch:''};
+try{var raw=localStorage.getItem(LS);if(raw){S=Object.assign(defState(),JSON.parse(raw))}}catch(e){console.error('Could not read legacy localStorage progress.',e)}
+var db=null,uid=null,sample=null,saveT=null,dirty=false,saving=false,where='navegador',apiKey='',timerHandle=null,timerRemaining=0;
+var ui={tab:'today',rx:0,rf:'All',rv:['','',''],rres:null,vmode:'cards',vq:[],vi:0,flip:false,vsearch:'',wres:null,di:0,dres:null,wi:0,wf:'All',wbuilt:[],wpool:[],wres2:null,song:null,sres:{},gq:null,gi:0,gstate:null,isearch:'',examIndex:0,examCurrent:null,li:0,showListen:false};
 
-function day(){var t=todayStr();if(!S.days[t])S.days[t]={p:0,reform:0,cards:0,dict:0,order:0,extra:0};return S.days[t]}
+function day(){var t=todayStr();if(!S.days[t])S.days[t]={p:0,reform:0,cards:0,dict:0,order:0,extra:0,seconds:0,attempts:{},correct:{},topicAttempts:{},topicCorrect:{}};if(!S.days[t].seconds)S.days[t].seconds=0;if(!S.days[t].attempts)S.days[t].attempts={};if(!S.days[t].correct)S.days[t].correct={};if(!S.days[t].topicAttempts)S.days[t].topicAttempts={};if(!S.days[t].topicCorrect)S.days[t].topicCorrect={};return S.days[t]}
 function save(){S.upd=Date.now();saveState(S,LS);dirty=true;clearTimeout(saveT);saveT=setTimeout(flush,1500)}
 function setStatus(){
   var el=$('#saveState');
@@ -325,21 +118,29 @@ async function flush(){
   saving=false;setStatus();
   if(dirty){saveT=setTimeout(flush,1500)}
 }
-function award(kind,pts){var d=day();d.p+=pts;if(kind)d[kind]=(d[kind]||0)+1;save();header()}
-function recErr(type,q,yours,right){S.errors.push({d:todayStr(),t:type,q:q,y:yours,r:right});if(S.errors.length>40)S.errors=S.errors.slice(-40);save()}
+function award(kind,pts,correctCount,totalAttempts){var d=day();d.p+=pts;if(kind){d[kind]=(d[kind]||0)+1;d.attempts[kind]=(d.attempts[kind]||0)+(totalAttempts||1);d.correct[kind]=(d.correct[kind]||0)+(typeof correctCount==='number'?correctCount:(pts>0?1:0))}save();header()}
+function recErr(type,q,yours,right){var err={id:'err'+Date.now()+Math.random().toString(36).slice(2,6),d:todayStr(),t:type,q:q,y:yours,r:right};S.errors.push(err);S.cards['error:'+err.id]=reviewItem({},1);if(S.errors.length>500)S.errors=S.errors.slice(-500);save()}
 function calcStreak(){
   var t=todayStr(),n=0,d=t;
-  if(!(S.days[t]&&S.days[t].p>0))d=addDays(t,-1);
-  while(S.days[d]&&S.days[d].p>0){n++;d=addDays(d,-1)}
+  function studied(date){var stats=S.days[date];return !!(stats&&(stats.p>0||(stats.seconds||0)>0))}
+  if(!studied(t))d=addDays(t,-1);
+  while(studied(d)){n++;d=addDays(d,-1)}
   return n;
 }
 function header(){
-  $('#hStreak').textContent=calcStreak()+(calcStreak()===1?' day':' days');
+  $('#hStreak').textContent=calcStreak()+(calcStreak()===1?' día':' días');
   $('#hPts').textContent=day().p+'/'+S.goal;
 }
 
 /* ---------- Claude ---------- */
 async function claudeJSON(prompt){
+  if(apiKey){
+    if(!navigator.onLine)throw new Error('offline');
+    var response=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:'claude-3-5-haiku-latest',max_tokens:1200,messages:[{role:'user',content:TEACHER+prompt}]})});
+    if(!response.ok)throw new Error('Anthropic API error ('+response.status+')');
+    var payload=await response.json(),text=(payload.content||[]).filter(function(x){return x.type==='text'}).map(function(x){return x.text}).join('');
+    var json=text.match(/\{[\s\S]*\}|\[[\s\S]*\]/);if(!json)throw new Error('AI response was not valid JSON');return JSON.parse(json[0]);
+  }
   if(!sample)throw new Error('nosample');
   var r=await sample(prompt,{cache:false});
   var t=(r&&r.text)||'';
@@ -355,7 +156,7 @@ function go(t){
   ui.tab=t;
   $$('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});
   $$('.pane').forEach(function(p){p.classList.toggle('on',p.id==='p-'+t)});
-  var f={today:rToday,reform:rReform,vocab:rVocab,ear:rEar,songs:rSongs,gram:rGram,order:rOrder}[t];
+  var f={today:rToday,reform:rReform,vocab:rVocab,ear:rEar,songs:rSongs,gram:rGram,order:rOrder,stats:rStats,speak:rSpeak,settings:rSettings}[t];
   f();window.scrollTo(0,0);
 }
 
@@ -385,6 +186,7 @@ function rToday(){
   var errs=S.errors.slice(-6).reverse();
   var h='<div class="stack">';
   h+='<div class="hero"><p class="mono" style="color:var(--hi)">Hoy · '+new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})+'</p><h2 style="margin-top:6px">'+esc(g)+'</h2></div>';
+  h+=sessionPlanHtml();
   h+='<div class="grid2"><div class="card"><p class="mono mut">Racha</p><div class="big">'+calcStreak()+'</div><p class="mut">días seguidos con puntos</p></div>';
   h+='<div class="card row" style="flex-wrap:nowrap"><svg width="120" height="120" viewBox="0 0 120 120" aria-label="Progreso diario"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--soft)" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--acc)" stroke-width="12" stroke-dasharray="'+C+'" stroke-dashoffset="'+(C*(1-pct))+'" transform="rotate(-90 60 60)"/><text x="60" y="66" text-anchor="middle" font-size="22" font-weight="700">'+d.p+'</text></svg><div><p class="mono mut">Objetivo diario</p><p><b>'+d.p+'</b> de '+S.goal+' puntos</p><p class="mut">'+(pct>=1?'Objetivo cumplido.':'Te faltan '+(S.goal-d.p)+'.')+'</p></div></div></div>';
   h+='<div class="card"><h3>Tu semana</h3>'+weekSvg()+'</div>';
@@ -393,14 +195,107 @@ function rToday(){
   h+='</div></div>';
   h+='<div class="card"><h3>Errores recientes</h3><div style="margin-top:8px">';
   if(!errs.length)h+='<p class="mut">Aún no hay errores. Ya llegarán, y de ellos se aprende.</p>';
-  errs.forEach(function(e){h+='<div class="err"><span class="pill">'+esc(e.t)+'</span> <span class="mut">'+esc(e.q||'')+'</span><br>'+(e.y?'<span class="del">'+esc(e.y)+'</span> → ':'')+'<span class="good">'+esc(e.r)+'</span></div>'});
+  errs.forEach(function(e){var due=isDue(S.cards['error:'+e.id]);h+='<div class="err"><span class="pill">'+esc(e.t)+'</span> <span class="mut">'+esc(e.q||'')+'</span><br>'+(e.y?'<span class="del">'+esc(e.y)+'</span> → ':'')+'<span class="good">'+esc(e.r)+'</span>'+(due?'<div class="row"><button class="btn sm" data-act="gradeError" data-id="'+esc(e.id)+'" data-q="2">Aún no</button><button class="btn sm pri" data-act="gradeError" data-id="'+esc(e.id)+'" data-q="4">Lo recuerdo</button></div>':'<span class="mono mut"> · próxima revisión '+esc(S.cards['error:'+e.id].dueDate||'')+'</span>')+'</div>'});
   h+='</div></div>';
   h+='<div class="card"><h3>Tu perfil (para los ejemplos)</h3><p class="mut" style="margin:6px 0 12px">Estos nombres aparecen en frases, dictados y tarjetas. Cámbialos cuando quieras.</p><div class="grid2">'+
    [['pet','Mascota'],['friend','Amigo/a o compañero/a con manías'],['sis','Familiar o pareja'],['food','Comida favorita']].map(function(f){return '<div><label class="lab" for="pf-'+f[0]+'">'+f[1]+'</label><input id="pf-'+f[0]+'" value="'+esc(P[f[0]])+'"></div>'}).join('')+
    '<div><label class="lab" for="pf-goal">Objetivo diario (puntos)</label><input id="pf-goal" type="number" min="20" max="500" value="'+S.goal+'"></div></div><div class="row" style="margin-top:12px"><button class="btn pri" data-act="saveProfile">Guardar perfil</button></div></div>';
   h+='<div class="card"><h3>Copia de seguridad</h3><p class="mut" style="margin:6px 0 12px">Tu progreso vive solo en este dispositivo. Descarga una copia de vez en cuando, o restáurala en otro móvil.</p><div class="row"><button class="btn" data-act="export">Descargar copia</button><button class="btn" data-act="import">Restaurar copia</button><input id="impf" type="file" accept="application/json,.json" hidden></div></div>';
+  var backupAge=S.lastBackup?Math.floor((Date.now()-S.lastBackup)/86400000):99;
+  if(backupAge>=7)h+='<div class="card note warn"><b>Recordatorio de copia</b><p>Han pasado '+(S.lastBackup?backupAge:'más de 7')+' días desde la última copia. Descárgala para proteger tu progreso.</p></div>';
   h+='</div>';
   $('#p-today').innerHTML=h;
+}
+
+function getPlan(){
+  if(S.sessionPlans[todayStr()]){
+    var existing=S.sessionPlans[todayStr()],types=[['Key word transformations','transformations'],['Open cloze','cloze'],['Word formation','word-formation'],['Multiple-choice cloze','multiple-choice-cloze']];
+    existing.forEach(function(b){var index=parseInt((b.id||'').replace('exam',''),10)-1;if(index>=0&&index<4){b.kind=types[index][1];b.title=types[index][0]}});
+    return existing;
+  }
+  var errors={};S.errors.forEach(function(e){errors[e.t]=(errors[e.t]||0)+1});
+  var weak=Object.keys(errors).sort(function(a,b){return errors[b]-errors[a]})[0]||'Inversion';
+  var monthIndex=Math.min(35,Math.floor((Date.now()-new Date((S.startDate||todayStr())+'T12:00:00'))/2592000000));
+  var lesson=RAW.curriculum&&RAW.curriculum.items?RAW.curriculum.items[monthIndex]:null;S.lessonIndex=monthIndex;
+  var ex=[['Key word transformations','transformations'],['Open cloze','cloze'],['Word formation','word-formation'],['Multiple-choice cloze','multiple-choice-cloze']];
+  var plan=[
+    {id:'review',title:'Repaso SRS',minutes:10,tab:'vocab',done:false},
+    {id:'grammar',title:'Gramática: '+(weakLabel&&weakLabel.indexOf('grammar')===0?weak.replace(/^grammar\s*·\s*/i,''):lesson?lesson.grammar:weak),minutes:15,tab:'gram',done:false},
+    {id:'exam1',title:ex[0][0],kind:ex[0][1],minutes:4,tab:'reform',done:false},
+    {id:'exam2',title:ex[1][0],kind:ex[1][1],minutes:4,tab:'reform',done:false},
+    {id:'exam3',title:ex[2][0],kind:ex[2][1],minutes:4,tab:'reform',done:false},
+    {id:'exam4',title:ex[3][0],kind:ex[3][1],minutes:3,tab:'reform',done:false},
+    {id:'listening',title:'Listening y dictado',minutes:10,tab:'ear',done:false},
+    {id:'writing',title:'Writing / reformulation',minutes:10,tab:'reform',done:false}
+  ];
+  var weakLabel=weak.toLowerCase();
+  if(weakLabel.indexOf('dict')>=0||weakLabel.indexOf('listening')>=0){plan[6].minutes=15;plan[2].minutes=3;plan[3].minutes=3;plan[4].minutes=3;plan[5].minutes=2;plan[1].minutes=14}
+  else if(weakLabel.indexOf('grammar')>=0||D.gram.some(function(g){return norm(g.title)===norm(weak)})){plan[1].minutes=20;plan[2].minutes=3;plan[3].minutes=3;plan[4].minutes=3;plan[5].minutes=2;plan[6].minutes=9}
+  else if(weakLabel.indexOf('writing')>=0||weakLabel.indexOf('reform')>=0){plan[7].minutes=15;plan[2].minutes=3;plan[3].minutes=3;plan[4].minutes=3;plan[5].minutes=2;plan[1].minutes=14}
+  else if(weakLabel.indexOf('cloze')>=0||weakLabel.indexOf('word-formation')>=0||weakLabel.indexOf('transformation')>=0||weakLabel.indexOf('exam')>=0){plan[1].minutes=13;plan[2].minutes=6;plan[3].minutes=5;plan[4].minutes=5;plan[5].minutes=4;plan[6].minutes=9;plan[7].minutes=8}
+  S.sessionPlans[todayStr()]=plan;save();return plan;
+}
+function sessionPlanHtml(){
+  var plan=getPlan(),total=plan.reduce(function(n,b){return n+b.minutes},0),done=plan.filter(function(b){return b.done}).length;
+  var h='<div class="card"><div class="row" style="justify-content:space-between"><h3>Tu setlist de 60 minutos</h3><span class="pill">'+done+'/'+plan.length+' bloques</span></div><p class="mut">Plan de hoy · '+total+' min · los temas débiles se priorizan según tu historial de errores.</p>';
+  plan.forEach(function(b,i){var nav=b.kind?'<button class="btn sm" data-act="examBlock" data-i="'+i+'">Ir</button>':'<button class="btn sm" data-act="tab" data-t="'+b.tab+'">Ir</button>';h+='<div class="task'+(b.done?' done':'')+'"><span class="box">'+(b.done?'✓':'')+'</span><span class="tl"><b>'+esc(b.title)+'</b><br><span class="mut">'+b.minutes+' min · <span id="remain-'+i+'">'+(ui.timerIndex===i?formatTime(timerRemaining):'temporizador listo')+'</span></span></span>'+nav+'<button class="btn sm '+(ui.timerIndex===i?'on':'')+'" data-act="timer" data-i="'+i+'">'+(ui.timerIndex===i?'Pausar':'Empezar')+'</button><button class="btn sm" data-act="moveBlock" data-i="'+i+'" data-d="-1" aria-label="Mover arriba">↑</button><button class="btn sm" data-act="moveBlock" data-i="'+i+'" data-d="1" aria-label="Mover abajo">↓</button><button class="btn sm" data-act="skipBlock" data-i="'+i+'">Omitir</button></div>'});
+  return h+'<p class="mono" style="margin-top:8px">Tiempo estudiado hoy: <span id="studiedToday">'+Math.floor((day().seconds||0)/60)+'</span> min</p></div>';
+}
+function formatTime(seconds){return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')}
+function toggleTimer(index){
+  if(timerHandle){clearInterval(timerHandle);timerHandle=null;if(ui.timerIndex===index){save();rToday();return}}
+  var block=getPlan()[index];if(!block||block.done)return;
+  var same=ui.timerIndex===index;
+  ui.timerIndex=index;ui.timerBlockId=block.id;if(!same||!timerRemaining)timerRemaining=block.minutes*60;
+  timerHandle=setInterval(function(){
+    timerRemaining=Math.max(0,timerRemaining-1);day().seconds=(day().seconds||0)+1;
+    var currentPlan=getPlan(),currentIndex=currentPlan.findIndex(function(x){return x.id===ui.timerBlockId});
+    ui.timerIndex=currentIndex;
+    var el=$('#remain-'+currentIndex);if(el)el.textContent=formatTime(timerRemaining);
+    var studied=$('#studiedToday');if(studied)studied.textContent=Math.floor(day().seconds/60);
+    if(day().seconds%15===0)save();
+    if(timerRemaining===0){clearInterval(timerHandle);timerHandle=null;if(currentIndex>=0)currentPlan[currentIndex].done=true;ui.timerIndex=null;ui.timerBlockId=null;save();rToday();toast('Bloque completado. Buen trabajo.')}
+  },1000);
+  rToday();
+}
+function rStats(){
+  var h='<div class="stack"><div><p class="mono mut">Track 8</p><h2>Estadísticas</h2></div>';
+  var sec=0;Object.keys(S.days).forEach(function(k){sec+=S.days[k].seconds||0});
+  h+='<div class="grid2"><div class="card"><p class="mono mut">Racha</p><div class="big">'+calcStreak()+'</div><p>días</p></div><div class="card"><p class="mono mut">Tiempo total</p><div class="big">'+Math.floor(sec/60)+'</div><p>minutos estudiados</p></div></div>';
+  var weekly=0;for(var wi=0;wi<7;wi++){var wd=S.days[addDays(todayStr(),-wi)];weekly+=wd?wd.seconds||0:0}
+  h+='<div class="card"><h3>Tiempo de estudio</h3><p>Últimos 7 días: <b>'+Math.floor(weekly/60)+' min</b></p><div class="wlist">';
+  for(var wdix=6;wdix>=0;wdix--){var dateKey=addDays(todayStr(),-wdix),daily=S.days[dateKey];h+='<div class="wi"><b>'+new Date(dateKey+'T12:00:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric'})+'</b><span class="t">'+Math.floor((daily?daily.seconds||0:0)/60)+' min</span></div>'}
+  h+='</div></div>';
+  h+='<div class="card"><h3>Precisión por habilidad</h3><div class="wlist">';
+  var skills=['reform','cards','dict','order','extra','exam'];
+  var skillLabels={reform:'Transformaciones',cards:'Vocabulario',dict:'Dictado',order:'Orden de palabras',extra:'Práctica adicional',exam:'Ejercicios de examen'};
+  skills.forEach(function(k){var n=0,c=0;Object.keys(S.days).forEach(function(d){n+=(S.days[d].attempts&&S.days[d].attempts[k])||0;c+=(S.days[d].correct&&S.days[d].correct[k])||0});h+='<div class="wi"><b>'+skillLabels[k]+'</b><span class="t">'+(n?Math.round(c/n*100):0)+'% · '+n+' intentos registrados</span></div>'});
+  h+='</div></div><div class="card"><h3>Precisión por tema gramatical</h3><div class="wlist">';
+  var topics={};Object.keys(S.days).forEach(function(d){var dd=S.days[d];Object.keys(dd.topicAttempts||{}).forEach(function(topic){topics[topic]=topics[topic]||{n:0,c:0};topics[topic].n+=dd.topicAttempts[topic];topics[topic].c+=(dd.topicCorrect||{})[topic]||0})});
+  Object.keys(topics).forEach(function(topic){h+='<div class="wi"><b>'+esc(topic)+'</b><span class="t">'+Math.round(topics[topic].c/topics[topic].n*100)+'% · '+topics[topic].n+' intentos</span></div>'});
+  if(!Object.keys(topics).length)h+='<p class="mut">Todavía no hay intentos guardados.</p>';
+  h+='</div></div>';
+  var currentMonth=RAW.curriculum&&RAW.curriculum.items?RAW.curriculum.items[Math.min(35,S.lessonIndex||0)]:null;
+  var weekNo=Math.floor((Date.now()-new Date((S.startDate||todayStr())+'T12:00:00'))/604800000)+1;
+  h+='<div class="card"><h3>Ruta de 36 meses</h3>';
+  h+=currentMonth?'<p><b>Mes '+currentMonth.month+' · '+esc(currentMonth.level)+'</b>: '+esc(currentMonth.theme)+' — '+esc(currentMonth.grammar)+'</p>':'<p class="mut">Ruta curricular no disponible.</p>';
+  h+='<p class="mut">Semana '+weekNo+' de 156 · '+(weekNo%6===0?'Semana de simulacro':'Próximo simulacro en '+(6-weekNo%6)+' semanas')+'</p><details><summary>Ver los 36 temas</summary><ol>'+RAW.curriculum.items.map(function(m){return '<li>Mes '+m.month+' · '+esc(m.level)+' · '+esc(m.theme)+' · '+esc(m.grammar)+'</li>'}).join('')+'</ol></details></div>';
+  h+='<div class="card"><h3>Actividad · últimos 90 días</h3><div class="heatmap">';
+  for(var hi=89;hi>=0;hi--){var date=addDays(todayStr(),-hi),d=S.days[date],mins=d?Math.floor((d.seconds||0)/60):0;h+='<span title="'+date+': '+mins+' min" class="heat '+(mins>=60?'h3':mins>=30?'h2':mins>0?'h1':'')+'"></span>'}
+  h+='</div></div><div class="card"><h3>Temas por reforzar</h3><div class="wlist">';
+  var weak={};S.errors.forEach(function(e){weak[e.t]=(weak[e.t]||0)+1});
+  Object.keys(weak).sort(function(a,b){return weak[b]-weak[a]}).slice(0,10).forEach(function(t){h+='<div class="wi"><b>'+esc(t)+'</b><span class="t">'+weak[t]+' errores</span></div>'});
+  if(!Object.keys(weak).length)h+='<p class="mut">Todavía no hay errores registrados.</p>';
+  var vocab=allWords();
+  h+='</div></div><div class="card"><h3>Vocabulario aprendido</h3>'+[1,2,3,4].map(function(b){var n=vocab.filter(function(w){return S.cards[w.w]&&S.cards[w.w].box===b}).length;return '<span class="pill">Caja '+b+': '+n+'</span>'}).join(' ')+'</div></div>';
+  $('#p-stats').innerHTML=h;
+}
+function rSpeak(){
+  var target=D.dict[(new Date().getDate()-1)%D.dict.length];
+  $('#p-speak').innerHTML='<div class="stack"><div><p class="mono mut">Track 9</p><h2>Hablar</h2></div><div class="card"><p class="mut">Escucha la frase, repítela en voz alta y compara el reconocimiento palabra por palabra.</p><p class="trick" id="speakTarget">'+esc(target)+'</p><div class="row"><button class="btn" data-say="'+encodeURIComponent(target)+'">Escuchar</button><button class="btn pri" data-act="speakStart">Grabar respuesta</button></div><div id="speakResult" style="margin-top:12px"></div><p class="mut" id="speakSupport"></p></div></div>';
+}
+function rSettings(){
+  $('#p-settings').innerHTML='<div class="stack"><div><p class="mono mut">Track 10</p><h2>Ajustes</h2></div><div class="card"><h3>Modo IA opcional</h3><p class="mut">La clave se guarda únicamente en IndexedDB de este dispositivo y no se incluye en la copia de seguridad. Las solicitudes se envían directamente a Anthropic cuando usas una función de IA. La app sin clave funciona con su banco sin conexión.</p><p class="note warn" style="margin:10px 0">Aviso de coste: cada consulta puede generar cargos en tu cuenta de Anthropic. Para una petición breve, el coste suele ser bajo (estimación orientativa: menos de US$0.01; varía según modelo y longitud). Revisa las tarifas actuales antes de usarlo.</p><label class="lab" for="apiKeyInput">Clave de API de Anthropic</label><input id="apiKeyInput" type="password" autocomplete="off" placeholder="sk-ant-…"><div class="row" style="margin-top:10px"><button class="btn pri" data-act="saveApiKey">Guardar en este dispositivo</button><button class="btn" data-act="clearApiKey">Eliminar clave</button><span id="apiStatus" class="mut">'+(apiKey?'Clave cargada':'Sin clave almacenada')+'</span></div></div><div class="card"><h3>Respaldo</h3><p>Exportar datos no incluye la clave de API.</p><button class="btn" data-act="tab" data-t="today">Gestionar copia en Hoy</button></div></div>';
 }
 
 /* ---------- TRACK 2: reformulate ---------- */
@@ -408,12 +303,69 @@ function exList(){
   var all=D.reform.concat(S.extraEx);
   return ui.rf==='All'?all:all.filter(function(e){return e.topic===ui.rf});
 }
+function writingPromptHtml(){
+  var bank=D.banks['writing-prompts']||[],item=bank[(new Date().getDate()-1)%bank.length];
+  if(!item)return '<p class="mut">No hay prompts cargados.</p>';
+  return '<p class="trick">'+esc(item.taskType.toUpperCase())+' · '+esc(item.level)+'</p><p style="margin:10px 0">'+esc(item.prompt)+'</p><label class="lab" for="freeWriting">Tu respuesta</label><textarea id="freeWriting" rows="8" placeholder="Write your response in English…"></textarea><p class="mut">Revisa: ¿has respondido a todos los puntos? ¿Los párrafos están conectados? ¿El registro es adecuado?</p><button class="btn pri" data-act="writeCorrect">Corregir con IA</button><div id="writingResult" style="margin-top:10px"></div>';
+}
+async function correctWriting(){
+  var item=D.banks['writing-prompts'][(new Date().getDate()-1)%D.banks['writing-prompts'].length],text=$('#freeWriting').value.trim();
+  if(!text){toast('Escribe primero tu respuesta');return}
+  if(!apiKey){toast('Guarda tu clave de Anthropic en Ajustes para activar la corrección IA');return}
+  var out=$('#writingResult');out.innerHTML='<span class="spin"></span> Revisando tu texto…';
+  try{
+    var result=await claudeJSON('Writing task: '+item.prompt+'\nStudent response: '+text+'\nCorrect the writing and explain important grammar, vocabulary, cohesion and register issues. Preserve the learner’s ideas. Return JSON {"corrected":"full improved response","explanation":"clear explanation in English","strengths":["..."],"priorities":["..."]}.');
+    if(result.corrected&&norm(result.corrected)!==norm(text))recErr('writing',item.taskType,text,result.corrected);
+    out.innerHTML='<div class="note"><h3>Versión revisada</h3><p>'+esc(result.corrected||'')+'</p><p class="mut" style="margin-top:8px">'+esc(result.explanation||'')+'</p><b>Strengths</b><ul>'+(result.strengths||[]).map(esc).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><b>Next steps</b><ul>'+(result.priorities||[]).map(esc).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>';
+    award(null,5);
+  }catch(error){console.error(error);out.innerHTML='<p class="note warn">No se pudo corregir: '+esc(error.message||'comprueba la conexión y la clave en Ajustes')+'</p>'}
+}
+function examItem(){
+  var plan=getPlan(),block=plan.filter(function(x){return x.kind===ui.examKind})[0];if(!block)return null;
+  var banks={'transformations':D.reform,'cloze':D.banks.cloze,'word-formation':D.banks['word-formation'],'multiple-choice-cloze':D.banks['multiple-choice-cloze']};
+  var items=banks[block.kind]||[];
+  return items.filter(function(item){return isDue(S.cards['exam:'+block.kind+':'+item.id])})[0]||null;
+}
+function examPracticeHtml(){
+  var plan=getPlan(),block=plan.filter(function(x){return x.kind===ui.examKind})[0],item=examItem();
+  if(!block||!block.kind)return '';
+  var resultKey=item?block.kind+':'+item.id:'';
+  if(ui.examResultKey!==resultKey){ui.examResult=null;ui.examResultKey=resultKey}
+  var h='<div class="card"><div class="row"><span class="pill">Examen · '+esc(block.title)+'</span><span class="mono mut">'+block.minutes+' min</span></div>';
+  if(!item)return h+'<p class="mut" style="margin-top:10px">No hay ejercicios pendientes de revisión para este bloque. Se desbloquearán cuando vuelvan a estar a punto.</p></div>';
+  ui.examCurrent={kind:block.kind,item:item};
+  if(block.kind==='transformations'){
+    h+='<p style="font-size:20px;margin-top:12px"><b>'+esc(item.s)+'</b></p><p class="trick">'+esc(item.i)+'</p><label class="lab" for="examAnswer">Tu respuesta</label><textarea id="examAnswer" rows="2"></textarea>';
+  }else if(block.kind==='word-formation'){
+    h+='<p style="font-size:20px;margin:12px 0">'+esc(item.sentence)+'</p><p class="mono mut">Word given: '+esc(item.baseWord)+'</p><label class="lab" for="examAnswer">Tu respuesta</label><input id="examAnswer" autocomplete="off">';
+  }else{
+    var gap=block.kind==='cloze'?item.gap:item.gap;
+    h+='<p style="font-size:20px;margin:12px 0">'+esc(item.text)+'</p><p class="mut">'+esc(gap.prompt||'Choose the best answer.')+'</p>';
+    if(block.kind==='cloze')h+='<label class="lab" for="examAnswer">Escribe la palabra que falta</label><input id="examAnswer" autocomplete="off">';
+    else h+='<div class="stack">'+gap.choices.map(function(choice){return '<button class="btn" data-act="examCheck" data-answer="'+encodeURIComponent(choice)+'" style="text-align:left">'+esc(choice)+'</button>'}).join('')+'</div>';
+  }
+  if(block.kind!=='multiple-choice-cloze')h+='<div class="row" style="margin-top:10px"><button class="btn pri" data-act="examCheck">Comprobar</button></div>';
+  h+='<div id="examResult" style="margin-top:10px">'+(ui.examResult||'')+'</div></div>';return h;
+}
+function checkExam(answer){
+  var current=ui.examCurrent;if(!current)return;
+  var item=current.item,kind=current.kind,key='exam:'+kind+':'+item.id,correct;
+  if(kind==='transformations')correct=item.m.some(function(x){return norm(x)===norm(answer)});
+  else if(kind==='word-formation')correct=norm(item.answer)===norm(answer);
+  else correct=norm((kind==='cloze'?item.gap.answer:item.gap.answer))===norm(answer);
+  var topic=item.topic||item.rule||kind,stats=day();stats.topicAttempts[topic]=(stats.topicAttempts[topic]||0)+1;if(correct)stats.topicCorrect[topic]=(stats.topicCorrect[topic]||0)+1;
+  S.cards[key]=Object.assign(S.cards[key]||{},reviewItem(S.cards[key]||{},correct?4:1));
+  if(correct){award('exam',5);ui.examResult='<p class="pill ok">Correcto</p><p class="good">'+esc(kind==='transformations'?item.m[0]:kind==='word-formation'?item.answer:item.gap.answer)+'</p>';ui.examCurrent=null}
+  else{recErr(kind,item.topic||item.sentence||item.s,answer,kind==='transformations'?item.m[0]:kind==='word-formation'?item.answer:item.gap.answer);award('exam',0);ui.examResult='<p class="pill bad">Aún no. Vuelve a intentarlo; este ejercicio sigue pendiente.</p>'; }
+  save();rReform();
+}
 function rReform(){
   var all=D.reform.concat(S.extraEx),topics=['All'];
   all.forEach(function(e){if(topics.indexOf(e.topic)<0)topics.push(e.topic)});
   var list=exList();if(ui.rx>=list.length)ui.rx=0;
   var ex=list[ui.rx];
   var h='<div class="stack"><div><p class="mono mut">Track 2</p><h2>Reformular</h2></div>';
+  h+=examPracticeHtml();
   h+='<div class="chips">'+topics.map(function(t){return '<button class="btn sm'+(ui.rf===t?' on':'')+'" data-act="rfilter" data-v="'+esc(t)+'">'+esc(t)+'</button>'}).join('')+'</div>';
   if(!ex){h+='<p>No hay ejercicios en este tema.</p>'}
   else{
@@ -425,7 +377,8 @@ function rReform(){
     h+='<div id="rres">'+(ui.rres||'')+'</div></div>';
   }
   h+='<div class="card"><h3>Más ejercicios</h3><p class="mut" style="margin:6px 0 10px">Necesita Claude: crea 4 frases nuevas del tema elegido ('+esc(ui.rf==='All'?'mezcla':ui.rf)+').</p><div class="row"><button class="btn" data-act="rgen">Generar más</button><span id="rgenS"></span></div></div>';
-  h+='<div class="card"><h3>Corrige mis frases</h3><p class="mut" style="margin:6px 0 10px">Escribe una frase tuya en inglés. Claude la corrige y te da 3 formas de decirla.</p><label class="lab" for="myS">Tu frase</label><textarea id="myS" rows="2" placeholder="e.g. I am agree with you about the film"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-act="rmine">Corregir y reformular</button></div><div id="mineRes" style="margin-top:12px"></div></div>';
+  h+='<div class="card"><h3>Writing prompt</h3>'+writingPromptHtml()+'</div>';
+  h+='<div class="card"><h3>Corrige mis frases</h3><p class="mut" style="margin:6px 0 10px">Escribe una frase tuya en inglés. La IA la corrige si has guardado una clave; sin clave, usa las soluciones del banco.</p><label class="lab" for="myS">Tu frase</label><textarea id="myS" rows="2" placeholder="e.g. I am agree with you about the film"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-act="rmine">Corregir y reformular</button></div><div id="mineRes" style="margin-top:12px"></div></div>';
   h+='</div>';
   $('#p-reform').innerHTML=h;
 }
@@ -450,7 +403,7 @@ async function reformCheck(){
       html+='<div class="card flat" style="margin-top:10px"><span class="pill '+(ok?'ok':'bad')+'">'+(ok?'Coincide':'No coincide con una solución')+'</span> <b>'+esc(v)+'</b></div>'});
     html=NOCL+html+showSolutions(ex);
   }
-  S.exDone[ex.id]=1;award('reform',oks*5);
+  S.exDone[ex.id]=1;award('reform',oks*5,oks,vs.length);
   ui.rres=html;res.innerHTML=html;
 }
 async function reformGen(){
@@ -475,8 +428,14 @@ async function reformMine(){
 }
 
 /* ---------- TRACK 3: vocabulary ---------- */
-var BOXI=[0,1,3,7,16];
-function allWords(){return D.vocab.map(function(v){return {w:v[0],pos:v[1],es:v[2],ex:v[3]}}).concat(S.words)}
+var BOX_LABELS=['Nueva','Inicial','En progreso','Consolidada','Dominada'];
+function allWords(){
+  var base=D.vocab.map(function(v){return {w:v[0],pos:v[1],es:v[2],ex:v[3]}});
+  (D.banks.collocations||[]).forEach(function(x){base.push({w:x.collocation,pos:'collocation',es:x.meaning,ex:x.example})});
+  (D.banks['phrasal-verbs']||[]).forEach(function(x){base.push({w:x.verb,pos:'phrasal verb',es:x.meaning,ex:x.example})});
+  D.idioms.forEach(function(x){base.push({w:x[0],pos:'idiom',es:x[2],ex:x[3]})});
+  var seen={};return base.concat(S.words).filter(function(x){var k=norm(x.w);if(seen[k])return false;seen[k]=true;return true});
+}
 function cardState(w){return S.cards[w]||{box:1,due:todayStr(),dueDate:todayStr(),ease:2.5,interval:0,lapses:0,seen:0}}
 function grade(w,ok){
   var c=cardState(w.w),t=todayStr(),scheduled=reviewItem(c,ok?4:1);
@@ -499,7 +458,7 @@ function rVocab(){
   var all=allWords(),cnt=[0,0,0,0,0],t=todayStr(),due=0;
   all.forEach(function(w){var c=S.cards[w.w];if(c){cnt[c.box]++;if(c.due<=t)due++}else{due++}});
   var h='<div class="stack"><div><p class="mono mut">Track 3</p><h2>Vocabulario</h2></div>';
-  h+='<div class="boxes">'+[1,2,3,4].map(function(b){return '<span class="pill">Caja '+b+' · cada '+BOXI[b]+' d · <b>'+cnt[b]+'</b></span>'}).join('')+'<span class="pill">Nuevas · <b>'+(all.length-cnt[1]-cnt[2]-cnt[3]-cnt[4])+'</b></span><span class="pill on" style="background:var(--hi);color:var(--on-hi)">Hoy toca · <b>'+due+'</b></span></div>';
+  h+='<div class="boxes">'+[1,2,3,4].map(function(b){return '<span class="pill">Caja '+b+' · '+BOX_LABELS[b]+' · <b>'+cnt[b]+'</b></span>'}).join('')+'<span class="pill">Nuevas · <b>'+(all.length-cnt[1]-cnt[2]-cnt[3]-cnt[4])+'</b></span><span class="pill on" style="background:var(--hi);color:var(--on-hi)">Hoy toca · <b>'+due+'</b></span></div>';
   h+='<div class="chips">'+[['cards','Tarjetas'],['write','Escribir'],['list','Lista']].map(function(m){return '<button class="btn sm'+(ui.vmode===m[0]?' on':'')+'" data-act="vmode" data-v="'+m[0]+'">'+m[1]+'</button>'}).join('')+'</div>';
   if(ui.vmode==='list'){
     h+='<div class="card"><label class="lab" for="vs">Buscar (inglés o español)</label><input id="vs" data-in="vsearch" value="'+esc(ui.vsearch)+'" placeholder="e.g. reacio / thrive"><div class="wlist" id="vlist" style="margin-top:10px">'+vList()+'</div></div>';
@@ -534,8 +493,10 @@ function vList(){
 /* ---------- TRACK 4: listening ---------- */
 function rEar(){
   var s=D.dict[ui.di%D.dict.length];
+  var listening=D.banks['listening-texts'][ui.li%D.banks['listening-texts'].length];
   var h='<div class="stack"><div><p class="mono mut">Track 4</p><h2>Oído</h2></div>';
   h+='<div class="card"><h3>Dictado '+(ui.di%D.dict.length+1)+' / '+D.dict.length+'</h3><p class="mut" style="margin:6px 0 12px">Escucha, escribe lo que oigas y compara palabra por palabra. Empieza lento y sube la velocidad.</p><div class="row"><button class="btn pri" data-act="dplay" data-rate="0.6">Lento</button><button class="btn pri" data-act="dplay" data-rate="0.85">Medio</button><button class="btn pri" data-act="dplay" data-rate="1">Normal</button><button class="btn" data-act="dplay" data-rate="1.2">Rápido</button></div><label class="lab" for="dt" style="margin-top:14px">Lo que oyes</label><textarea id="dt" rows="3" autocapitalize="off" spellcheck="false"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-act="dcheck">Comparar</button><button class="btn" data-act="dnext">Otro dictado</button></div><div id="dres" style="margin-top:12px">'+(ui.dres||'')+'</div></div>';
+  h+='<div class="card"><h3>Listening · '+esc(listening.title)+'</h3><p class="mut">'+esc(listening.level)+' · Escucha el texto y comprueba la transcripción después.</p><div class="row"><button class="btn pri" data-say="'+encodeURIComponent(listening.text)+'">Escuchar</button><button class="btn" data-act="listenReveal">'+(ui.showListen?'Ocultar transcripción':'Mostrar transcripción')+'</button><button class="btn" data-act="listenNext">Siguiente texto</button></div>'+(ui.showListen?'<p class="note" style="margin-top:10px">'+esc(listening.text)+'</p>':'')+'</div>';
   h+='<div class="card"><h3>Lengua hablada</h3><p class="mut" style="margin:6px 0 10px">Así suena el inglés de verdad. Pulsa para oír la forma hablada y la completa.</p><div class="wlist">';
   D.colloq.forEach(function(c){h+='<div class="wi"><div class="t"><b>'+esc(c[0])+'</b> <span class="mut">= '+esc(c[1])+'</span><br>'+esc(c[2])+'<br><span class="mut">'+esc(c[3])+'</span></div><div class="row"><button class="btn sm" data-say="'+encodeURIComponent(c[0])+'" data-rate="1">Hablada</button><button class="btn sm" data-say="'+encodeURIComponent(c[1])+'" data-rate="0.8">Completa</button><button class="btn sm" data-say="'+encodeURIComponent(c[3])+'" data-rate="1">Frase</button></div></div>'});
   h+='</div></div></div>';
@@ -644,9 +605,12 @@ function rGram(){
       var txt=b.map(function(x){return x[0]}).join(' ').replace(/ ,/g,',');
       h+='<div><div class="blocks">'+b.map(function(x){return '<div class="blk r-'+x[1]+'"><span>'+esc(x[0])+'</span><small>'+esc(x[2]||D.roles[x[1]])+'</small></div>'}).join('')+'</div><div style="margin-top:6px">'+aud(txt)+'</div></div>';
     });
-    h+='</div><p class="trick">Truco: '+esc(g.trick)+'</p></div>';
+    var review=S.cards['grammar:'+g.id]||{},due=isDue(review);
+    h+='</div><p class="trick">Truco: '+esc(g.trick)+'</p><p class="mono mut">'+(due?'Repaso pendiente':'Próximo repaso: '+esc(review.dueDate||''))+'</p>'+(due?'<div class="row"><button class="btn sm" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="2">Difícil</button><button class="btn sm pri" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="4">Lo sé</button></div>':'')+'</div>';
   });
   h+='<div class="card"><h3>30 frases hechas</h3><div class="row" style="margin:10px 0"><button class="btn pri" data-act="igame">Minijuego (5 preguntas)</button></div><div id="igame"></div><label class="lab" for="is">Buscar</label><input id="is" data-in="isearch" value="'+esc(ui.isearch)+'"><div class="wlist" id="ilist" style="margin-top:10px">'+idiomList()+'</div></div>';
+  h+='<div class="card"><h3>Collocations</h3><div class="wlist" style="margin-top:8px">'+(D.banks.collocations||[]).map(function(x){return '<div class="wi"><div class="t"><b>'+esc(x.collocation)+'</b><br>'+esc(x.meaning)+'<br><span class="mut">'+esc(x.example)+'</span></div>'+aud(x.collocation)+'</div>'}).join('')+'</div></div>';
+  h+='<div class="card"><h3>Phrasal verbs</h3><div class="wlist" style="margin-top:8px">'+(D.banks['phrasal-verbs']||[]).map(function(x){return '<div class="wi"><div class="t"><b>'+esc(x.verb)+'</b><br>'+esc(x.meaning)+'<br><span class="mut">'+esc(x.example)+'</span></div>'+aud(x.verb)+'</div>'}).join('')+'</div></div>';
   h+='</div>';
   $('#p-gram').innerHTML=h;
 }
@@ -702,9 +666,26 @@ document.addEventListener('click',async function(e){
   var a=e.target.closest('[data-act]');if(!a)return;
   var act=a.dataset.act,v=a.dataset.v;
   switch(act){
-  case 'export':{try{var blob=new Blob([JSON.stringify(S)],{type:'application/json'});var u=URL.createObjectURL(blob);var an=document.createElement('a');an.href=u;an.download='english-setlist-'+todayStr()+'.json';document.body.appendChild(an);an.click();an.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000);toast('Copia descargada')}catch(er){toast('No se pudo descargar')}break}
+  case 'export':{try{var backup=Object.assign({},S,{lastBackup:Date.now()}),blob=new Blob([JSON.stringify(backup)],{type:'application/json'});var u=URL.createObjectURL(blob);var an=document.createElement('a');an.href=u;an.download='english-setlist-'+todayStr()+'.json';document.body.appendChild(an);an.click();an.remove();S.lastBackup=backup.lastBackup;save();setTimeout(function(){URL.revokeObjectURL(u)},4000);toast('Copia descargada')}catch(er){console.error(er);toast('No se pudo descargar')}break}
   case 'import':{var f=$('#impf');f.onchange=function(){var fl=f.files&&f.files[0];if(!fl)return;var rd=new FileReader();rd.onload=function(){try{var o=JSON.parse(rd.result);if(!o||typeof o!=='object'||!o.days)throw 0;S=Object.assign(defState(),o);P=S.profile;build();save();header();go('today');toast('Copia restaurada')}catch(er){toast('Ese archivo no es una copia válida')}};rd.readAsText(fl)};f.click();break}
   case 'tab':go(a.dataset.t);break;
+  case 'gradeGrammar':{var grammarId=a.dataset.id,grammarItem=D.gram.filter(function(g){return g.id===grammarId})[0];if(grammarItem){var grammarKey='grammar:'+grammarId,qg=parseInt(a.dataset.q,10),gday=day(),topic=grammarItem.title;S.cards[grammarKey]=reviewItem(S.cards[grammarKey]||{},qg);gday.topicAttempts[topic]=(gday.topicAttempts[topic]||0)+1;if(qg>=3)gday.topicCorrect[topic]=(gday.topicCorrect[topic]||0)+1;else recErr('grammar · '+topic,topic,'','Revisit the rule and examples');save();rGram()}break}
+  case 'gradeError':{var errorId=a.dataset.id,errorKey='error:'+errorId;S.cards[errorKey]=reviewItem(S.cards[errorKey]||{},parseInt(a.dataset.q,10));save();rToday();break}
+  case 'examBlock':{var selectedBlock=getPlan()[parseInt(a.dataset.i,10)];ui.examKind=selectedBlock&&selectedBlock.kind;ui.examResult=null;ui.examResultKey=null;ui.examCurrent=null;go('reform');break}
+  case 'examCheck':{var answer=a.dataset.answer?decodeURIComponent(a.dataset.answer):($('#examAnswer')||{}).value||'';if(!answer.trim()){toast('Escribe una respuesta');break}checkExam(answer);break}
+  case 'timer':toggleTimer(parseInt(a.dataset.i,10));break;
+  case 'skipBlock':{var plan=getPlan(),bi=parseInt(a.dataset.i,10);plan[bi].done=true;if(ui.timerIndex===bi&&timerHandle){clearInterval(timerHandle);timerHandle=null;ui.timerIndex=null;ui.timerBlockId=null}save();rToday();break}
+  case 'moveBlock':{var plan2=getPlan(),mi=parseInt(a.dataset.i,10),dest=mi+parseInt(a.dataset.d,10);if(dest>=0&&dest<plan2.length){var moving=plan2.splice(mi,1)[0];plan2.splice(dest,0,moving);if(timerHandle)ui.timerIndex=plan2.findIndex(function(x){return x.id===ui.timerBlockId});save();rToday()}break}
+  case 'speakStart':{
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR){$('#speakSupport').textContent='Este navegador no ofrece reconocimiento de voz. Puedes practicar repitiendo y comparando manualmente.';break}
+    var recognition=new SR();recognition.lang='en-GB';recognition.interimResults=false;recognition.maxAlternatives=1;
+    $('#speakSupport').textContent='Escuchando…';recognition.onresult=function(ev){var heard=ev.results[0][0].transcript,cmp=diffWords($('#speakTarget').textContent,heard);$('#speakResult').innerHTML='<p><b>Has dicho:</b> '+esc(heard)+'</p><div class="dw">'+cmp.html+'</div><p>'+Math.round(cmp.acc*100)+'% de palabras coinciden.</p>';$('#speakSupport').textContent='Verde: coincide; rojo: faltó; tachado: palabra adicional.'};
+    recognition.onerror=function(ev){$('#speakSupport').textContent='No se pudo reconocer el audio: '+esc(ev.error||'error')};
+    recognition.onend=function(){if($('#speakSupport').textContent==='Escuchando…')$('#speakSupport').textContent='No se detectó una respuesta. Prueba otra vez en un lugar más silencioso.'};
+    recognition.start();break}
+  case 'saveApiKey':{var key=$('#apiKeyInput').value.trim();if(key&&!key.startsWith('sk-ant-')){toast('La clave no parece una clave de Anthropic');break}try{await saveApiKey(key);apiKey=key;$('#apiStatus').textContent=key?'Clave guardada solo en este dispositivo':'Sin clave almacenada';$('#apiKeyInput').value='';toast('Ajustes guardados')}catch(err){console.error(err);toast('No se pudo guardar en IndexedDB')}break}
+  case 'clearApiKey':{try{await saveApiKey('');apiKey='';rSettings();toast('Clave eliminada')}catch(err){console.error(err);toast('No se pudo eliminar la clave')}break}
   case 'theme':{var cur=document.documentElement.getAttribute('data-theme');var dark=cur?cur==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',dark?'light':'dark');break}
   case 'saveProfile':{['pet','friend','sis','food'].forEach(function(k){var x=$('#pf-'+k).value.trim();if(x)P[k]=x});S.profile=P;var g=parseInt($('#pf-goal').value,10);if(g>=20&&g<=500)S.goal=g;build();save();header();rToday();toast('Perfil guardado');break}
   case 'rfilter':ui.rf=v;ui.rx=0;ui.rv=['','',''];ui.rres=null;rReform();break;
@@ -725,8 +706,11 @@ document.addEventListener('click',async function(e){
   case 'addword':{var en=$('#nw').value.trim(),es=$('#ne').value.trim(),ex2=$('#nx').value.trim();if(!en||!es){toast('Falta el inglés o el español');break}if(allWords().some(function(x){return x.w.toLowerCase()===en.toLowerCase()})){toast('Ya la tienes');break}S.words.push({w:en,pos:'mía',es:es,ex:ex2});save();toast('Palabra añadida');rVocab();break}
   case 'delword':{var dw=decodeURIComponent(v||a.dataset.w);S.words=S.words.filter(function(x){return x.w!==dw});delete S.cards[dw];save();rVocab();break}
   case 'dplay':speak(D.dict[ui.di%D.dict.length],parseFloat(a.dataset.rate));break;
-  case 'dcheck':{var got=$('#dt').value;if(!got.trim()){toast('Escribe lo que oyes');break}var exp=D.dict[ui.di%D.dict.length],d=diffWords(exp,got),pct=Math.round(d.acc*100);if(pct<100)recErr('dictado','',got.trim(),exp);award('dict',Math.round(20*d.acc));ui.dres='<div class="dw">'+d.html+'</div><p style="margin-top:8px"><b>'+pct+'%</b> de palabras correctas. Verde: bien. Rojo: te faltó. Tachado: sobra.</p><div class="row" style="margin-top:8px">'+aud(exp)+'</div>';$('#dres').innerHTML=ui.dres;break}
+  case 'dcheck':{var got=$('#dt').value;if(!got.trim()){toast('Escribe lo que oyes');break}var exp=D.dict[ui.di%D.dict.length],d=diffWords(exp,got),pct=Math.round(d.acc*100),wordCount=norm(exp).split(' ').filter(Boolean).length;if(pct<100)recErr('dictado','',got.trim(),exp);award('dict',Math.round(20*d.acc),d.acc*wordCount,wordCount);ui.dres='<div class="dw">'+d.html+'</div><p style="margin-top:8px"><b>'+pct+'%</b> de palabras correctas. Verde: bien. Rojo: te faltó. Tachado: sobra.</p><div class="row" style="margin-top:8px">'+aud(exp)+'</div>';$('#dres').innerHTML=ui.dres;break}
   case 'dnext':ui.di++;ui.dres=null;rEar();break;
+  case 'listenReveal':ui.showListen=!ui.showListen;rEar();break;
+  case 'listenNext':ui.li++;ui.showListen=false;rEar();break;
+  case 'writeCorrect':correctWriting();break;
   case 'addartist':{var n=$('#na').value.trim();if(n&&S.artists.indexOf(n)<0){S.artists.push(n);save();rSongs()}break}
   case 'songadd':{var t=$('#st').value.trim(),ar=$('#sa').value.trim(),ly=$('#sl').value.replace(/\r/g,'').trim();if(!t||!ly){toast('Falta el título o la letra');break}S.songs.push({title:t,artist:ar||'—',lyrics:ly,level:2,seed:Math.floor(Math.random()*9999)+1,lesson:null});save();ui.song=S.songs.length-1;rSongs();break}
   case 'songopen':ui.song=parseInt(a.dataset.i,10);rSongs();window.scrollTo(0,0);break;
@@ -752,15 +736,15 @@ document.addEventListener('click',async function(e){
   case 'wcheck2':{
     var it3=woList()[ui.wi];if(ui.wpool.length){toast('Faltan palabras por colocar');break}
     var okk=woAccepted(it3).indexOf(norm(woText()))>=0;
-    if(okk){award('order',8);ui.wres2='<p style="margin-top:12px"><span class="pill ok">Correcto</span> '+aud(woText())+'</p>'}
-    else{recErr('orden',it3.es,woText(),it3.a[0]);ui.wres2='<p style="margin-top:12px"><span class="pill bad">Ese orden no aparece en mis soluciones</span></p><p class="mut" style="margin-top:6px">Pulsa «¿Mi orden también vale?» y Claude lo revisa.</p>'}
+    if(okk){award('order',8,1);ui.wres2='<p style="margin-top:12px"><span class="pill ok">Correcto</span> '+aud(woText())+'</p>'}
+    else{recErr('orden',it3.es,woText(),it3.a[0]);award('order',0,0);ui.wres2='<p style="margin-top:12px"><span class="pill bad">Ese orden no aparece en mis soluciones</span></p><p class="mut" style="margin-top:6px">Pulsa «¿Mi orden también vale?» y Claude lo revisa.</p>'}
     $('#wres2').innerHTML=ui.wres2;break}
   case 'wvalid':{
     var it4=woList()[ui.wi];if(ui.wpool.length){toast('Termina de ordenar la frase');break}
     var r2=$('#wres2');r2.innerHTML='<p style="margin-top:12px"><span class="spin"></span> Claude lo está revisando…</p>';
     try{
       var res=await claudeJSON(TEACHER+'Spanish prompt: "'+it4.es+'". Reference English: "'+it4.a[0]+'". Student order: "'+woText()+'". Is the student sentence grammatical, natural and equivalent in meaning (ignore capitalisation and punctuation)? Return {"valid":true|false,"why":"max 2 sentences naming the word-order rule"}');
-      if(res.valid){S.woOk[it4.id]=(S.woOk[it4.id]||[]).concat([woText()]);save();award('order',8)}else recErr('orden',it4.es,woText(),it4.a[0]);
+      if(res.valid){S.woOk[it4.id]=(S.woOk[it4.id]||[]).concat([woText()]);save();award('order',8,1)}else{recErr('orden',it4.es,woText(),it4.a[0]);award('order',0,0)}
       ui.wres2='<p style="margin-top:12px"><span class="pill '+(res.valid?'ok':'bad')+'">'+(res.valid?'También vale':'No vale')+'</span></p><p class="mut" style="margin-top:6px">'+esc(res.why||'')+'</p>';
     }catch(err){ui.wres2=NOCL+'<ul style="margin:8px 0 0 18px">'+it4.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
     r2.innerHTML=ui.wres2;break}
@@ -784,10 +768,14 @@ document.addEventListener('input',function(e){
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.id==='wa'){var b=$('[data-act="wcheck"]');if(b&&!b.disabled)b.click()}if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('flash')){e.preventDefault();e.target.click()}});
 
 /* ---------- start ---------- */
-header();setStatus();go('today');
+setStatus();
 (async function(){
   try{await loadContent()}catch(contentError){console.error(contentError);$('#saveState').textContent=contentError.message;return}
-  S=await loadState(LS,defState);P=S.profile||defState().profile;build();header();go('today');
+  S=await loadState(LS,defState);S.errors=S.errors||[];S.cards=S.cards||{};
+  S.errors.forEach(function(error){if(!error.id){error.id='legacy'+Date.now()+Math.random().toString(36).slice(2,7);S.cards['error:'+error.id]=reviewItem({},1)}});
+  P=S.profile||defState().profile;build();header();go('today');
+  if(!S.startDate)S.startDate=todayStr();
+  try{apiKey=await loadApiKey()}catch(keyError){console.error('Could not access locally stored API key.',keyError)}
   try{
     if(window.claude&&window.claude.use){
       try{sample=await window.claude.use('sample')}catch(e){sample=null}
@@ -805,4 +793,5 @@ header();setStatus();go('today');
   }catch(e){where='navegador'}
   setStatus();
 })();
+if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(error){console.error('Service worker registration failed.',error)})});
 })();

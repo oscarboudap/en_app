@@ -4,9 +4,37 @@ const KEY = 'progress';
 
 function openDatabase() {
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open(DB_NAME, 1);
-    request.onupgradeneeded = () => request.result.createObjectStore(STORE);
-    request.onsuccess = () => resolve(request.result);
+    const request = indexedDB.open(DB_NAME, 2);
+    request.onupgradeneeded = () => {
+      if (!request.result.objectStoreNames.contains(STORE)) request.result.createObjectStore(STORE);
+      if (!request.result.objectStoreNames.contains('secrets')) request.result.createObjectStore('secrets');
+    };
+    request.onsuccess = () => {
+      request.result.onversionchange = () => request.result.close();
+      resolve(request.result);
+    };
+    request.onerror = () => reject(request.error);
+  });
+}
+
+/** Save the user's Anthropic key in a separate IndexedDB object store only. */
+export async function saveApiKey(value) {
+  const db = await openDatabase();
+  await new Promise((resolve, reject) => {
+    const tx = db.transaction('secrets', 'readwrite');
+    if (value) tx.objectStore('secrets').put(value, 'anthropic');
+    else tx.objectStore('secrets').delete('anthropic');
+    tx.oncomplete = resolve;
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+/** Read the locally stored Anthropic key without including it in app exports. */
+export async function loadApiKey() {
+  const db = await openDatabase();
+  return new Promise((resolve, reject) => {
+    const request = db.transaction('secrets').objectStore('secrets').get('anthropic');
+    request.onsuccess = () => resolve(request.result || '');
     request.onerror = () => reject(request.error);
   });
 }

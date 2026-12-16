@@ -29,6 +29,9 @@
     <button class="tab" role="tab" data-act="tab" data-t="songs"><b>Track 5</b>Canciones</button>
     <button class="tab" role="tab" data-act="tab" data-t="gram"><b>Track 6</b>Gramática</button>
     <button class="tab" role="tab" data-act="tab" data-t="order"><b>Track 7</b>Orden</button>
+    <button class="tab" role="tab" data-act="tab" data-t="stats"><b>Track 8</b>Estadísticas</button>
+    <button class="tab" role="tab" data-act="tab" data-t="speak"><b>Track 9</b>Hablar</button>
+    <button class="tab" role="tab" data-act="tab" data-t="settings"><b>Track 10</b>Ajustes</button>
   </nav>
 </header>
 
@@ -40,6 +43,9 @@
   <section class="pane" id="p-songs"></section>
   <section class="pane" id="p-gram"></section>
   <section class="pane" id="p-order"></section>
+  <section class="pane" id="p-stats"></section>
+  <section class="pane" id="p-speak"></section>
+  <section class="pane" id="p-settings"></section>
   <p class="mono mut" id="saveState" style="margin-top:28px">Cargando progreso…</p>
 </main>
 <div class="toast" id="toast" hidden></div>
@@ -48,5 +54,4 @@
 
 
 
-<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body></html>

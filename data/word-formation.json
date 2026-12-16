@@ -3,150 +3,150 @@
   "schema": {
     "id": "string",
     "sentence": "string",
-    "answer": "string",
     "baseWord": "string",
+    "answer": "string",
     "topic": "string"
   },
   "items": [
     {
       "id": "f1",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
+      "sentence": "The committee reached a ______ decision after lengthy debate.",
       "baseWord": "CONSIDER",
-      "topic": "prefixes"
+      "answer": "CONSIDERABLE",
+      "topic": "word formation"
     },
     {
       "id": "f2",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "suffixes"
+      "sentence": "The instructions were so ______ that several people made mistakes.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "word formation"
     },
     {
       "id": "f3",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "negative forms"
+      "sentence": "Regular exercise can improve your overall ______.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "word formation"
     },
     {
       "id": "f4",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "word families"
+      "sentence": "The building is easily ______ from the main road.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "word formation"
     },
     {
       "id": "f5",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "prefixes"
+      "sentence": "She gave a very ______ explanation of the process.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "word formation"
     },
     {
       "id": "f6",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "suffixes"
+      "sentence": "There has been a significant ______ in online learning.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "word formation"
     },
     {
       "id": "f7",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "negative forms"
+      "sentence": "The museum hopes to attract a more ______ audience.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "word formation"
     },
     {
       "id": "f8",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "word families"
+      "sentence": "It is ______ to finish the entire course in one day.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "word formation"
     },
     {
       "id": "f9",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "prefixes"
+      "sentence": "The new system is more ______ than the previous one.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "word formation"
     },
     {
       "id": "f10",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "suffixes"
+      "sentence": "The team celebrated their unexpected ______.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "word formation"
     },
     {
       "id": "f11",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "negative forms"
+      "sentence": "His comments were entirely ______ to the discussion.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "word formation"
     },
     {
       "id": "f12",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "word families"
+      "sentence": "We were impressed by her ______ to detail.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "word formation"
     },
     {
       "id": "f13",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "prefixes"
+      "sentence": "The figures are not completely ______.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "word formation"
     },
     {
       "id": "f14",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "suffixes"
+      "sentence": "The campaign aims to raise public ______ of the issue.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "word formation"
     },
     {
       "id": "f15",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
+      "sentence": "The company has expanded ______ over the past decade.",
       "baseWord": "CONSIDER",
-      "topic": "negative forms"
+      "answer": "CONSIDERABLY",
+      "topic": "word formation"
     },
     {
       "id": "f16",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "word families"
+      "sentence": "The guide offers a ______ account of local history.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "word formation"
     },
     {
       "id": "f17",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "prefixes"
+      "sentence": "There is growing ______ about the effects of pollution.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "word formation"
     },
     {
       "id": "f18",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "suffixes"
+      "sentence": "The scheme was introduced to reduce social ______.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "word formation"
     },
     {
       "id": "f19",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "negative forms"
+      "sentence": "The results were ______ different from what we had expected.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "word formation"
     },
     {
       "id": "f20",
-      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
-      "answer": "CONSIDERABLE",
-      "baseWord": "CONSIDER",
-      "topic": "word families"
+      "sentence": "He answered every question with great ______.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "word formation"
     }
   ]
 }

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "roles": "object",
+    "colloquial": "item[]",
+    "artists": "item[]"
+  },
+  "roles": {
+    "s": "subject",
+    "v": "verb",
+    "o": "object",
+    "a": "adverbial",
+    "q": "question word",
+    "aux": "auxiliary",
+    "sub": "clause / link",
+    "neg": "negative"
+  },
+  "colloquial": [
+    [
+      "gonna",
+      "going to",
+      "voy a / vas a…",
+      "I'm gonna learn this song by Friday."
+    ],
+    [
+      "wanna",
+      "want to",
+      "querer",
+      "Do you wanna grab a coffee?"
+    ],
+    [
+      "gotta",
+      "have got to",
+      "tener que",
+      "I gotta go, the match starts at nine."
+    ],
+    [
+      "dunno",
+      "I don't know",
+      "ni idea",
+      "Dunno, ask {friend}."
+    ],
+    [
+      "lemme",
+      "let me",
+      "déjame",
+      "Lemme check my calendar."
+    ],
+    [
+      "gimme",
+      "give me",
+      "dame",
+      "Gimme five minutes."
+    ],
+    [
+      "kinda",
+      "kind of",
+      "algo así, un poco",
+      "It's kinda annoying, to be honest."
+    ],
+    [
+      "'cause",
+      "because",
+      "porque",
+      "I stayed in 'cause it was pouring."
+    ],
+    [
+      "ain't",
+      "isn't / haven't / am not",
+      "no (muy coloquial)",
+      "That ain't right."
+    ],
+    [
+      "innit",
+      "isn't it",
+      "¿verdad? (UK)",
+      "Cold today, innit?"
+    ],
+    [
+      "y'know",
+      "you know",
+      "¿sabes? / o sea",
+      "It's, y'know, complicated."
+    ],
+    [
+      "shoulda",
+      "should have",
+      "debería haber",
+      "I shoulda called you."
+    ],
+    [
+      "d'you",
+      "do you",
+      "¿tú…?",
+      "D'you fancy a pizza?"
+    ],
+    [
+      "whatcha",
+      "what are you",
+      "¿qué estás…?",
+      "Whatcha doing tonight?"
+    ],
+    [
+      "mate",
+      "friend",
+      "colega (UK)",
+      "Cheers, mate."
+    ],
+    [
+      "cuppa",
+      "cup of tea",
+      "una taza de té",
+      "Fancy a cuppa?"
+    ],
+    [
+      "proper",
+      "really (UK)",
+      "muy, de verdad",
+      "That gig was proper good."
+    ],
+    [
+      "knackered",
+      "exhausted",
+      "hecho polvo",
+      "I'm absolutely knackered."
+    ],
+    [
+      "sorted",
+      "solved, arranged",
+      "arreglado, listo",
+      "Tickets? Sorted."
+    ],
+    [
+      "cheers",
+      "thanks",
+      "gracias; también 'salud'",
+      "Cheers for the lift!"
+    ]
+  ],
+  "artists": [
+    {
+      "n": "Arctic Monkeys",
+      "why": "Indie rock from Sheffield. Great for fast delivery, northern English accent and sharp everyday vocabulary."
+    },
+    {
+      "n": "Justin Bieber",
+      "why": "Pop with very clear diction. Good for phrasal verbs, contractions and everyday phrases."
+    },
+    {
+      "n": "Charli xcx",
+      "why": "UK pop and club music. Great for slang, attitude and rhythm that speeds up and slows down."
+    }
+  ]
+}

@@ -12,7 +12,7 @@
       "id": "wp1",
       "taskType": "essay",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should schools teach financial literacy as a compulsory subject?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -23,7 +23,7 @@
       "id": "wp2",
       "taskType": "report",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Do the benefits of working from home outweigh the disadvantages?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -34,7 +34,7 @@
       "id": "wp3",
       "taskType": "review",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should cities limit the number of private cars in their centres?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -45,7 +45,7 @@
       "id": "wp4",
       "taskType": "proposal",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Is it better to study alone or with other people?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -56,7 +56,7 @@
       "id": "wp5",
       "taskType": "essay",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "How can museums remain relevant to younger generations?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -67,7 +67,7 @@
       "id": "wp6",
       "taskType": "report",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should people be encouraged to take a gap year?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -78,7 +78,7 @@
       "id": "wp7",
       "taskType": "review",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "What responsibilities do companies have to reduce waste?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -89,7 +89,7 @@
       "id": "wp8",
       "taskType": "proposal",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Does technology make it easier or harder to maintain friendships?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -100,7 +100,7 @@
       "id": "wp9",
       "taskType": "essay",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should public transport be free in large cities?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -111,7 +111,7 @@
       "id": "wp10",
       "taskType": "report",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "How important is learning a foreign language in adulthood?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -122,7 +122,7 @@
       "id": "wp11",
       "taskType": "review",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Do celebrity role models have a positive influence on young people?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -133,7 +133,7 @@
       "id": "wp12",
       "taskType": "proposal",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should employers prioritise experience or formal qualifications?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -144,7 +144,7 @@
       "id": "wp13",
       "taskType": "essay",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "What can individuals do to protect local wildlife?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -155,7 +155,7 @@
       "id": "wp14",
       "taskType": "report",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Is online news as trustworthy as traditional journalism?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -166,7 +166,7 @@
       "id": "wp15",
       "taskType": "review",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should governments invest more in public libraries?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -177,7 +177,7 @@
       "id": "wp16",
       "taskType": "proposal",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Can tourism benefit communities without harming local culture?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -188,7 +188,7 @@
       "id": "wp17",
       "taskType": "essay",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should university education be available to everyone?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -199,7 +199,7 @@
       "id": "wp18",
       "taskType": "report",
       "level": "C2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "How has streaming changed the way people discover music?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -210,7 +210,7 @@
       "id": "wp19",
       "taskType": "review",
       "level": "B2",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Do people have too little free time in modern society?",
       "skills": [
         "argumentation",
         "cohesion",
@@ -221,7 +221,7 @@
       "id": "wp20",
       "taskType": "proposal",
       "level": "C1",
-      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "prompt": "Should businesses allow employees a four-day working week?",
       "skills": [
         "argumentation",
         "cohesion",
