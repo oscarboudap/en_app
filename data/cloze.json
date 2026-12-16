@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "topic": "string",
+    "text": "string",
+    "gaps": "gap[]"
+  },
+  "items": [
+    {
+      "id": "c1",
+      "topic": "education",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of articles.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 1.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "topic": "technology",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of prepositions.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 2.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "topic": "culture",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of linkers.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 3.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "topic": "environment",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of verb forms.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 4.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "topic": "education",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of articles.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 5.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "topic": "technology",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of prepositions.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 6.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "topic": "culture",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of linkers.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 7.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "topic": "environment",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of verb forms.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 8.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "topic": "education",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of articles.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 9.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "topic": "technology",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of prepositions.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 10.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "topic": "culture",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of linkers.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 11.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "topic": "environment",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of verb forms.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 12.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "topic": "education",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of articles.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 13.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "topic": "technology",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of prepositions.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 14.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "topic": "culture",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of linkers.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 15.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "topic": "environment",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of verb forms.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 16.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c17",
+      "topic": "education",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of articles.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 17.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c18",
+      "topic": "technology",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of prepositions.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 18.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c19",
+      "topic": "culture",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of linkers.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 19.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c20",
+      "topic": "environment",
+      "text": "Although many people believe that practice alone is enough, learners also need to reflect on their mistakes. This short passage tests use of verb forms.",
+      "gaps": [
+        {
+          "prompt": "Choose the correct form for gap 20.",
+          "answers": [
+            "however",
+            "although",
+            "despite"
+          ]
+        }
+      ]
+    }
+  ]
+}

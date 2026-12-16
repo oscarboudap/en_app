@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "taskType": "string",
+    "level": "string",
+    "prompt": "string",
+    "skills": "string[]"
+  },
+  "items": [
+    {
+      "id": "wp1",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp2",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp3",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp4",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp5",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp6",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp7",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp8",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp9",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp10",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp11",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp12",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp13",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp14",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp15",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp16",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp17",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp18",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp19",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp20",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Discuss the advantages and disadvantages of relying on digital tools for independent learning. Give reasons for your opinion and support it with examples.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    }
+  ]
+}

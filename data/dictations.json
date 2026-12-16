@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "text": "string"
+  },
+  "items": [
+    {
+      "id": "d1",
+      "text": "{pet} knocked my coffee off the desk and then looked at me as if I had done it."
+    },
+    {
+      "id": "d2",
+      "text": "Had I known the final would be so close, I would have left the office earlier."
+    },
+    {
+      "id": "d3",
+      "text": "Not only did {friend} arrive late, but he also forgot the tickets."
+    },
+    {
+      "id": "d4",
+      "text": "Despite the rain, the five-a-side match went ahead on Sunday morning."
+    },
+    {
+      "id": "d5",
+      "text": "I reckon the new Charli xcx single is going to be everywhere by Friday."
+    },
+    {
+      "id": "d6",
+      "text": "She has been learning the guitar for three months, and she is already playing better than I ever could."
+    },
+    {
+      "id": "d7",
+      "text": "It turned out that the file had been sitting in my downloads folder all along."
+    },
+    {
+      "id": "d8",
+      "text": "What I can't put up with is people who chew loudly during a film."
+    },
+    {
+      "id": "d9",
+      "text": "Whereas my sister prefers subtitles, I would rather hear the original voices."
+    },
+    {
+      "id": "d10",
+      "text": "If it weren't for my phone alarm, I would never wake up before noon."
+    },
+    {
+      "id": "d11",
+      "text": "The more I listen to British accents, the less I panic when people speak fast."
+    },
+    {
+      "id": "d12",
+      "text": "We were about to give up when the waiter finally brought the croquetas."
+    },
+    {
+      "id": "d13",
+      "text": "{pet} knocked my coffee off the desk and then looked at me as if I had done it."
+    },
+    {
+      "id": "d14",
+      "text": "Had I known the final would be so close, I would have left the office earlier."
+    },
+    {
+      "id": "d15",
+      "text": "Not only did {friend} arrive late, but he also forgot the tickets."
+    },
+    {
+      "id": "d16",
+      "text": "Despite the rain, the five-a-side match went ahead on Sunday morning."
+    },
+    {
+      "id": "d17",
+      "text": "I reckon the new Charli xcx single is going to be everywhere by Friday."
+    },
+    {
+      "id": "d18",
+      "text": "She has been learning the guitar for three months, and she is already playing better than I ever could."
+    },
+    {
+      "id": "d19",
+      "text": "It turned out that the file had been sitting in my downloads folder all along."
+    },
+    {
+      "id": "d20",
+      "text": "What I can't put up with is people who chew loudly during a film."
+    }
+  ]
+}

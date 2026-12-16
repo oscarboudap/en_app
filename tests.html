@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>English Setlist logic tests</title>
+</head>
+<body>
+  <h1>Scheduler and answer-checking tests</h1>
+  <pre id="results">Running…</pre>
+  <script type="module">
+    import { reviewItem, isDue } from './js/scheduler.js';
+    import { answersMatch, normaliseAnswer } from './js/answer-checking.js';
+
+    const results = [];
+    function test(name, assertion) {
+      try {
+        if (!assertion()) throw new Error('assertion failed');
+        results.push(`PASS ${name}`);
+      } catch (error) {
+        results.push(`FAIL ${name}: ${error.message}`);
+      }
+    }
+
+    const now = new Date('2026-01-01T12:00:00Z');
+    const failed = reviewItem({ ease: 2.5, interval: 6, lapses: 0 }, 1, now);
+    const passed = reviewItem({ ease: 2.5, interval: 1, lapses: 0 }, 4, now);
+    test('failure resets interval and records a lapse', () => failed.interval === 0 && failed.lapses === 1);
+    test('successful early review schedules one day ahead', () => passed.interval === 6 && passed.dueDate === '2026-01-07');
+    test('failed items are due immediately', () => isDue(failed, now));
+    test('items due in the future are not due', () => !isDue({ dueDate: '2026-01-02' }, now));
+    test('answer matching ignores case and punctuation', () => answersMatch('I’ve finished!', ["I've finished"]));
+    test('answer normalisation preserves contractions', () => normaliseAnswer("can't") === "can't");
+    document.querySelector('#results').textContent = results.join('\n');
+    if (results.some(line => line.startsWith('FAIL'))) throw new Error('Some tests failed');
+  </script>
+</body>
+</html>

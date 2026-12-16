@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "sentence": "string",
+    "answer": "string",
+    "baseWord": "string",
+    "topic": "string"
+  },
+  "items": [
+    {
+      "id": "f1",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "prefixes"
+    },
+    {
+      "id": "f2",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "suffixes"
+    },
+    {
+      "id": "f3",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "negative forms"
+    },
+    {
+      "id": "f4",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "word families"
+    },
+    {
+      "id": "f5",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "prefixes"
+    },
+    {
+      "id": "f6",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "suffixes"
+    },
+    {
+      "id": "f7",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "negative forms"
+    },
+    {
+      "id": "f8",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "word families"
+    },
+    {
+      "id": "f9",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "prefixes"
+    },
+    {
+      "id": "f10",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "suffixes"
+    },
+    {
+      "id": "f11",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "negative forms"
+    },
+    {
+      "id": "f12",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "word families"
+    },
+    {
+      "id": "f13",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "prefixes"
+    },
+    {
+      "id": "f14",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "suffixes"
+    },
+    {
+      "id": "f15",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "negative forms"
+    },
+    {
+      "id": "f16",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "word families"
+    },
+    {
+      "id": "f17",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "prefixes"
+    },
+    {
+      "id": "f18",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "suffixes"
+    },
+    {
+      "id": "f19",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "negative forms"
+    },
+    {
+      "id": "f20",
+      "sentence": "The committee reached a ______ decision after a lengthy discussion. (CONSIDER)",
+      "answer": "CONSIDERABLE",
+      "baseWord": "CONSIDER",
+      "topic": "word families"
+    }
+  ]
+}

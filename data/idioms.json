@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "phrase": "string",
+    "literal": "string",
+    "meaning": "string",
+    "example": "string"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "phrase": "spill the beans",
+      "literal": "derramar las judías",
+      "meaning": "contar un secreto",
+      "example": "{friend} spilled the beans about the surprise party."
+    },
+    {
+      "id": "i2",
+      "phrase": "break the ice",
+      "literal": "romper el hielo",
+      "meaning": "relajar el ambiente inicial",
+      "example": "{pet} was the perfect way to break the ice."
+    },
+    {
+      "id": "i3",
+      "phrase": "a piece of cake",
+      "literal": "un trozo de tarta",
+      "meaning": "pan comido",
+      "example": "The exam was a piece of cake."
+    },
+    {
+      "id": "i4",
+      "phrase": "under the weather",
+      "literal": "bajo el tiempo",
+      "meaning": "pachucho, malo",
+      "example": "I'm a bit under the weather today."
+    },
+    {
+      "id": "i5",
+      "phrase": "hit the nail on the head",
+      "literal": "dar en la cabeza del clavo",
+      "meaning": "dar en el clavo",
+      "example": "You hit the nail on the head with that diagnosis."
+    },
+    {
+      "id": "i6",
+      "phrase": "once in a blue moon",
+      "literal": "una vez en una luna azul",
+      "meaning": "de uvas a peras",
+      "example": "{friend} replies once in a blue moon."
+    },
+    {
+      "id": "i7",
+      "phrase": "cost an arm and a leg",
+      "literal": "costar un brazo y una pierna",
+      "meaning": "costar un ojo de la cara",
+      "example": "The tickets cost an arm and a leg."
+    },
+    {
+      "id": "i8",
+      "phrase": "let the cat out of the bag",
+      "literal": "soltar al gato de la bolsa",
+      "meaning": "irse de la lengua",
+      "example": "Who let the cat out of the bag?"
+    },
+    {
+      "id": "i9",
+      "phrase": "bite the bullet",
+      "literal": "morder la bala",
+      "meaning": "armarse de valor y hacerlo",
+      "example": "I had to bite the bullet and call the dentist."
+    },
+    {
+      "id": "i10",
+      "phrase": "the ball is in your court",
+      "literal": "la pelota está en tu pista",
+      "meaning": "te toca decidir a ti",
+      "example": "I've made my offer, so the ball is in your court."
+    },
+    {
+      "id": "i11",
+      "phrase": "kill two birds with one stone",
+      "literal": "matar dos pájaros de una piedra",
+      "meaning": "matar dos pájaros de un tiro",
+      "example": "Cycling to work kills two birds with one stone."
+    },
+    {
+      "id": "i12",
+      "phrase": "beat around the bush",
+      "literal": "golpear alrededor del arbusto",
+      "meaning": "andarse por las ramas",
+      "example": "Stop beating around the bush and tell me."
+    },
+    {
+      "id": "i13",
+      "phrase": "call it a day",
+      "literal": "llamarlo un día",
+      "meaning": "dejarlo por hoy",
+      "example": "We're knackered, so let's call it a day."
+    },
+    {
+      "id": "i14",
+      "phrase": "on the fence",
+      "literal": "en la valla",
+      "meaning": "indeciso/a",
+      "example": "I'm still on the fence about going."
+    },
+    {
+      "id": "i15",
+      "phrase": "a blessing in disguise",
+      "literal": "una bendición disfrazada",
+      "meaning": "mal que por bien venga",
+      "example": "Missing that train was a blessing in disguise."
+    },
+    {
+      "id": "i16",
+      "phrase": "burn the midnight oil",
+      "literal": "quemar el aceite de medianoche",
+      "meaning": "trasnochar trabajando",
+      "example": "I burned the midnight oil to finish the report."
+    },
+    {
+      "id": "i17",
+      "phrase": "cut corners",
+      "literal": "cortar esquinas",
+      "meaning": "hacer algo a medias para ahorrar esfuerzo",
+      "example": "Never cut corners on safety."
+    },
+    {
+      "id": "i18",
+      "phrase": "get cold feet",
+      "literal": "tener los pies fríos",
+      "meaning": "echarse atrás por miedo",
+      "example": "He got cold feet the night before the gig."
+    },
+    {
+      "id": "i19",
+      "phrase": "go the extra mile",
+      "literal": "ir la milla extra",
+      "meaning": "esforzarse más de lo esperado",
+      "example": "{sis} always goes the extra mile for her friends."
+    },
+    {
+      "id": "i20",
+      "phrase": "hit the sack",
+      "literal": "golpear el saco",
+      "meaning": "irse a dormir",
+      "example": "I'm going to hit the sack."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "rule": "string",
+    "es": "string",
+    "a": "string[]"
+  },
+  "items": [
+    {
+      "id": "w1",
+      "rule": "Frequency adverbs",
+      "es": "Siempre llego tarde los lunes.",
+      "a": [
+        "I always arrive late on Mondays",
+        "On Mondays I always arrive late"
+      ]
+    },
+    {
+      "id": "w2",
+      "rule": "Indirect questions",
+      "es": "¿Sabes a qué hora empieza el concierto?",
+      "a": [
+        "Do you know what time the concert starts"
+      ]
+    },
+    {
+      "id": "w3",
+      "rule": "Inversion",
+      "es": "No solo es listo, sino también amable.",
+      "a": [
+        "Not only is he clever but he is also kind",
+        "Not only is he clever but also kind"
+      ]
+    },
+    {
+      "id": "w4",
+      "rule": "Inversion",
+      "es": "Apenas había llegado cuando empezó a llover.",
+      "a": [
+        "Hardly had I arrived when it started to rain",
+        "Barely had I arrived when it started to rain"
+      ]
+    },
+    {
+      "id": "w5",
+      "rule": "Reported speech",
+      "es": "Ella me dijo que no sabía dónde estaba mi gato.",
+      "a": [
+        "She told me she didn't know where my cat was",
+        "She told me that she didn't know where my cat was"
+      ]
+    },
+    {
+      "id": "w6",
+      "rule": "Phrasal verbs",
+      "es": "Apaga la luz, por favor.",
+      "a": [
+        "Turn off the light please",
+        "Turn the light off please",
+        "Please turn off the light",
+        "Please turn the light off"
+      ]
+    },
+    {
+      "id": "w7",
+      "rule": "Adjective order",
+      "es": "Mi hermana tiene un precioso coche antiguo rojo.",
+      "a": [
+        "My sister has a lovely old red car"
+      ]
+    },
+    {
+      "id": "w8",
+      "rule": "So / neither",
+      "es": "Yo tampoco he visto esa serie.",
+      "a": [
+        "Neither have I seen that series",
+        "I haven't seen that series either",
+        "I have not seen that series either"
+      ]
+    },
+    {
+      "id": "w9",
+      "rule": "Enough / too",
+      "es": "No es lo bastante grande para todos.",
+      "a": [
+        "It isn't big enough for everyone",
+        "It is not big enough for everyone"
+      ]
+    },
+    {
+      "id": "w10",
+      "rule": "Cleft sentences",
+      "es": "Lo que me molesta es su impuntualidad.",
+      "a": [
+        "What annoys me is his lateness",
+        "What annoys me is his unpunctuality"
+      ]
+    },
+    {
+      "id": "w11",
+      "rule": "Inversion",
+      "es": "Nunca había oído una canción tan buena.",
+      "a": [
+        "Never had I heard such a good song",
+        "I had never heard such a good song"
+      ]
+    },
+    {
+      "id": "w12",
+      "rule": "Conditionals",
+      "es": "Si hubiera sabido la verdad, te lo habría dicho.",
+      "a": [
+        "If I had known the truth I would have told you",
+        "Had I known the truth I would have told you",
+        "I would have told you if I had known the truth"
+      ]
+    },
+    {
+      "id": "w13",
+      "rule": "Causative",
+      "es": "Hizo que le arreglaran el portátil.",
+      "a": [
+        "He had his laptop fixed",
+        "He got his laptop fixed"
+      ]
+    },
+    {
+      "id": "w14",
+      "rule": "Prepositions",
+      "es": "¿A quién le diste el regalo?",
+      "a": [
+        "Who did you give the present to",
+        "To whom did you give the present"
+      ]
+    },
+    {
+      "id": "w15",
+      "rule": "Frequency adverbs",
+      "es": "{pet} siempre duerme sobre el teclado.",
+      "a": [
+        "{pet} always sleeps on the keyboard",
+        "{pet} sleeps on the keyboard all the time"
+      ]
+    },
+    {
+      "id": "w16",
+      "rule": "Comparatives",
+      "es": "Cuanto más practico, mejor hablo.",
+      "a": [
+        "The more I practise the better I speak",
+        "The more I practice the better I speak"
+      ]
+    },
+    {
+      "id": "w17",
+      "rule": "Adverb position",
+      "es": "Mi hermano normalmente toma caf? por la ma?ana.",
+      "a": [
+        "My brother usually drinks coffee in the morning"
+      ]
+    },
+    {
+      "id": "w18",
+      "rule": "Indirect questions",
+      "es": "?Podr?as decirme d?nde est? la estaci?n?",
+      "a": [
+        "Could you tell me where the station is"
+      ]
+    },
+    {
+      "id": "w19",
+      "rule": "Inversion",
+      "es": "Rara vez vemos una actuaci?n tan buena.",
+      "a": [
+        "Rarely do we see such a good performance"
+      ]
+    },
+    {
+      "id": "w20",
+      "rule": "Conditionals",
+      "es": "Si tuviera m?s tiempo, aprender?a italiano.",
+      "a": [
+        "If I had more time I would learn Italian"
+      ]
+    },
+    {
+      "id": "w21",
+      "rule": "Phrasal verbs",
+      "es": "Apagaron las luces despu?s del concierto.",
+      "a": [
+        "They turned off the lights after the concert"
+      ]
+    },
+    {
+      "id": "w22",
+      "rule": "Comparatives",
+      "es": "Cuanto m?s leo, m?s palabras aprendo.",
+      "a": [
+        "The more I read the more words I learn"
+      ]
+    },
+    {
+      "id": "w23",
+      "rule": "Reported speech",
+      "es": "Me pregunt? si hab?a terminado el ejercicio.",
+      "a": [
+        "She asked me if I had finished the exercise"
+      ]
+    },
+    {
+      "id": "w24",
+      "rule": "Adjective order",
+      "es": "Compr? una peque?a mesa redonda de madera.",
+      "a": [
+        "She bought a small round wooden table"
+      ]
+    }
+  ]
+}

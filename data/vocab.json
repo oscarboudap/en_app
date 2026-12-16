@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "term": "string",
+    "pos": "string",
+    "translation": "string",
+    "example": "string"
+  },
+  "items": [
+    {
+      "id": "v1",
+      "term": "reluctant",
+      "pos": "adj",
+      "translation": "reacio/a",
+      "example": "{friend} was reluctant to admit that {pet} had outsmarted him."
+    },
+    {
+      "id": "v2",
+      "term": "thrive",
+      "pos": "v",
+      "translation": "prosperar; sentirse a gusto",
+      "example": "{pet} thrives on chaos and cardboard boxes."
+    },
+    {
+      "id": "v3",
+      "term": "overwhelmed",
+      "pos": "adj",
+      "translation": "abrumado/a",
+      "example": "I felt overwhelmed by the 14 tabs I had open."
+    },
+    {
+      "id": "v4",
+      "term": "hinder",
+      "pos": "v",
+      "translation": "obstaculizar",
+      "example": "Slow wifi hinders my progress more than my grammar does."
+    },
+    {
+      "id": "v5",
+      "term": "undermine",
+      "pos": "v",
+      "translation": "socavar, minar",
+      "example": "Constant interruptions undermine your confidence."
+    },
+    {
+      "id": "v6",
+      "term": "striking",
+      "pos": "adj",
+      "translation": "llamativo, sorprendente",
+      "example": "There is a striking similarity between that riff and early Arctic Monkeys."
+    },
+    {
+      "id": "v7",
+      "term": "cope with",
+      "pos": "phr v",
+      "translation": "sobrellevar, hacer frente a",
+      "example": "How do you cope with Monday mornings and a cat on your face?"
+    },
+    {
+      "id": "v8",
+      "term": "flaw",
+      "pos": "n",
+      "translation": "defecto, fallo",
+      "example": "The plan has one fatal flaw: it relies on {friend} being on time."
+    },
+    {
+      "id": "v9",
+      "term": "landmark",
+      "pos": "n/adj",
+      "translation": "hito; histórico",
+      "example": "It was a landmark album for British indie rock."
+    },
+    {
+      "id": "v10",
+      "term": "bear in mind",
+      "pos": "phr",
+      "translation": "tener en cuenta",
+      "example": "Bear in mind that the final starts at nine."
+    },
+    {
+      "id": "v11",
+      "term": "shrug off",
+      "pos": "phr v",
+      "translation": "restar importancia a",
+      "example": "She shrugged off the criticism and kept playing."
+    },
+    {
+      "id": "v12",
+      "term": "fierce",
+      "pos": "adj",
+      "translation": "feroz, intenso",
+      "example": "The rivalry in our Sunday five-a-side league is fierce."
+    },
+    {
+      "id": "v13",
+      "term": "stumble upon",
+      "pos": "phr v",
+      "translation": "encontrar por casualidad",
+      "example": "I stumbled upon a brilliant band while looking for a phone charger."
+    },
+    {
+      "id": "v14",
+      "term": "meaningful",
+      "pos": "adj",
+      "translation": "significativo",
+      "example": "Make your practice meaningful, not just long."
+    },
+    {
+      "id": "v15",
+      "term": "outcome",
+      "pos": "n",
+      "translation": "resultado",
+      "example": "The outcome of the match surprised everyone, especially the goalkeeper."
+    },
+    {
+      "id": "v16",
+      "term": "considerable",
+      "pos": "adj",
+      "translation": "considerable",
+      "example": "It took a considerable amount of coffee to finish that report."
+    },
+    {
+      "id": "v17",
+      "term": "rely on",
+      "pos": "phr v",
+      "translation": "depender de, confiar en",
+      "example": "You can't rely on autocorrect to save you."
+    },
+    {
+      "id": "v18",
+      "term": "gradually",
+      "pos": "adv",
+      "translation": "poco a poco",
+      "example": "Gradually, my listening improved and the panic faded."
+    },
+    {
+      "id": "v19",
+      "term": "insight",
+      "pos": "n",
+      "translation": "idea reveladora, perspectiva",
+      "example": "The documentary gave me real insight into how films are edited."
+    },
+    {
+      "id": "v20",
+      "term": "tackle",
+      "pos": "v",
+      "translation": "abordar, afrontar",
+      "example": "Let's tackle the hardest exercise first."
+    }
+  ]
+}

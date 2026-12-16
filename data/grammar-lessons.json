@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "title": "string",
+    "blocks": "token[][]",
+    "trick": "string"
+  },
+  "items": [
+    {
+      "id": "g1",
+      "title": "Basic order: S + V + O + manner, place, time",
+      "blocks": [
+        [
+          [
+            "{friend}",
+            "s"
+          ],
+          [
+            "plays",
+            "v"
+          ],
+          [
+            "the guitar",
+            "o"
+          ],
+          [
+            "badly",
+            "a",
+            "manner"
+          ],
+          [
+            "in the kitchen",
+            "a",
+            "place"
+          ],
+          [
+            "every night",
+            "a",
+            "time"
+          ]
+        ],
+        [
+          [
+            "We",
+            "s"
+          ],
+          [
+            "watched",
+            "v"
+          ],
+          [
+            "the final",
+            "o"
+          ],
+          [
+            "quietly",
+            "a",
+            "manner"
+          ],
+          [
+            "at home",
+            "a",
+            "place"
+          ],
+          [
+            "last night",
+            "a",
+            "time"
+          ]
+        ]
+      ],
+      "trick": "Manner, then Place, then Time. Say M-P-T and the order sticks. Short before long."
+    },
+    {
+      "id": "g2",
+      "title": "Frequency adverbs go in the middle",
+      "blocks": [
+        [
+          [
+            "She",
+            "s"
+          ],
+          [
+            "always",
+            "a",
+            "frequency"
+          ],
+          [
+            "forgets",
+            "v"
+          ],
+          [
+            "her charger",
+            "o"
+          ]
+        ],
+        [
+          [
+            "She",
+            "s"
+          ],
+          [
+            "has",
+            "aux"
+          ],
+          [
+            "never",
+            "a",
+            "frequency"
+          ],
+          [
+            "been",
+            "v"
+          ],
+          [
+            "late",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Before the main verb, but after am / is / are and after the first auxiliary."
+    },
+    {
+      "id": "g3",
+      "title": "Questions: auxiliary before the subject",
+      "blocks": [
+        [
+          [
+            "What",
+            "q"
+          ],
+          [
+            "did",
+            "aux"
+          ],
+          [
+            "{friend}",
+            "s"
+          ],
+          [
+            "break",
+            "v"
+          ]
+        ],
+        [
+          [
+            "Who",
+            "q"
+          ],
+          [
+            "broke",
+            "v"
+          ],
+          [
+            "the speaker",
+            "o"
+          ]
+        ],
+        [
+          [
+            "Have",
+            "aux"
+          ],
+          [
+            "you",
+            "s"
+          ],
+          [
+            "finished",
+            "v"
+          ],
+          [
+            "the exercise",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Question word, auxiliary, subject, verb. If the question word IS the subject (Who broke it?), there is no auxiliary."
+    },
+    {
+      "id": "g4",
+      "title": "Indirect questions go back to statement order",
+      "blocks": [
+        [
+          [
+            "Do you know",
+            "sub"
+          ],
+          [
+            "what time",
+            "q"
+          ],
+          [
+            "the concert",
+            "s"
+          ],
+          [
+            "starts",
+            "v"
+          ]
+        ],
+        [
+          [
+            "I wonder",
+            "sub"
+          ],
+          [
+            "where",
+            "q"
+          ],
+          [
+            "{pet}",
+            "s"
+          ],
+          [
+            "is hiding",
+            "v"
+          ]
+        ]
+      ],
+      "trick": "After 'Do you know…' or 'I wonder…', drop do/does/did and don't invert. Treat it as a normal sentence."
+    },
+    {
+      "id": "g5",
+      "title": "Negation: one negative per clause",
+      "blocks": [
+        [
+          [
+            "I",
+            "s"
+          ],
+          [
+            "haven't",
+            "neg"
+          ],
+          [
+            "seen",
+            "v"
+          ],
+          [
+            "anything",
+            "o"
+          ],
+          [
+            "like it",
+            "a"
+          ]
+        ],
+        [
+          [
+            "I",
+            "s"
+          ],
+          [
+            "have",
+            "aux"
+          ],
+          [
+            "seen",
+            "v"
+          ],
+          [
+            "nothing",
+            "neg"
+          ],
+          [
+            "like it",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "Pick one: 'I haven't seen anything' or 'I have seen nothing'. Never both ('I haven't seen nothing')."
+    },
+    {
+      "id": "g6",
+      "title": "Subordinate clauses keep S + V inside",
+      "blocks": [
+        [
+          [
+            "Although it was raining",
+            "sub",
+            "concession clause"
+          ],
+          [
+            "we",
+            "s"
+          ],
+          [
+            "played",
+            "v"
+          ],
+          [
+            "the match",
+            "o"
+          ],
+          [
+            "because it mattered",
+            "sub",
+            "reason clause"
+          ]
+        ]
+      ],
+      "trick": "Inside the clause, order stays Subject + Verb. If the clause comes first, put a comma after it."
+    },
+    {
+      "id": "g7",
+      "title": "C1: negative openers invert",
+      "blocks": [
+        [
+          [
+            "Never",
+            "neg"
+          ],
+          [
+            "have",
+            "aux"
+          ],
+          [
+            "I",
+            "s"
+          ],
+          [
+            "heard",
+            "v"
+          ],
+          [
+            "such a good song",
+            "o"
+          ]
+        ],
+        [
+          [
+            "Not only",
+            "neg"
+          ],
+          [
+            "did",
+            "aux"
+          ],
+          [
+            "{friend}",
+            "s"
+          ],
+          [
+            "arrive",
+            "v"
+          ],
+          [
+            "late",
+            "a",
+            "time"
+          ],
+          [
+            "but he also forgot the tickets",
+            "sub",
+            "second clause"
+          ]
+        ]
+      ],
+      "trick": "Negative or restrictive word first? Treat the sentence like a question: auxiliary, then subject."
+    },
+    {
+      "id": "g8",
+      "title": "Present perfect and past simple",
+      "blocks": [
+        [
+          [
+            "I",
+            "s"
+          ],
+          [
+            "have finished",
+            "v"
+          ],
+          [
+            "the report",
+            "o"
+          ],
+          [
+            "already",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "Use the present perfect for a present result; use the past simple with a finished past time."
+    },
+    {
+      "id": "g9",
+      "title": "Past perfect for earlier events",
+      "blocks": [
+        [
+          [
+            "The show",
+            "s"
+          ],
+          [
+            "had started",
+            "v"
+          ],
+          [
+            "before we arrived",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "Use the past perfect for an event earlier than another past event."
+    },
+    {
+      "id": "g10",
+      "title": "Modal verbs of deduction",
+      "blocks": [
+        [
+          [
+            "She",
+            "s"
+          ],
+          [
+            "must have missed",
+            "v"
+          ],
+          [
+            "the last train",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Use modal + have + past participle to make deductions about the past."
+    },
+    {
+      "id": "g11",
+      "title": "Articles with general and specific nouns",
+      "blocks": [
+        [
+          [
+            "Music",
+            "s"
+          ],
+          [
+            "helps",
+            "v"
+          ],
+          [
+            "me concentrate",
+            "o"
+          ]
+        ],
+        [
+          [
+            "The music",
+            "s"
+          ],
+          [
+            "was",
+            "v"
+          ],
+          [
+            "too loud",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Use no article for general uncountable nouns and the for a specific reference."
+    },
+    {
+      "id": "g12",
+      "title": "Gerunds after prepositions",
+      "blocks": [
+        [
+          [
+            "She",
+            "s"
+          ],
+          [
+            "is interested",
+            "v"
+          ],
+          [
+            "in learning",
+            "o"
+          ],
+          [
+            "English",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "A verb immediately after a preposition takes the -ing form."
+    },
+    {
+      "id": "g13",
+      "title": "Comparative structures",
+      "blocks": [
+        [
+          [
+            "The more",
+            "a"
+          ],
+          [
+            "you practise",
+            "s"
+          ],
+          [
+            "the more confident",
+            "a"
+          ],
+          [
+            "you become",
+            "v"
+          ]
+        ]
+      ],
+      "trick": "Use the + comparative in both clauses to describe linked change."
+    },
+    {
+      "id": "g14",
+      "title": "Participle clauses",
+      "blocks": [
+        [
+          [
+            "Having finished",
+            "v"
+          ],
+          [
+            "the task",
+            "o"
+          ],
+          [
+            "I went",
+            "s"
+          ],
+          [
+            "for a walk",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "A perfect participle shows that the first action happened before the main clause."
+    },
+    {
+      "id": "g15",
+      "title": "Cleft sentences with what",
+      "blocks": [
+        [
+          [
+            "What I need",
+            "s"
+          ],
+          [
+            "is",
+            "v"
+          ],
+          [
+            "a little more time",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "A what-cleft focuses the information after be."
+    },
+    {
+      "id": "g16",
+      "title": "Wish about present situations",
+      "blocks": [
+        [
+          [
+            "I wish",
+            "s"
+          ],
+          [
+            "I had",
+            "v"
+          ],
+          [
+            "more time",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Use wish + past simple for an unreal or unwanted present situation."
+    },
+    {
+      "id": "g17",
+      "title": "Future continuous",
+      "blocks": [
+        [
+          [
+            "This time tomorrow",
+            "a"
+          ],
+          [
+            "I will be travelling",
+            "v"
+          ],
+          [
+            "to London",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "Use will be + -ing for an action in progress at a future time."
+    },
+    {
+      "id": "g18",
+      "title": "Future perfect",
+      "blocks": [
+        [
+          [
+            "By Friday",
+            "a"
+          ],
+          [
+            "we will have completed",
+            "v"
+          ],
+          [
+            "the project",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Use will have + past participle for completion before a future deadline."
+    },
+    {
+      "id": "g19",
+      "title": "Concession with although",
+      "blocks": [
+        [
+          [
+            "Although it was raining",
+            "sub"
+          ],
+          [
+            "we",
+            "s"
+          ],
+          [
+            "continued",
+            "v"
+          ],
+          [
+            "the match",
+            "o"
+          ]
+        ]
+      ],
+      "trick": "Although introduces a full clause; despite is followed by a noun or -ing form."
+    },
+    {
+      "id": "g20",
+      "title": "Relative clauses with whose",
+      "blocks": [
+        [
+          [
+            "The student",
+            "s"
+          ],
+          [
+            "whose notes",
+            "o"
+          ],
+          [
+            "I borrowed",
+            "v"
+          ],
+          [
+            "was helpful",
+            "a"
+          ]
+        ]
+      ],
+      "trick": "Whose expresses possession in a relative clause."
+    }
+  ]
+}

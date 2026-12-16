@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "title": "string",
+    "text": "string",
+    "level": "string"
+  },
+  "items": [
+    {
+      "id": "l1",
+      "title": "Listening 1",
+      "text": "{pet} knocked my coffee off the desk and then looked at me as if I had done it.",
+      "level": "B2"
+    },
+    {
+      "id": "l2",
+      "title": "Listening 2",
+      "text": "Had I known the final would be so close, I would have left the office earlier.",
+      "level": "C1"
+    },
+    {
+      "id": "l3",
+      "title": "Listening 3",
+      "text": "Not only did {friend} arrive late, but he also forgot the tickets.",
+      "level": "C2"
+    },
+    {
+      "id": "l4",
+      "title": "Listening 4",
+      "text": "Despite the rain, the five-a-side match went ahead on Sunday morning.",
+      "level": "B2"
+    },
+    {
+      "id": "l5",
+      "title": "Listening 5",
+      "text": "I reckon the new Charli xcx single is going to be everywhere by Friday.",
+      "level": "C1"
+    },
+    {
+      "id": "l6",
+      "title": "Listening 6",
+      "text": "She has been learning the guitar for three months, and she is already playing better than I ever could.",
+      "level": "C2"
+    },
+    {
+      "id": "l7",
+      "title": "Listening 7",
+      "text": "It turned out that the file had been sitting in my downloads folder all along.",
+      "level": "B2"
+    },
+    {
+      "id": "l8",
+      "title": "Listening 8",
+      "text": "What I can't put up with is people who chew loudly during a film.",
+      "level": "C1"
+    },
+    {
+      "id": "l9",
+      "title": "Listening 9",
+      "text": "Whereas my sister prefers subtitles, I would rather hear the original voices.",
+      "level": "C2"
+    },
+    {
+      "id": "l10",
+      "title": "Listening 10",
+      "text": "If it weren't for my phone alarm, I would never wake up before noon.",
+      "level": "B2"
+    },
+    {
+      "id": "l11",
+      "title": "Listening 11",
+      "text": "The more I listen to British accents, the less I panic when people speak fast.",
+      "level": "C1"
+    },
+    {
+      "id": "l12",
+      "title": "Listening 12",
+      "text": "We were about to give up when the waiter finally brought the croquetas.",
+      "level": "C2"
+    },
+    {
+      "id": "l13",
+      "title": "Listening 13",
+      "text": "{pet} knocked my coffee off the desk and then looked at me as if I had done it.",
+      "level": "B2"
+    },
+    {
+      "id": "l14",
+      "title": "Listening 14",
+      "text": "Had I known the final would be so close, I would have left the office earlier.",
+      "level": "C1"
+    },
+    {
+      "id": "l15",
+      "title": "Listening 15",
+      "text": "Not only did {friend} arrive late, but he also forgot the tickets.",
+      "level": "C2"
+    },
+    {
+      "id": "l16",
+      "title": "Listening 16",
+      "text": "Despite the rain, the five-a-side match went ahead on Sunday morning.",
+      "level": "B2"
+    },
+    {
+      "id": "l17",
+      "title": "Listening 17",
+      "text": "I reckon the new Charli xcx single is going to be everywhere by Friday.",
+      "level": "C1"
+    },
+    {
+      "id": "l18",
+      "title": "Listening 18",
+      "text": "She has been learning the guitar for three months, and she is already playing better than I ever could.",
+      "level": "C2"
+    },
+    {
+      "id": "l19",
+      "title": "Listening 19",
+      "text": "It turned out that the file had been sitting in my downloads folder all along.",
+      "level": "B2"
+    },
+    {
+      "id": "l20",
+      "title": "Listening 20",
+      "text": "What I can't put up with is people who chew loudly during a film.",
+      "level": "C1"
+    }
+  ]
+}

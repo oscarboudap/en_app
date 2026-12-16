@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "verb": "string",
+    "meaning": "string",
+    "example": "string"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "verb": "cope with",
+      "meaning": "sobrellevar, hacer frente a",
+      "example": "How do you cope with Monday mornings and a cat on your face?"
+    },
+    {
+      "id": "p2",
+      "verb": "bear in mind",
+      "meaning": "tener en cuenta",
+      "example": "Bear in mind that the final starts at nine."
+    },
+    {
+      "id": "p3",
+      "verb": "shrug off",
+      "meaning": "restar importancia a",
+      "example": "She shrugged off the criticism and kept playing."
+    },
+    {
+      "id": "p4",
+      "verb": "stumble upon",
+      "meaning": "encontrar por casualidad",
+      "example": "I stumbled upon a brilliant band while looking for a phone charger."
+    },
+    {
+      "id": "p5",
+      "verb": "rely on",
+      "meaning": "depender de, confiar en",
+      "example": "You can't rely on autocorrect to save you."
+    },
+    {
+      "id": "p6",
+      "verb": "stand out",
+      "meaning": "destacar",
+      "example": "Her voice really stands out on that track."
+    },
+    {
+      "id": "p7",
+      "verb": "give up",
+      "meaning": "rendirse, dejarlo",
+      "example": "Don't give up halfway through the chorus."
+    },
+    {
+      "id": "p8",
+      "verb": "put up with",
+      "meaning": "aguantar, soportar",
+      "example": "I can't put up with loud chewing during a film."
+    },
+    {
+      "id": "p9",
+      "verb": "come across",
+      "meaning": "encontrarse con; parecer",
+      "example": "He comes across as shy, but he is hilarious."
+    },
+    {
+      "id": "p10",
+      "verb": "turn out",
+      "meaning": "resultar, acabar siendo",
+      "example": "It turned out the file was empty."
+    },
+    {
+      "id": "p11",
+      "verb": "get away with",
+      "meaning": "salirse con la suya",
+      "example": "{pet} gets away with everything."
+    },
+    {
+      "id": "p12",
+      "verb": "bring up",
+      "meaning": "mention a topic",
+      "example": "She brought up an interesting point."
+    },
+    {
+      "id": "p13",
+      "verb": "carry out",
+      "meaning": "do or complete a task",
+      "example": "They carried out a detailed survey."
+    },
+    {
+      "id": "p14",
+      "verb": "come up with",
+      "meaning": "think of an idea",
+      "example": "He came up with a practical solution."
+    },
+    {
+      "id": "p15",
+      "verb": "find out",
+      "meaning": "discover information",
+      "example": "I found out about the course yesterday."
+    },
+    {
+      "id": "p16",
+      "verb": "look into",
+      "meaning": "investigate",
+      "example": "The team is looking into the complaint."
+    },
+    {
+      "id": "p17",
+      "verb": "put off",
+      "meaning": "postpone",
+      "example": "We had to put off the meeting."
+    },
+    {
+      "id": "p18",
+      "verb": "run out of",
+      "meaning": "have none left",
+      "example": "We ran out of time."
+    },
+    {
+      "id": "p19",
+      "verb": "take over",
+      "meaning": "gain control or responsibility",
+      "example": "Maya took over the project."
+    },
+    {
+      "id": "p20",
+      "verb": "work out",
+      "meaning": "solve or understand",
+      "example": "I worked out how the system works."
+    }
+  ]
+}

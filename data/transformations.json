@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "schema": {
+    "id": "string",
+    "topic": "string",
+    "s": "string",
+    "i": "string",
+    "m": "string[]",
+    "r": "string"
+  },
+  "items": [
+    {
+      "id": "r1",
+      "topic": "Passive",
+      "s": "The band cancelled the gig at the last minute.",
+      "i": "Turn it into the passive.",
+      "m": [
+        "The gig was cancelled by the band at the last minute.",
+        "The gig was cancelled at the last minute."
+      ],
+      "r": "Passive = be + past participle. The 'by' agent is optional when it is obvious or unimportant."
+    },
+    {
+      "id": "r2",
+      "topic": "Passive",
+      "s": "People say that {pet} hates Mondays.",
+      "i": "Start with '{pet}'.",
+      "m": [
+        "{pet} is said to hate Mondays."
+      ],
+      "r": "Personal passive with reporting verbs: subject + is said / thought / believed + to-infinitive."
+    },
+    {
+      "id": "r3",
+      "topic": "Conditionals",
+      "s": "If I had known the exam was today, I would have revised.",
+      "i": "Start with 'Had'.",
+      "m": [
+        "Had I known the exam was today, I would have revised."
+      ],
+      "r": "Third conditional can drop 'if' and invert: Had + subject + past participle."
+    },
+    {
+      "id": "r4",
+      "topic": "Conditionals",
+      "s": "If you don't send the file, I can't open it.",
+      "i": "Use 'unless'.",
+      "m": [
+        "Unless you send the file, I can't open it.",
+        "I can't open it unless you send the file."
+      ],
+      "r": "'Unless' means 'if ... not', so the verb after it stays positive."
+    },
+    {
+      "id": "r5",
+      "topic": "Inversion",
+      "s": "I had barely sat down when the fire alarm went off.",
+      "i": "Start with 'Barely'.",
+      "m": [
+        "Barely had I sat down when the fire alarm went off."
+      ],
+      "r": "Negative adverbials at the start trigger inversion: auxiliary before subject."
+    },
+    {
+      "id": "r6",
+      "topic": "Inversion",
+      "s": "You will rarely find a better {food} than my gran's.",
+      "i": "Start with 'Rarely'.",
+      "m": [
+        "Rarely will you find a better {food} than my gran's."
+      ],
+      "r": "Rarely / seldom / never at the start of a clause: auxiliary + subject + verb."
+    },
+    {
+      "id": "r7",
+      "topic": "Inversion",
+      "s": "I didn't realise until later that my phone was on silent.",
+      "i": "Start with 'Not until'.",
+      "m": [
+        "Not until later did I realise that my phone was on silent."
+      ],
+      "r": "'Not until' + time phrase, then auxiliary + subject. The auxiliary carries the tense."
+    },
+    {
+      "id": "r8",
+      "topic": "Reported speech",
+      "s": "\"I'll call you tomorrow,\" said {friend}.",
+      "i": "Report it, starting with '{friend} said'.",
+      "m": [
+        "{friend} said (that) he would call me the next day.",
+        "{friend} said (that) he would call me the following day."
+      ],
+      "r": "Backshift will → would, and shift the time words: tomorrow → the next / following day."
+    },
+    {
+      "id": "r9",
+      "topic": "Reported speech",
+      "s": "\"Why didn't you reply?\" she asked me.",
+      "i": "Report it, starting with 'She asked me'.",
+      "m": [
+        "She asked me why I hadn't replied.",
+        "She asked me why I had not replied."
+      ],
+      "r": "Reported questions use statement order (no do/did, no inversion) and backshift the tense."
+    },
+    {
+      "id": "r10",
+      "topic": "Relative clauses",
+      "s": "The singer is from Sheffield. I met her last year.",
+      "i": "Join them with a relative clause.",
+      "m": [
+        "The singer I met last year is from Sheffield.",
+        "The singer (whom) I met last year is from Sheffield.",
+        "The singer that I met last year is from Sheffield."
+      ],
+      "r": "A defining relative clause identifies the noun. The relative pronoun can be dropped when it is the object."
+    },
+    {
+      "id": "r11",
+      "topic": "Relative clauses",
+      "s": "My flatmate owns six guitars. He never plays any of them.",
+      "i": "Join them using 'none of which'.",
+      "m": [
+        "My flatmate owns six guitars, none of which he ever plays.",
+        "My flatmate owns six guitars, none of which he plays."
+      ],
+      "r": "Quantifier + of + which/whom introduces a non-defining clause, separated by a comma."
+    },
+    {
+      "id": "r12",
+      "topic": "Linkers",
+      "s": "The tickets were expensive. We went anyway.",
+      "i": "Use 'Despite'.",
+      "m": [
+        "Despite the tickets being expensive, we went anyway.",
+        "Despite the expensive tickets, we went anyway.",
+        "Despite the tickets being expensive, we went."
+      ],
+      "r": "Despite + noun phrase or -ing form (never a full clause with a finite verb)."
+    },
+    {
+      "id": "r13",
+      "topic": "Linkers",
+      "s": "He trained hard because he wanted to win the five-a-side final.",
+      "i": "Use 'so as to'.",
+      "m": [
+        "He trained hard so as to win the five-a-side final."
+      ],
+      "r": "'So as to' + base verb expresses purpose, and the subject of both parts must be the same."
+    },
+    {
+      "id": "r14",
+      "topic": "Wishes",
+      "s": "I regret not learning to drive earlier.",
+      "i": "Use 'I wish'.",
+      "m": [
+        "I wish I had learned to drive earlier.",
+        "I wish I had learnt to drive earlier."
+      ],
+      "r": "Wish + past perfect for regrets about the past."
+    },
+    {
+      "id": "r15",
+      "topic": "Wishes",
+      "s": "It's annoying that you always leave 14 tabs open.",
+      "i": "Use 'I wish'.",
+      "m": [
+        "I wish you wouldn't always leave 14 tabs open.",
+        "I wish you wouldn't leave 14 tabs open all the time."
+      ],
+      "r": "Wish + would for annoying habits or things we want someone to change."
+    },
+    {
+      "id": "r16",
+      "topic": "Causative",
+      "s": "A technician fixed my laptop yesterday.",
+      "i": "Use 'have'.",
+      "m": [
+        "I had my laptop fixed yesterday."
+      ],
+      "r": "Causative: have + object + past participle when someone else does the job for us."
+    },
+    {
+      "id": "r17",
+      "topic": "Cleft",
+      "s": "{friend}'s lateness annoys me most.",
+      "i": "Start with 'What'.",
+      "m": [
+        "What annoys me most is {friend}'s lateness."
+      ],
+      "r": "Wh-cleft: What + clause + be + focused element. It puts the emphasis at the end."
+    },
+    {
+      "id": "r18",
+      "topic": "Cleft",
+      "s": "I lost my keys, not my phone.",
+      "i": "Start with 'It was'.",
+      "m": [
+        "It was my keys that I lost, not my phone.",
+        "It was my keys I lost, not my phone."
+      ],
+      "r": "It-cleft: It + be + focused element + that-clause, good for contrast."
+    },
+    {
+      "id": "r19",
+      "topic": "Modals",
+      "s": "I'm sure he forgot the password.",
+      "i": "Use 'must'.",
+      "m": [
+        "He must have forgotten the password."
+      ],
+      "r": "Deduction about the past: must / can't / might + have + past participle."
+    },
+    {
+      "id": "r20",
+      "topic": "Modals",
+      "s": "Perhaps the train was delayed.",
+      "i": "Use 'might'.",
+      "m": [
+        "The train might have been delayed."
+      ],
+      "r": "Possibility about the past: might + have + past participle. A passive adds 'been'."
+    }
+  ]
+}
