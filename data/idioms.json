@@ -147,6 +147,76 @@
       "literal": "golpear el saco",
       "meaning": "irse a dormir",
       "example": "I'm going to hit the sack."
+    },
+    {
+      "id": "i21",
+      "phrase": "jump on the bandwagon",
+      "literal": "saltar al carro de la banda",
+      "meaning": "subirse al carro (de lo que está de moda)",
+      "example": "Everyone jumped on the bandwagon after the viral video."
+    },
+    {
+      "id": "i22",
+      "phrase": "miss the boat",
+      "literal": "perder el barco",
+      "meaning": "perder la oportunidad",
+      "example": "If you don't book now, you'll miss the boat."
+    },
+    {
+      "id": "i23",
+      "phrase": "on the ball",
+      "literal": "en la pelota",
+      "meaning": "espabilado/a, atento/a",
+      "example": "The new intern is really on the ball."
+    },
+    {
+      "id": "i24",
+      "phrase": "pull someone's leg",
+      "literal": "tirar de la pierna a alguien",
+      "meaning": "tomarle el pelo a alguien",
+      "example": "Are you serious or are you pulling my leg?"
+    },
+    {
+      "id": "i25",
+      "phrase": "see eye to eye",
+      "literal": "ver ojo a ojo",
+      "meaning": "estar de acuerdo",
+      "example": "{friend} and I don't always see eye to eye."
+    },
+    {
+      "id": "i26",
+      "phrase": "speak of the devil",
+      "literal": "hablando del diablo",
+      "meaning": "hablando del rey de Roma",
+      "example": "Speak of the devil, here comes {friend}, late as usual."
+    },
+    {
+      "id": "i27",
+      "phrase": "the last straw",
+      "literal": "la última paja",
+      "meaning": "la gota que colma el vaso",
+      "example": "When {pet} ate my charger, that was the last straw."
+    },
+    {
+      "id": "i28",
+      "phrase": "throw in the towel",
+      "literal": "tirar la toalla",
+      "meaning": "rendirse",
+      "example": "Don't throw in the towel yet."
+    },
+    {
+      "id": "i29",
+      "phrase": "wrap your head around",
+      "literal": "envolver tu cabeza alrededor de",
+      "meaning": "llegar a entender algo complicado",
+      "example": "I can't wrap my head around this tense."
+    },
+    {
+      "id": "i30",
+      "phrase": "back to square one",
+      "literal": "de vuelta a la casilla uno",
+      "meaning": "volver a empezar",
+      "example": "The file got deleted, so it's back to square one."
     }
   ]
 }

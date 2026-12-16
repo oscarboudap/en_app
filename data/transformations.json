@@ -220,6 +220,27 @@
         "The train might have been delayed."
       ],
       "r": "Possibility about the past: might + have + past participle. A passive adds 'been'."
+    },
+    {
+      "id": "r21",
+      "topic": "Participles",
+      "s": "As I was walking home, I realised I had forgotten my keys.",
+      "i": "Use an -ing clause.",
+      "m": [
+        "Walking home, I realised I had forgotten my keys.",
+        "Walking home, I realised I'd forgotten my keys."
+      ],
+      "r": "A participle clause replaces the 'as' clause when both actions share the same subject."
+    },
+    {
+      "id": "r22",
+      "topic": "Comparisons",
+      "s": "The sequel isn't as good as the original.",
+      "i": "Use 'than'.",
+      "m": [
+        "The original is better than the sequel."
+      ],
+      "r": "Not as + adj + as can be flipped: swap the subjects and use the comparative + than."
     }
   ]
 }

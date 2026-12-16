@@ -147,6 +147,286 @@
       "pos": "v",
       "translation": "abordar, afrontar",
       "example": "Let's tackle the hardest exercise first."
+    },
+    {
+      "id": "v21",
+      "term": "appeal",
+      "pos": "v/n",
+      "translation": "atraer; atractivo",
+      "example": "Pineapple on pizza does not appeal to me."
+    },
+    {
+      "id": "v22",
+      "term": "drawback",
+      "pos": "n",
+      "translation": "inconveniente",
+      "example": "The only drawback is the six-hour flight."
+    },
+    {
+      "id": "v23",
+      "term": "render",
+      "pos": "v",
+      "translation": "volver, dejar (+ adj)",
+      "example": "The glitch rendered the app completely useless."
+    },
+    {
+      "id": "v24",
+      "term": "prone to",
+      "pos": "adj",
+      "translation": "propenso/a a",
+      "example": "I'm prone to losing my keys in my own flat."
+    },
+    {
+      "id": "v25",
+      "term": "trivial",
+      "pos": "adj",
+      "translation": "trivial, insignificante",
+      "example": "Don't argue over trivial things like who finishes the {food}."
+    },
+    {
+      "id": "v26",
+      "term": "rigorous",
+      "pos": "adj",
+      "translation": "riguroso/a",
+      "example": "The exam was rigorous but fair."
+    },
+    {
+      "id": "v27",
+      "term": "mediocre",
+      "pos": "adj",
+      "translation": "mediocre",
+      "example": "The sequel was mediocre at best."
+    },
+    {
+      "id": "v28",
+      "term": "seamless",
+      "pos": "adj",
+      "translation": "fluido, sin fisuras",
+      "example": "The band made a seamless transition between songs."
+    },
+    {
+      "id": "v29",
+      "term": "pitfall",
+      "pos": "n",
+      "translation": "trampa, peligro",
+      "example": "A common pitfall is translating word for word."
+    },
+    {
+      "id": "v30",
+      "term": "endeavour",
+      "pos": "n",
+      "translation": "esfuerzo, empeño",
+      "example": "Learning a language is a lifelong endeavour."
+    },
+    {
+      "id": "v31",
+      "term": "compelling",
+      "pos": "adj",
+      "translation": "convincente; absorbente",
+      "example": "A compelling plot kept me up until 3 a.m."
+    },
+    {
+      "id": "v32",
+      "term": "plausible",
+      "pos": "adj",
+      "translation": "plausible",
+      "example": "His excuse sounded plausible until {pet} knocked the proof off the shelf."
+    },
+    {
+      "id": "v33",
+      "term": "notorious",
+      "pos": "adj",
+      "translation": "de mala fama",
+      "example": "The stage was notorious for its terrible sound."
+    },
+    {
+      "id": "v34",
+      "term": "scarce",
+      "pos": "adj",
+      "translation": "escaso/a",
+      "example": "Good seats were scarce, so we stood."
+    },
+    {
+      "id": "v35",
+      "term": "breakthrough",
+      "pos": "n",
+      "translation": "avance decisivo",
+      "example": "Learning to think in English was my breakthrough."
+    },
+    {
+      "id": "v36",
+      "term": "fluctuate",
+      "pos": "v",
+      "translation": "fluctuar",
+      "example": "My motivation fluctuates with the weather."
+    },
+    {
+      "id": "v37",
+      "term": "reckon",
+      "pos": "v",
+      "translation": "creer, suponer (coloq.)",
+      "example": "I reckon {sis} will win the quiz tonight."
+    },
+    {
+      "id": "v38",
+      "term": "sceptical",
+      "pos": "adj",
+      "translation": "escéptico/a",
+      "example": "I'm sceptical about miracle diets and miracle apps."
+    },
+    {
+      "id": "v39",
+      "term": "foster",
+      "pos": "v",
+      "translation": "fomentar",
+      "example": "Good teachers foster curiosity."
+    },
+    {
+      "id": "v40",
+      "term": "reinforce",
+      "pos": "v",
+      "translation": "reforzar",
+      "example": "Songs reinforce vocabulary better than lists do."
+    },
+    {
+      "id": "v41",
+      "term": "oblige",
+      "pos": "v",
+      "translation": "obligar",
+      "example": "I felt obliged to laugh at his joke."
+    },
+    {
+      "id": "v42",
+      "term": "spot",
+      "pos": "v",
+      "translation": "divisar, detectar",
+      "example": "Can you spot the mistake in this sentence?"
+    },
+    {
+      "id": "v43",
+      "term": "lenient",
+      "pos": "adj",
+      "translation": "indulgente",
+      "example": "The referee was far too lenient."
+    },
+    {
+      "id": "v44",
+      "term": "vague",
+      "pos": "adj",
+      "translation": "vago/a, impreciso/a",
+      "example": "Her answer was vague, which is never a good sign."
+    },
+    {
+      "id": "v45",
+      "term": "whereas",
+      "pos": "conj",
+      "translation": "mientras que",
+      "example": "I love {food}, whereas {friend} prefers pasta."
+    },
+    {
+      "id": "v46",
+      "term": "hardly ever",
+      "pos": "adv",
+      "translation": "casi nunca",
+      "example": "{friend} hardly ever replies on time."
+    },
+    {
+      "id": "v47",
+      "term": "hence",
+      "pos": "adv",
+      "translation": "por lo tanto",
+      "example": "It was cheap, hence the huge queue."
+    },
+    {
+      "id": "v48",
+      "term": "sneak",
+      "pos": "v",
+      "translation": "colarse, moverse a hurtadillas",
+      "example": "{pet} sneaked into my suitcase again."
+    },
+    {
+      "id": "v49",
+      "term": "flaky",
+      "pos": "adj",
+      "translation": "informal: poco fiable",
+      "example": "{friend} is flaky: he cancels ten minutes before."
+    },
+    {
+      "id": "v50",
+      "term": "hassle",
+      "pos": "n",
+      "translation": "molestia, lío",
+      "example": "Parking was a real hassle."
+    },
+    {
+      "id": "v51",
+      "term": "knackered",
+      "pos": "adj",
+      "translation": "UK, coloq.: hecho/a polvo",
+      "example": "After the match I was absolutely knackered."
+    },
+    {
+      "id": "v52",
+      "term": "grab",
+      "pos": "v",
+      "translation": "coger, agarrar",
+      "example": "Let's grab a coffee before the gig."
+    },
+    {
+      "id": "v53",
+      "term": "crave",
+      "pos": "v",
+      "translation": "ansiar, tener antojo de",
+      "example": "I crave croquetas after midnight."
+    },
+    {
+      "id": "v54",
+      "term": "skim",
+      "pos": "v",
+      "translation": "leer por encima",
+      "example": "Skim the text first, then read it closely."
+    },
+    {
+      "id": "v55",
+      "term": "stand out",
+      "pos": "phr v",
+      "translation": "destacar",
+      "example": "Her voice really stands out on that track."
+    },
+    {
+      "id": "v56",
+      "term": "give up",
+      "pos": "phr v",
+      "translation": "rendirse, dejarlo",
+      "example": "Don't give up halfway through the chorus."
+    },
+    {
+      "id": "v57",
+      "term": "put up with",
+      "pos": "phr v",
+      "translation": "aguantar, soportar",
+      "example": "I can't put up with loud chewing during a film."
+    },
+    {
+      "id": "v58",
+      "term": "come across",
+      "pos": "phr v",
+      "translation": "encontrarse con; parecer",
+      "example": "He comes across as shy, but he is hilarious."
+    },
+    {
+      "id": "v59",
+      "term": "turn out",
+      "pos": "phr v",
+      "translation": "resultar, acabar siendo",
+      "example": "It turned out the file was empty."
+    },
+    {
+      "id": "v60",
+      "term": "get away with",
+      "pos": "phr v",
+      "translation": "salirse con la suya",
+      "example": "{pet} gets away with everything."
     }
   ]
 }
