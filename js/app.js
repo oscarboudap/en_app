@@ -133,12 +133,31 @@ function header(){
 }
 
 /* ---------- Claude ---------- */
+async function anthropicMessages(prompt,options){
+  options=options||{};
+  var key=options.apiKey||apiKey,timeoutMs=options.timeoutMs||30000;
+  if(!key)throw new Error('Introduce o guarda una clave de Anthropic.');
+  if(!navigator.onLine)throw new Error('Sin conexión: la API de Anthropic requiere internet.');
+  if(typeof AbortController==='undefined')throw new Error('Este navegador no permite limitar el tiempo de la solicitud.');
+  var controller=new AbortController(),timeout=setTimeout(function(){controller.abort()},timeoutMs),response,payload;
+  try{
+    try{
+      response=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:'claude-3-5-haiku-latest',max_tokens:options.maxTokens||1200,messages:[{role:'user',content:prompt}]}),signal:controller.signal});
+    }catch(error){
+      if(controller.signal.aborted||error.name==='AbortError')throw new Error('La solicitud a Anthropic superó el tiempo límite.');
+      throw new Error('No se pudo conectar con Anthropic: '+error.message);
+    }
+    try{payload=await response.json()}catch(error){throw new Error('Anthropic devolvió una respuesta que no es JSON válido.')}
+    if(!response.ok){var detail=payload&&payload.error&&payload.error.message;throw new Error('Error de Anthropic ('+response.status+'): '+(detail||'solicitud rechazada'))}
+    if(!payload||!Array.isArray(payload.content))throw new Error('Anthropic devolvió una respuesta con un formato inesperado.');
+    var text=payload.content.filter(function(block){return block&&block.type==='text'&&typeof block.text==='string'}).map(function(block){return block.text}).join('');
+    if(!text.trim())throw new Error('Anthropic no devolvió texto en la respuesta.');
+    return text;
+  }finally{clearTimeout(timeout)}
+}
 async function claudeJSON(prompt){
   if(apiKey){
-    if(!navigator.onLine)throw new Error('offline');
-    var response=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:'claude-3-5-haiku-latest',max_tokens:1200,messages:[{role:'user',content:TEACHER+prompt}]})});
-    if(!response.ok)throw new Error('Anthropic API error ('+response.status+')');
-    var payload=await response.json(),text=(payload.content||[]).filter(function(x){return x.type==='text'}).map(function(x){return x.text}).join('');
+    var text=await anthropicMessages(TEACHER+prompt);
     var json=text.match(/\{[\s\S]*\}|\[[\s\S]*\]/);if(!json)throw new Error('AI response was not valid JSON');return JSON.parse(json[0]);
   }
   if(!sample)throw new Error('nosample');
@@ -147,6 +166,17 @@ async function claudeJSON(prompt){
   var m=t.match(/\{[\s\S]*\}|\[[\s\S]*\]/);
   if(!m)throw new Error('parse');
   return JSON.parse(m[0]);
+}
+async function testAnthropicKey(){
+  var input=$('#apiKeyInput'),button=$('[data-act="testApiKey"]'),status=$('#apiTestStatus'),key=input.value.trim()||apiKey;
+  if(!key){status.textContent='Introduce una clave de Anthropic para probarla.';return}
+  if(!key.startsWith('sk-ant-')){status.textContent='La clave no parece una clave de Anthropic.';return}
+  button.disabled=true;status.textContent='Probando la conexión con Anthropic…';
+  try{
+    var result=await anthropicMessages('Reply with exactly: API test successful.',{apiKey:key,maxTokens:20,timeoutMs:15000});
+    status.textContent='Conexión correcta: '+result.trim().slice(0,120);
+  }catch(error){status.textContent='Error: '+error.message}
+  finally{button.disabled=false}
 }
 var TEACHER='You are a friendly, precise English teacher for a Spanish-speaking learner at B2 moving towards C1/C2 (Cambridge exams). Explanations are in English, short and clear. Reply with JSON only, no markdown fences. ';
 var NOCL='<p class="note warn" style="margin-top:10px">Aquí no hay conexión con Claude, así que te enseño las soluciones guardadas.</p>';
@@ -295,7 +325,7 @@ function rSpeak(){
   $('#p-speak').innerHTML='<div class="stack"><div><p class="mono mut">Track 9</p><h2>Hablar</h2></div><div class="card"><p class="mut">Escucha la frase, repítela en voz alta y compara el reconocimiento palabra por palabra.</p><p class="trick" id="speakTarget">'+esc(target)+'</p><div class="row"><button class="btn" data-say="'+encodeURIComponent(target)+'">Escuchar</button><button class="btn pri" data-act="speakStart">Grabar respuesta</button></div><div id="speakResult" style="margin-top:12px"></div><p class="mut" id="speakSupport"></p></div></div>';
 }
 function rSettings(){
-  $('#p-settings').innerHTML='<div class="stack"><div><p class="mono mut">Track 10</p><h2>Ajustes</h2></div><div class="card"><h3>Modo IA opcional</h3><p class="mut">La clave se guarda únicamente en IndexedDB de este dispositivo y no se incluye en la copia de seguridad. Las solicitudes se envían directamente a Anthropic cuando usas una función de IA. La app sin clave funciona con su banco sin conexión.</p><p class="note warn" style="margin:10px 0">Aviso de coste: cada consulta puede generar cargos en tu cuenta de Anthropic. Para una petición breve, el coste suele ser bajo (estimación orientativa: menos de US$0.01; varía según modelo y longitud). Revisa las tarifas actuales antes de usarlo.</p><label class="lab" for="apiKeyInput">Clave de API de Anthropic</label><input id="apiKeyInput" type="password" autocomplete="off" placeholder="sk-ant-…"><div class="row" style="margin-top:10px"><button class="btn pri" data-act="saveApiKey">Guardar en este dispositivo</button><button class="btn" data-act="clearApiKey">Eliminar clave</button><span id="apiStatus" class="mut">'+(apiKey?'Clave cargada':'Sin clave almacenada')+'</span></div></div><div class="card"><h3>Respaldo</h3><p>Exportar datos no incluye la clave de API.</p><button class="btn" data-act="tab" data-t="today">Gestionar copia en Hoy</button></div></div>';
+  $('#p-settings').innerHTML='<div class="stack"><div><p class="mono mut">Track 10</p><h2>Ajustes</h2></div><div class="card"><h3>Modo IA opcional</h3><p class="mut">La clave se guarda únicamente en IndexedDB de este dispositivo y no se incluye en la copia de seguridad. Las solicitudes se envían directamente a Anthropic cuando usas una función de IA. La app sin clave funciona con su banco sin conexión.</p><p class="note warn" style="margin:10px 0">Aviso de coste: cada consulta puede generar cargos en tu cuenta de Anthropic. Para una petición breve, el coste suele ser bajo (estimación orientativa: menos de US$0.01; varía según modelo y longitud). Revisa las tarifas actuales antes de usarlo.</p><label class="lab" for="apiKeyInput">Clave de API de Anthropic</label><input id="apiKeyInput" type="password" autocomplete="off" placeholder="sk-ant-…"><div class="row" style="margin-top:10px"><button class="btn pri" data-act="saveApiKey">Guardar en este dispositivo</button><button class="btn" data-act="testApiKey" aria-label="Test key">Probar clave</button><button class="btn" data-act="clearApiKey">Eliminar clave</button><span id="apiStatus" class="mut">'+(apiKey?'Clave cargada':'Sin clave almacenada')+'</span></div><p id="apiTestStatus" class="note" role="status" aria-live="polite"></p></div><div class="card"><h3>Respaldo</h3><p>Exportar datos no incluye la clave de API.</p><button class="btn" data-act="tab" data-t="today">Gestionar copia en Hoy</button></div></div>';
 }
 
 /* ---------- TRACK 2: reformulate ---------- */
@@ -687,6 +717,7 @@ document.addEventListener('click',async function(e){
     recognition.onend=function(){if($('#speakSupport').textContent==='Escuchando…')$('#speakSupport').textContent='No se detectó una respuesta. Prueba otra vez en un lugar más silencioso.'};
     recognition.start();break}
   case 'saveApiKey':{var key=$('#apiKeyInput').value.trim();if(key&&!key.startsWith('sk-ant-')){toast('La clave no parece una clave de Anthropic');break}try{await saveApiKey(key);apiKey=key;$('#apiStatus').textContent=key?'Clave guardada solo en este dispositivo':'Sin clave almacenada';$('#apiKeyInput').value='';toast('Ajustes guardados')}catch(err){console.error(err);toast('No se pudo guardar en IndexedDB')}break}
+  case 'testApiKey':await testAnthropicKey();break;
   case 'clearApiKey':{try{await saveApiKey('');apiKey='';rSettings();toast('Clave eliminada')}catch(err){console.error(err);toast('No se pudo eliminar la clave')}break}
   case 'theme':{var cur=document.documentElement.getAttribute('data-theme');var dark=cur?cur==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',dark?'light':'dark');break}
   case 'saveProfile':{['pet','friend','sis','food'].forEach(function(k){var x=$('#pf-'+k).value.trim();if(x)P[k]=x});S.profile=P;var g=parseInt($('#pf-goal').value,10);if(g>=20&&g<=500)S.goal=g;build();save();header();rToday();toast('Perfil guardado');break}
