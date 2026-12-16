@@ -275,11 +275,11 @@ function rStats(){
   Object.keys(topics).forEach(function(topic){h+='<div class="wi"><b>'+esc(topic)+'</b><span class="t">'+Math.round(topics[topic].c/topics[topic].n*100)+'% · '+topics[topic].n+' intentos</span></div>'});
   if(!Object.keys(topics).length)h+='<p class="mut">Todavía no hay intentos guardados.</p>';
   h+='</div></div>';
-  var currentMonth=RAW.curriculum&&RAW.curriculum.items?RAW.curriculum.items[Math.min(35,S.lessonIndex||0)]:null;
+  var currentMonth=RAW.curriculum?RAW.curriculum[Math.min(35,S.lessonIndex||0)]:null;
   var weekNo=Math.floor((Date.now()-new Date((S.startDate||todayStr())+'T12:00:00'))/604800000)+1;
   h+='<div class="card"><h3>Ruta de 36 meses</h3>';
-  h+=currentMonth?'<p><b>Mes '+currentMonth.month+' · '+esc(currentMonth.level)+'</b>: '+esc(currentMonth.theme)+' — '+esc(currentMonth.grammar)+'</p>':'<p class="mut">Ruta curricular no disponible.</p>';
-  h+='<p class="mut">Semana '+weekNo+' de 156 · '+(weekNo%6===0?'Semana de simulacro':'Próximo simulacro en '+(6-weekNo%6)+' semanas')+'</p><details><summary>Ver los 36 temas</summary><ol>'+RAW.curriculum.items.map(function(m){return '<li>Mes '+m.month+' · '+esc(m.level)+' · '+esc(m.theme)+' · '+esc(m.grammar)+'</li>'}).join('')+'</ol></details></div>';
+  h+=currentMonth?'<p><b>Mes '+currentMonth.month+' · '+esc(currentMonth.level)+'</b>: '+esc(currentMonth.theme)+'</p><p><b>Grammar:</b> '+esc(currentMonth.grammar)+'</p><p><b>Vocab:</b> '+esc(currentMonth.vocabTopics.join(', '))+'</p><p><b>Writing:</b> '+esc(currentMonth.writingTaskType)+' · <b>Exam focus:</b> '+esc(currentMonth.examSkillFocus)+'</p>':'<p class="mut">Ruta curricular no disponible.</p>';
+  h+='<p class="mut">Semana '+weekNo+' de 156 · '+(weekNo%6===0?'Semana de simulacro':'Próximo simulacro en '+(6-weekNo%6)+' semanas')+'</p><details><summary>Ver los 36 temas</summary><ol>'+RAW.curriculum.map(function(m){return '<li>Mes '+m.month+' · '+esc(m.level)+' · '+esc(m.theme)+'<br>'+esc(m.grammar)+' · '+esc(m.vocabTopics.join(', '))+' · '+esc(m.writingTaskType)+' · '+esc(m.examSkillFocus)+'</li>'}).join('')+'</ol></details></div>';
   h+='<div class="card"><h3>Actividad · últimos 90 días</h3><div class="heatmap">';
   for(var hi=89;hi>=0;hi--){var date=addDays(todayStr(),-hi),d=S.days[date],mins=d?Math.floor((d.seconds||0)/60):0;h+='<span title="'+date+': '+mins+' min" class="heat '+(mins>=60?'h3':mins>=30?'h2':mins>0?'h1':'')+'"></span>'}
   h+='</div></div><div class="card"><h3>Temas por reforzar</h3><div class="wlist">';

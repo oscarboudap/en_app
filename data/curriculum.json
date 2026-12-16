@@ -1,264 +1,519 @@
 {
   "schemaVersion": 1,
   "schema": {
+    "id": "string",
     "month": "number",
-    "level": "string",
+    "level": "B2+ | C1 | C2",
     "theme": "string",
     "grammar": "string",
-    "mockExamWeek": "boolean"
+    "vocabTopics": "string[]",
+    "writingTaskType": "string",
+    "examSkillFocus": "Use of English | listening | writing | speaking"
   },
   "items": [
     {
+      "id": "month-01",
       "month": 1,
       "level": "B2+",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "identity, family and changing relationships",
+      "grammar": "present perfect simple versus continuous",
+      "vocabTopics": [
+        "personality",
+        "family ties",
+        "emotional nuance"
+      ],
+      "writingTaskType": "informal email",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-02",
       "month": 2,
       "level": "B2+",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "learning strategies and memory",
+      "grammar": "negative adverbials with subject?auxiliary inversion",
+      "vocabTopics": [
+        "education",
+        "memory",
+        "learning strategies"
+      ],
+      "writingTaskType": "learning-habits article",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-03",
       "month": 3,
       "level": "B2+",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "biodiversity and ecosystem balance",
+      "grammar": "mixed conditionals and implied conditions",
+      "vocabTopics": [
+        "wildlife",
+        "habitats",
+        "conservation"
+      ],
+      "writingTaskType": "opinion essay",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-04",
       "month": 4,
       "level": "B2+",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "privacy, algorithms and digital consent",
+      "grammar": "passive reporting structures and impersonal passives",
+      "vocabTopics": [
+        "data privacy",
+        "artificial intelligence",
+        "cybersecurity"
+      ],
+      "writingTaskType": "technology policy report",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-05",
       "month": 5,
       "level": "B2+",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "career transitions and meaningful work",
+      "grammar": "gerund and infinitive patterns with meaning change",
+      "vocabTopics": [
+        "employment",
+        "career development",
+        "workplace skills"
+      ],
+      "writingTaskType": "career-change proposal",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-06",
       "month": 6,
       "level": "B2+",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "food systems, tradition and nutrition",
+      "grammar": "articles, quantifiers and generic reference",
+      "vocabTopics": [
+        "cuisine",
+        "nutrition",
+        "agriculture"
+      ],
+      "writingTaskType": "food-culture review",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-07",
       "month": 7,
       "level": "B2+",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "urban design and liveable neighbourhoods",
+      "grammar": "participle clauses for concise description",
+      "vocabTopics": [
+        "architecture",
+        "urban planning",
+        "public spaces"
+      ],
+      "writingTaskType": "urban-planning formal letter",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-08",
       "month": 8,
       "level": "B2+",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "responsible travel and local economies",
+      "grammar": "concession with although, despite and however",
+      "vocabTopics": [
+        "tourism",
+        "transport",
+        "local economies"
+      ],
+      "writingTaskType": "travel feature article",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-09",
       "month": 9,
       "level": "C1",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "scientific discovery and public responsibility",
+      "grammar": "cleft and pseudo-cleft structures for emphasis",
+      "vocabTopics": [
+        "research",
+        "scientific method",
+        "bioethics"
+      ],
+      "writingTaskType": "argumentative essay",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-10",
       "month": 10,
       "level": "C1",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "public policy and civic participation",
+      "grammar": "nominalisation and dense formal style",
+      "vocabTopics": [
+        "government",
+        "citizenship",
+        "public services"
+      ],
+      "writingTaskType": "civic policy briefing",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-11",
       "month": 11,
       "level": "C1",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "personal finance and consumer influence",
+      "grammar": "hedging with modals, adverbs and stance verbs",
+      "vocabTopics": [
+        "banking",
+        "consumer behaviour",
+        "advertising"
+      ],
+      "writingTaskType": "consumer-finance proposal",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-12",
       "month": 12,
       "level": "C1",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "performing arts and cultural investment",
+      "grammar": "prepositions in complex relative clauses",
+      "vocabTopics": [
+        "theatre",
+        "music",
+        "arts funding"
+      ],
+      "writingTaskType": "arts-funding review",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-13",
       "month": 13,
       "level": "C1",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "news ecosystems and evaluating evidence",
+      "grammar": "reported speech with tense and viewpoint choices",
+      "vocabTopics": [
+        "journalism",
+        "misinformation",
+        "media platforms"
+      ],
+      "writingTaskType": "media-literacy article",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-14",
       "month": 14,
       "level": "C1",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "migration stories and multiple identities",
+      "grammar": "mandative subjunctive and formal alternatives",
+      "vocabTopics": [
+        "migration",
+        "belonging",
+        "cultural identity"
+      ],
+      "writingTaskType": "migration advocacy letter",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-15",
       "month": 15,
       "level": "C1",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "healthy ageing and medical communication",
+      "grammar": "modal perfects for criticism, deduction and possibility",
+      "vocabTopics": [
+        "public health",
+        "medicine",
+        "longevity"
+      ],
+      "writingTaskType": "health communication report",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-16",
       "month": 16,
       "level": "C1",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "justice, rehabilitation and legal safeguards",
+      "grammar": "fronted limiting expressions and inversion",
+      "vocabTopics": [
+        "courts",
+        "crime",
+        "rehabilitation"
+      ],
+      "writingTaskType": "for-and-against essay",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-17",
       "month": 17,
       "level": "C1",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "wildlife protection and conservation trade-offs",
+      "grammar": "inverted conditionals without if",
+      "vocabTopics": [
+        "endangered species",
+        "conservation policy",
+        "ecotourism"
+      ],
+      "writingTaskType": "conservation strategy proposal",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-18",
       "month": 18,
       "level": "C1",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "educational access and social mobility",
+      "grammar": "ellipsis and substitution in cohesive discourse",
+      "vocabTopics": [
+        "scholarships",
+        "digital learning",
+        "social mobility"
+      ],
+      "writingTaskType": "education-access article",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-19",
       "month": 19,
       "level": "C1",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "transport innovation and the future of mobility",
+      "grammar": "future perfect and future continuous contrasts",
+      "vocabTopics": [
+        "electric vehicles",
+        "rail networks",
+        "mobility"
+      ],
+      "writingTaskType": "transport futures report",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-20",
       "month": 20,
       "level": "C1",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "historical memory and competing accounts",
+      "grammar": "narrative tense shifts and viewpoint distance",
+      "vocabTopics": [
+        "archives",
+        "oral history",
+        "historical interpretation"
+      ],
+      "writingTaskType": "historical biography review",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-21",
       "month": 21,
       "level": "C1",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "workplace culture and psychological safety",
+      "grammar": "gradable and non-gradable adjectives with modifiers",
+      "vocabTopics": [
+        "leadership",
+        "teamwork",
+        "workplace wellbeing"
+      ],
+      "writingTaskType": "workplace wellbeing proposal",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-22",
       "month": 22,
       "level": "C1",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "language contact and multilingual communities",
+      "grammar": "discourse markers for qualification and reformulation",
+      "vocabTopics": [
+        "bilingualism",
+        "language change",
+        "translation"
+      ],
+      "writingTaskType": "comparative synthesis essay",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-23",
       "month": 23,
       "level": "C1",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "public architecture and contested space",
+      "grammar": "comparative structures with the, by far and all the",
+      "vocabTopics": [
+        "heritage",
+        "housing",
+        "public architecture"
+      ],
+      "writingTaskType": "heritage consultation letter",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-24",
       "month": 24,
       "level": "C1",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "climate adaptation and resilient infrastructure",
+      "grammar": "complex passive constructions and agent suppression",
+      "vocabTopics": [
+        "renewable energy",
+        "flood resilience",
+        "climate policy"
+      ],
+      "writingTaskType": "climate resilience report",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-25",
       "month": 25,
       "level": "C2",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "philosophical arguments about knowledge",
+      "grammar": "stance and evidentiality through lexical grammar",
+      "vocabTopics": [
+        "epistemology",
+        "logic",
+        "certainty"
+      ],
+      "writingTaskType": "philosophical position essay",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-26",
       "month": 26,
       "level": "C2",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "international institutions and shared responsibility",
+      "grammar": "thematic progression across complex clauses",
+      "vocabTopics": [
+        "diplomacy",
+        "treaties",
+        "global governance"
+      ],
+      "writingTaskType": "global-governance proposal",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-27",
       "month": 27,
       "level": "C2",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "online identity and the boundaries of self",
+      "grammar": "reduced relative clauses and supplementive phrases",
+      "vocabTopics": [
+        "online identity",
+        "digital footprints",
+        "privacy"
+      ],
+      "writingTaskType": "digital identity feature article",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-28",
       "month": 28,
       "level": "C2",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "ambiguity, humour and interpretation",
+      "grammar": "lexical patterns that disambiguate complex sentences",
+      "vocabTopics": [
+        "wordplay",
+        "pragmatics",
+        "ambiguity"
+      ],
+      "writingTaskType": "language-and-humour review",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-29",
       "month": 29,
       "level": "C2",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "art criticism and the limits of interpretation",
+      "grammar": "concessive conditionals and counter-expectation",
+      "vocabTopics": [
+        "visual arts",
+        "criticism",
+        "interpretation"
+      ],
+      "writingTaskType": "critical exhibition review",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-30",
       "month": 30,
       "level": "C2",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "rhetoric, persuasion and public speech",
+      "grammar": "parallelism, antithesis and balanced structures",
+      "vocabTopics": [
+        "rhetoric",
+        "persuasion",
+        "public speaking"
+      ],
+      "writingTaskType": "persuasive speech",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-31",
       "month": 31,
       "level": "C2",
-      "theme": "identity and relationships",
-      "grammar": "tense review",
-      "mockExamWeek": false
+      "theme": "crisis communication and decision-making",
+      "grammar": "fronting and inversion for contrastive focus",
+      "vocabTopics": [
+        "emergency response",
+        "risk",
+        "decision-making"
+      ],
+      "writingTaskType": "crisis-response formal report",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-32",
       "month": 32,
       "level": "C2",
-      "theme": "education",
-      "grammar": "modals and deduction",
-      "mockExamWeek": true
+      "theme": "academic argument and disciplinary voice",
+      "grammar": "complex noun phrases and post-modification",
+      "vocabTopics": [
+        "academic research",
+        "methodology",
+        "citation"
+      ],
+      "writingTaskType": "academic research proposal",
+      "examSkillFocus": "Use of English"
     },
     {
+      "id": "month-33",
       "month": 33,
       "level": "C2",
-      "theme": "the natural world",
-      "grammar": "conditionals",
-      "mockExamWeek": true
+      "theme": "moral dilemmas in technology and medicine",
+      "grammar": "fine-grained modal hedging and degrees of obligation",
+      "vocabTopics": [
+        "bioethics",
+        "automation",
+        "accountability"
+      ],
+      "writingTaskType": "discursive ethics essay",
+      "examSkillFocus": "listening"
     },
     {
+      "id": "month-34",
       "month": 34,
       "level": "C2",
-      "theme": "technology",
-      "grammar": "inversion",
-      "mockExamWeek": false
+      "theme": "cultural memory and the reinterpretation of history",
+      "grammar": "aspectual choices in layered narrative time",
+      "vocabTopics": [
+        "commemoration",
+        "heritage",
+        "collective memory"
+      ],
+      "writingTaskType": "cultural-memory feature",
+      "examSkillFocus": "writing"
     },
     {
+      "id": "month-35",
       "month": 35,
       "level": "C2",
-      "theme": "work and society",
-      "grammar": "advanced clause structures",
-      "mockExamWeek": true
+      "theme": "evidence, uncertainty and responsible claims",
+      "grammar": "syntactic qualification and scope of assertion",
+      "vocabTopics": [
+        "statistics",
+        "scientific evidence",
+        "uncertainty"
+      ],
+      "writingTaskType": "analytical evidence report",
+      "examSkillFocus": "speaking"
     },
     {
+      "id": "month-36",
       "month": 36,
       "level": "C2",
-      "theme": "culture",
-      "grammar": "discourse and emphasis",
-      "mockExamWeek": true
+      "theme": "mastery: adapting English to audience and purpose",
+      "grammar": "register shifts across formal, neutral and conversational English",
+      "vocabTopics": [
+        "register",
+        "idiomatic precision",
+        "collocation"
+      ],
+      "writingTaskType": "portfolio of audience-adapted revisions",
+      "examSkillFocus": "Use of English"
     }
   ],
   "mockExamWeeks": [
