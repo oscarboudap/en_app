@@ -77,6 +77,7 @@ var D=null,P=null;
 function build(){
   var j=JSON.stringify(RAW).replace(/\{(pet|friend|sis|food)\}/g,function(m,k){return JSON.stringify(String(P[k]||'')).slice(1,-1)});
   D=JSON.parse(j);
+  STOP=new Set(D.stopWords||[]);
 }
 async function loadContent(){
   var files=['vocab','transformations','word-order','dictations','grammar-lessons','idioms','cloze','multiple-choice-cloze','word-formation','collocations','phrasal-verbs','listening-texts','writing-prompts','curriculum'];
@@ -94,6 +95,8 @@ async function loadContent(){
   RAW.gram=data['grammar-lessons'];
   RAW.idioms=data.idioms.map(function(x){return [x.phrase,x.literal,x.meaning,x.example]});
   RAW.roles=support.roles;RAW.colloq=support.colloquial;RAW.artists=support.artists;
+  RAW.learning=support.learning;RAW.greetings=support.greetings;RAW.dailyTasks=support.dailyTasks;
+  RAW.stopWords=support.stopWords;RAW.ai=support.ai;
   RAW.banks=data;RAW.curriculum=data.curriculum;
 }
 
@@ -156,16 +159,28 @@ async function anthropicMessages(prompt,options){
   }finally{clearTimeout(timeout)}
 }
 async function claudeJSON(prompt){
+  var fullPrompt=(D.ai.teacherInstruction||'')+prompt;
   if(apiKey){
-    var text=await anthropicMessages(TEACHER+prompt);
+    var text=await anthropicMessages(fullPrompt);
     var json=text.match(/\{[\s\S]*\}|\[[\s\S]*\]/);if(!json)throw new Error('AI response was not valid JSON');return JSON.parse(json[0]);
   }
   if(!sample)throw new Error('nosample');
-  var r=await sample(prompt,{cache:false});
+  var r=await sample(fullPrompt,{cache:false});
   var t=(r&&r.text)||'';
   var m=t.match(/\{[\s\S]*\}|\[[\s\S]*\]/);
   if(!m)throw new Error('parse');
   return JSON.parse(m[0]);
+}
+function aiPrompt(name,values){
+  var template=D.ai.prompts[name];
+  if(typeof template!=='string')throw new Error('No se encontró la plantilla de IA: '+name);
+  return template.replace(/\{([A-Za-z][A-Za-z0-9_]*)\}/g,function(token,key){
+    if(!Object.prototype.hasOwnProperty.call(values,key))throw new Error('Falta el valor de plantilla: '+key);
+    return String(values[key]);
+  });
+}
+function offlineNote(){
+  return '<p class="note warn" style="margin-top:10px">'+esc(D.ai.offlineHelp)+'</p>';
 }
 async function testAnthropicKey(){
   var input=$('#apiKeyInput'),button=$('[data-act="testApiKey"]'),status=$('#apiTestStatus'),key=input.value.trim()||apiKey;
@@ -173,13 +188,11 @@ async function testAnthropicKey(){
   if(!key.startsWith('sk-ant-')){status.textContent='La clave no parece una clave de Anthropic.';return}
   button.disabled=true;status.textContent='Probando la conexión con Anthropic…';
   try{
-    var result=await anthropicMessages('Reply with exactly: API test successful.',{apiKey:key,maxTokens:20,timeoutMs:15000});
+    var result=await anthropicMessages(D.ai.testRequest,{apiKey:key,maxTokens:20,timeoutMs:15000});
     status.textContent='Conexión correcta: '+result.trim().slice(0,120);
   }catch(error){status.textContent='Error: '+error.message}
   finally{button.disabled=false}
 }
-var TEACHER='You are a friendly, precise English teacher for a Spanish-speaking learner at B2 moving towards C1/C2 (Cambridge exams). Explanations are in English, short and clear. Reply with JSON only, no markdown fences. ';
-var NOCL='<p class="note warn" style="margin-top:10px">Aquí no hay conexión con Claude, así que te enseño las soluciones guardadas.</p>';
 
 /* ---------- navigation ---------- */
 function go(t){
@@ -210,9 +223,8 @@ function weekSvg(){
 }
 function rToday(){
   var d=day(),pct=Math.min(1,d.p/S.goal),C=2*Math.PI*52;
-  var tasks=[['reform',2,'Reformula 2 frases','reform'],['cards',10,'Repasa 10 tarjetas','vocab'],['dict',2,'Haz 2 dictados','ear'],['order',5,'Ordena 5 frases','order'],['extra',1,'Una canción o un minijuego de frases hechas','songs']];
-  var greet=[P.pet+' has already sat on the keyboard twice. Your turn.','Fifteen focused minutes beat fifty distracted ones. '+P.friend+' would be late anyway.','Today\'s forecast: 90% grammar, 10% '+P.food+'.','If '+P.pet+' can ignore you for hours, you can do one exercise.'];
-  var g=greet[new Date().getDate()%greet.length];
+  var tasks=D.dailyTasks;
+  var g=D.greetings[new Date().getDate()%D.greetings.length];
   var errs=S.errors.slice(-6).reverse();
   var h='<div class="stack">';
   h+='<div class="hero"><p class="mono" style="color:var(--hi)">Hoy · '+new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})+'</p><h2 style="margin-top:6px">'+esc(g)+'</h2></div>';
@@ -221,7 +233,7 @@ function rToday(){
   h+='<div class="card row" style="flex-wrap:nowrap"><svg width="120" height="120" viewBox="0 0 120 120" aria-label="Progreso diario"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--soft)" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--acc)" stroke-width="12" stroke-dasharray="'+C+'" stroke-dashoffset="'+(C*(1-pct))+'" transform="rotate(-90 60 60)"/><text x="60" y="66" text-anchor="middle" font-size="22" font-weight="700">'+d.p+'</text></svg><div><p class="mono mut">Objetivo diario</p><p><b>'+d.p+'</b> de '+S.goal+' puntos</p><p class="mut">'+(pct>=1?'Objetivo cumplido.':'Te faltan '+(S.goal-d.p)+'.')+'</p></div></div></div>';
   h+='<div class="card"><h3>Tu semana</h3>'+weekSvg()+'</div>';
   h+='<div class="card"><h3>Tareas del día</h3><div style="margin-top:8px">';
-  tasks.forEach(function(t){var n=d[t[0]]||0,done=n>=t[1];h+='<div class="task'+(done?' done':'')+'"><span class="box">'+(done?'✓':'')+'</span><span class="tl">'+t[2]+'</span><span class="prog">'+Math.min(n,t[1])+'/'+t[1]+'</span><button class="btn sm" data-act="tab" data-t="'+t[3]+'">Ir</button></div>'});
+  tasks.forEach(function(t){var n=d[t.counter]||0,done=n>=t.target;h+='<div class="task'+(done?' done':'')+'"><span class="box">'+(done?'✓':'')+'</span><span class="tl">'+esc(t.label)+'</span><span class="prog">'+Math.min(n,t.target)+'/'+t.target+'</span><button class="btn sm" data-act="tab" data-t="'+esc(t.tab)+'">Ir</button></div>'});
   h+='</div></div>';
   h+='<div class="card"><h3>Errores recientes</h3><div style="margin-top:8px">';
   if(!errs.length)h+='<p class="mut">Aún no hay errores. Ya llegarán, y de ellos se aprende.</p>';
@@ -336,7 +348,7 @@ function exList(){
 function writingPromptHtml(){
   var bank=D.banks['writing-prompts']||[],item=bank[(new Date().getDate()-1)%bank.length];
   if(!item)return '<p class="mut">No hay prompts cargados.</p>';
-  return '<p class="trick">'+esc(item.taskType.toUpperCase())+' · '+esc(item.level)+'</p><p style="margin:10px 0">'+esc(item.prompt)+'</p><label class="lab" for="freeWriting">Tu respuesta</label><textarea id="freeWriting" rows="8" placeholder="Write your response in English…"></textarea><p class="mut">Revisa: ¿has respondido a todos los puntos? ¿Los párrafos están conectados? ¿El registro es adecuado?</p><button class="btn pri" data-act="writeCorrect">Corregir con IA</button><div id="writingResult" style="margin-top:10px"></div>';
+  return '<p class="trick">'+esc(item.taskType.toUpperCase())+' · '+esc(item.level)+'</p><p style="margin:10px 0">'+esc(item.prompt)+'</p><label class="lab" for="freeWriting">Tu respuesta</label><textarea id="freeWriting" rows="8" placeholder="'+esc(D.learning.writingPlaceholder)+'"></textarea><p class="mut">'+esc(D.learning.writingChecklist)+'</p><button class="btn pri" data-act="writeCorrect">Corregir con IA</button><div id="writingResult" style="margin-top:10px"></div>';
 }
 async function correctWriting(){
   var item=D.banks['writing-prompts'][(new Date().getDate()-1)%D.banks['writing-prompts'].length],text=$('#freeWriting').value.trim();
@@ -344,7 +356,7 @@ async function correctWriting(){
   if(!apiKey){toast('Guarda tu clave de Anthropic en Ajustes para activar la corrección IA');return}
   var out=$('#writingResult');out.innerHTML='<span class="spin"></span> Revisando tu texto…';
   try{
-    var result=await claudeJSON('Writing task: '+item.prompt+'\nStudent response: '+text+'\nCorrect the writing and explain important grammar, vocabulary, cohesion and register issues. Preserve the learner’s ideas. Return JSON {"corrected":"full improved response","explanation":"clear explanation in English","strengths":["..."],"priorities":["..."]}.');
+    var result=await claudeJSON(aiPrompt('writingCorrection',{task:item.prompt,response:text}));
     if(result.corrected&&norm(result.corrected)!==norm(text))recErr('writing',item.taskType,text,result.corrected);
     out.innerHTML='<div class="note"><h3>Versión revisada</h3><p>'+esc(result.corrected||'')+'</p><p class="mut" style="margin-top:8px">'+esc(result.explanation||'')+'</p><b>Strengths</b><ul>'+(result.strengths||[]).map(esc).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><b>Next steps</b><ul>'+(result.priorities||[]).map(esc).map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>';
     award(null,5);
@@ -370,7 +382,7 @@ function examPracticeHtml(){
     h+='<p style="font-size:20px;margin:12px 0">'+esc(item.sentence)+'</p><p class="mono mut">Word given: '+esc(item.baseWord)+'</p><label class="lab" for="examAnswer">Tu respuesta</label><input id="examAnswer" autocomplete="off">';
   }else{
     var gap=block.kind==='cloze'?item.gap:item.gap;
-    h+='<p style="font-size:20px;margin:12px 0">'+esc(item.text)+'</p><p class="mut">'+esc(gap.prompt||'Choose the best answer.')+'</p>';
+    h+='<p style="font-size:20px;margin:12px 0">'+esc(item.text)+'</p><p class="mut">'+esc(gap.prompt||D.learning.multipleChoicePrompt)+'</p>';
     if(block.kind==='cloze')h+='<label class="lab" for="examAnswer">Escribe la palabra que falta</label><input id="examAnswer" autocomplete="off">';
     else h+='<div class="stack">'+gap.choices.map(function(choice){return '<button class="btn" data-act="examCheck" data-answer="'+encodeURIComponent(choice)+'" style="text-align:left">'+esc(choice)+'</button>'}).join('')+'</div>';
   }
@@ -408,7 +420,7 @@ function rReform(){
   }
   h+='<div class="card"><h3>Más ejercicios</h3><p class="mut" style="margin:6px 0 10px">Necesita Claude: crea 4 frases nuevas del tema elegido ('+esc(ui.rf==='All'?'mezcla':ui.rf)+').</p><div class="row"><button class="btn" data-act="rgen">Generar más</button><span id="rgenS"></span></div></div>';
   h+='<div class="card"><h3>Writing prompt</h3>'+writingPromptHtml()+'</div>';
-  h+='<div class="card"><h3>Corrige mis frases</h3><p class="mut" style="margin:6px 0 10px">Escribe una frase tuya en inglés. La IA la corrige si has guardado una clave; sin clave, usa las soluciones del banco.</p><label class="lab" for="myS">Tu frase</label><textarea id="myS" rows="2" placeholder="e.g. I am agree with you about the film"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-act="rmine">Corregir y reformular</button></div><div id="mineRes" style="margin-top:12px"></div></div>';
+  h+='<div class="card"><h3>Corrige mis frases</h3><p class="mut" style="margin:6px 0 10px">Escribe una frase tuya en inglés. La IA la corrige si has guardado una clave; sin clave, usa las soluciones del banco.</p><label class="lab" for="myS">Tu frase</label><textarea id="myS" rows="2" placeholder="'+esc(D.learning.writingExample)+'"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-act="rmine">Corregir y reformular</button></div><div id="mineRes" style="margin-top:12px"></div></div>';
   h+='</div>';
   $('#p-reform').innerHTML=h;
 }
@@ -422,7 +434,7 @@ async function reformCheck(){
   var res=$('#rres');res.innerHTML='<p style="margin-top:12px"><span class="spin"></span> Comprobando…</p>';
   var html='',oks=0;
   try{
-    var r=await claudeJSON(TEACHER+'Original sentence: "'+ex.s+'". Instruction given to the student: "'+ex.i+'". Student versions: '+JSON.stringify(vs)+'. For each version, decide if it is grammatical, natural, keeps the meaning and follows the instruction. Return {"results":[{"ok":true|false,"corrected":"corrected or confirmed version","explanation":"max 2 sentences naming the rule"}]} with one result per version, in order.');
+    var r=await claudeJSON(aiPrompt('checkTransformations',{sentence:ex.s,instruction:ex.i,versions:JSON.stringify(vs)}));
     var rs=r.results||[];
     vs.forEach(function(v,i){var x=rs[i]||{};var ok=!!x.ok;if(ok)oks++;else recErr('reformular',ex.s,v,x.corrected||ex.m[0]);
       html+='<div class="card flat" style="margin-top:10px"><span class="pill '+(ok?'ok':'bad')+'">'+(ok?'Correcta':'A mejorar')+'</span> <b>'+esc(v)+'</b>'+(ok?'':'<p class="good" style="margin-top:6px">→ '+esc(x.corrected||'')+'</p>')+'<p class="mut" style="margin-top:6px">'+esc(x.explanation||'')+'</p></div>'});
@@ -431,16 +443,17 @@ async function reformCheck(){
     var ms=ex.m.map(norm);
     vs.forEach(function(v){var ok=ms.indexOf(norm(v))>=0;if(ok)oks++;else recErr('reformular',ex.s,v,ex.m[0]);
       html+='<div class="card flat" style="margin-top:10px"><span class="pill '+(ok?'ok':'bad')+'">'+(ok?'Coincide':'No coincide con una solución')+'</span> <b>'+esc(v)+'</b></div>'});
-    html=NOCL+html+showSolutions(ex);
+    html=offlineNote()+html+showSolutions(ex);
   }
   S.exDone[ex.id]=1;award('reform',oks*5,oks,vs.length);
   ui.rres=html;res.innerHTML=html;
 }
 async function reformGen(){
   var s=$('#rgenS');s.innerHTML='<span class="spin"></span>';
-  var topic=ui.rf==='All'?pick(['Passive','Conditionals','Inversion','Reported speech','Relative clauses','Linkers','Wishes','Cleft','Modals','Participles']):ui.rf;
+  var topics=[];D.reform.forEach(function(item){if(item.topic&&topics.indexOf(item.topic)<0)topics.push(item.topic)});
+  var topic=ui.rf==='All'?pick(topics):ui.rf;
   try{
-    var r=await claudeJSON(TEACHER+'Create 4 new "rewrite the sentence" exercises on the grammar topic "'+topic+'" at C1 level. Use light humour and these personal details where natural: cat '+P.pet+', friend '+P.friend+', family member '+P.sis+', favourite food '+P.food+', five-a-side football, Arctic Monkeys. Return {"items":[{"s":"original sentence","i":"short instruction such as Start with ... / Use ... / Turn it into ...","m":["model answer 1","model answer 2"],"r":"one-sentence rule"}]}');
+    var r=await claudeJSON(aiPrompt('generateTransformations',{topic:topic}));
     (r.items||[]).forEach(function(it,k){if(it&&it.s&&it.i&&it.m&&it.m.length)S.extraEx.push({id:'x'+Date.now()+k,topic:topic,s:it.s,i:it.i,m:it.m,r:it.r||''})});
     save();toast('Ejercicios añadidos');rReform();
   }catch(e){s.innerHTML='<span class="mut">Esta función necesita Claude y no funciona en la app instalada. Practica con el banco que ya tienes.</span>'}
@@ -449,7 +462,7 @@ async function reformMine(){
   var t=$('#myS').value.trim();if(!t)return;
   var out=$('#mineRes');out.innerHTML='<span class="spin"></span> Claude está leyendo…';
   try{
-    var r=await claudeJSON(TEACHER+'Student sentence: "'+t+'". Correct it if needed, explain the main issue in at most 2 sentences, then give exactly 3 different ways to say it. Return {"corrected":"...","why":"...","versions":[{"label":"Formal","text":"..."},{"label":"Neutral","text":"..."},{"label":"Colloquial","text":"..."}]}');
+    var r=await claudeJSON(aiPrompt('correctSentence',{sentence:t}));
     if(norm(r.corrected)!==norm(t))recErr('mi frase',t,t,r.corrected);
     var h='<p><span class="pill '+(norm(r.corrected)===norm(t)?'ok':'bad')+'">'+(norm(r.corrected)===norm(t)?'Bien':'Corregida')+'</span> <b class="good">'+esc(r.corrected)+'</b> '+aud(r.corrected)+'</p><p class="mut" style="margin:6px 0">'+esc(r.why||'')+'</p>';
     (r.versions||[]).forEach(function(v){h+='<div class="wi"><span class="pill">'+esc(v.label)+'</span><div class="t">'+esc(v.text)+'</div>'+aud(v.text)+'</div>'});
@@ -563,7 +576,7 @@ function rSongs(){
   h+='</div></div></div>';
   $('#p-songs').innerHTML=h;
 }
-var STOP=new Set('the and that this with have from your they their there what when were would could about which these those them then than into just like been will shall because while where being does did done dont cant wont'.split(' '));
+var STOP=new Set();
 function gapSet(song){
   var toks=[],idx=0;
   song.lyrics.split('\n').forEach(function(line){(line.match(/[A-Za-z’']+/g)||[]).forEach(function(w){toks.push({w:w,i:idx++})})});
@@ -609,7 +622,7 @@ async function songGen(){
   var s=S.songs[ui.song],st=$('#songS');st.innerHTML=' <span class="spin"></span> Preparando la lección…';
   var n=s.lyrics.split('\n').filter(function(x){return x.trim()}).length;
   try{
-    var r=await claudeJSON(TEACHER+'The student pasted the lyrics of "'+s.title+'" by '+s.artist+' to study. Create a lesson. Never quote more than 4 consecutive words from the lyrics. Return {"about":"3-4 sentences on what the song is about","vocab":[{"w":"word or phrase","es":"traducción al español","ex":"your own example sentence, not from the lyrics"}] (8 items),"colloquial":[{"form":"colloquial form or slang from the lyrics","meaning":"meaning in Spanish and plain English"}] (up to 5),"grammar":[{"point":"grammar point","example":"short own example","explain":"2 sentences"}] (3 items),"rewrite":[{"line":number between 1 and '+n+' (non-empty line number),"task":"instruction like Put it in the passive / Report it / Use a conditional"}] (3 items),"questions":["comprehension or opinion question"] (4 items)}. Lyrics:\n'+s.lyrics.slice(0,6000));
+    var r=await claudeJSON(aiPrompt('createSongLesson',{title:s.title,artist:s.artist,lineCount:n,lyrics:s.lyrics.slice(0,6000)}));
     s.lesson=r;save();rSongs();award('extra',10);
   }catch(e){st.innerHTML='<p class="note warn" style="margin-top:10px">Crear la lección necesita Claude y no funciona en la app instalada. Los huecos de abajo sí funcionan.</p>'}
 }
@@ -621,7 +634,7 @@ async function claudeBatch(kind){
   if(!items.length){toast('Escribe alguna respuesta');return}
   res.innerHTML='<p style="margin-top:10px"><span class="spin"></span> Comprobando…</p>';
   try{
-    var r=await claudeJSON(TEACHER+'Correct these student answers about the song "'+s.title+'". Be kind. For each: is it correct and natural? Return {"results":[{"ok":true|false,"better":"improved version","explanation":"max 2 sentences naming the rule"}]} in order. Items: '+JSON.stringify(items));
+    var r=await claudeJSON(aiPrompt('checkSongAnswers',{title:s.title,items:JSON.stringify(items)}));
     var h='',oks=0;(r.results||[]).forEach(function(x,i){if(x.ok)oks++;else recErr('canción',items[i].prompt,items[i].answer,x.better||'');h+='<div class="card flat" style="margin-top:10px"><span class="pill '+(x.ok?'ok':'bad')+'">'+(x.ok?'Bien':'A mejorar')+'</span> <b>'+esc(items[i].answer)+'</b>'+(x.ok?'':'<p class="good" style="margin-top:6px">→ '+esc(x.better||'')+'</p>')+'<p class="mut">'+esc(x.explanation||'')+'</p></div>'});
     res.innerHTML=h;award('extra',oks*4);
   }catch(e){res.innerHTML='<p class="note warn" style="margin-top:10px">Esta corrección necesita Claude y no funciona en la app instalada.</p>'}
@@ -666,6 +679,10 @@ function igameRender(){
 
 /* ---------- TRACK 7: word order ---------- */
 function woAll(){return D.wo.concat(S.extraWO)}
+function wordOrderRules(){
+  var rules=[];woAll().forEach(function(item){if(item.rule&&rules.indexOf(item.rule)<0)rules.push(item.rule)});
+  return rules;
+}
 function woList(){var a=woAll();return ui.wf==='All'?a:a.filter(function(x){return x.rule===ui.wf})}
 function woSetup(){
   var l=woList();if(ui.wi>=l.length)ui.wi=0;var it=l[ui.wi];if(!it)return;
@@ -675,7 +692,7 @@ function woSetup(){
   ui.wpool=p;ui.wbuilt=[];ui.wres2=null;
 }
 function rOrder(){
-  var rules=['All'];woAll().forEach(function(x){if(rules.indexOf(x.rule)<0)rules.push(x.rule)});
+  var rules=['All'].concat(wordOrderRules());
   var l=woList(),it=l[ui.wi];
   if(it&&!ui.wpool.length&&!ui.wbuilt.length)woSetup();
   var h='<div class="stack"><div><p class="mono mut">Track 7</p><h2>Orden de palabras</h2></div>';
@@ -777,16 +794,16 @@ document.addEventListener('click',async function(e){
     var it4=woList()[ui.wi];if(ui.wpool.length){toast('Termina de ordenar la frase');break}
     var r2=$('#wres2');r2.innerHTML='<p style="margin-top:12px"><span class="spin"></span> Claude lo está revisando…</p>';
     try{
-      var res=await claudeJSON(TEACHER+'Spanish prompt: "'+it4.es+'". Reference English: "'+it4.a[0]+'". Student order: "'+woText()+'". Is the student sentence grammatical, natural and equivalent in meaning (ignore capitalisation and punctuation)? Return {"valid":true|false,"why":"max 2 sentences naming the word-order rule"}');
+      var res=await claudeJSON(aiPrompt('validateWordOrder',{spanish:it4.es,reference:it4.a[0],answer:woText()}));
       if(res.valid){S.woOk[it4.id]=(S.woOk[it4.id]||[]).concat([woText()]);save();award('order',8,1)}else{recErr('orden',it4.es,woText(),it4.a[0]);award('order',0,0)}
       ui.wres2='<p style="margin-top:12px"><span class="pill '+(res.valid?'ok':'bad')+'">'+(res.valid?'También vale':'No vale')+'</span></p><p class="mut" style="margin-top:6px">'+esc(res.why||'')+'</p>';
-    }catch(err){ui.wres2=NOCL+'<ul style="margin:8px 0 0 18px">'+it4.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+    }catch(err){ui.wres2=offlineNote()+'<ul style="margin:8px 0 0 18px">'+it4.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
     r2.innerHTML=ui.wres2;break}
   case 'wgen':{
     var sp=$('#wgenS');sp.innerHTML='<span class="spin"></span>';
-    var rule=ui.wf==='All'?pick(['Inversion','Indirect questions','Reported speech','Cleft sentences','Conditionals','Phrasal verbs']):ui.wf;
+    var rule=ui.wf==='All'?pick(wordOrderRules()):ui.wf;
     try{
-      var gr=await claudeJSON(TEACHER+'Create 4 word-order exercises on "'+rule+'" for a Spanish speaker at C1. Each has a Spanish sentence to translate (light humour; details you may use: cat '+P.pet+', friend '+P.friend+', '+P.sis+', '+P.food+', football, Arctic Monkeys) and 1 to 3 correct English orders. No commas or punctuation in the English. 6 to 12 words. Return {"items":[{"es":"...","a":["...","..."]}]}');
+      var gr=await claudeJSON(aiPrompt('generateWordOrder',{rule:rule}));
       (gr.items||[]).forEach(function(x,j){if(x&&x.es&&x.a&&x.a.length)S.extraWO.push({id:'xw'+Date.now()+j,rule:rule,es:x.es,a:x.a.map(function(s){return String(s).replace(/[.,;:!?]/g,'').trim()})})});
       save();toast('Frases añadidas');rOrder();
     }catch(err){sp.innerHTML='<span class="mut">Esta función necesita Claude y no funciona en la app instalada. Sigue con las frases del banco.</span>'}

@@ -3,7 +3,12 @@
   "schema": {
     "roles": "object",
     "colloquial": "item[]",
-    "artists": "item[]"
+    "artists": "item[]",
+    "learning": "object",
+    "greetings": "string[]",
+    "stopWords": "string[]",
+    "dailyTasks": "item[]",
+    "ai": "object"
   },
   "roles": {
     "s": "subject",
@@ -150,5 +155,45 @@
       "n": "Charli xcx",
       "why": "UK pop and club music. Great for slang, attitude and rhythm that speeds up and slows down."
     }
-  ]
+  ],
+  "learning": {
+    "writingChecklist": "Check: have you answered every point? Do the paragraphs link clearly? Is the register appropriate?",
+    "writingPlaceholder": "Write your response in English…",
+    "writingExample": "e.g. I am agree with you about the film",
+    "multipleChoicePrompt": "Choose the best answer."
+  },
+  "greetings": [
+    "{pet} has already sat on the keyboard twice. Your turn.",
+    "Fifteen focused minutes beat fifty distracted ones. {friend} would be late anyway.",
+    "Today's forecast: 90% grammar, 10% {food}.",
+    "If {pet} can ignore you for hours, you can do one exercise."
+  ],
+  "dailyTasks": [
+    {"counter":"reform","target":2,"label":"Reformula 2 frases","tab":"reform"},
+    {"counter":"cards","target":10,"label":"Repasa 10 tarjetas","tab":"vocab"},
+    {"counter":"dict","target":2,"label":"Haz 2 dictados","tab":"ear"},
+    {"counter":"order","target":5,"label":"Ordena 5 frases","tab":"order"},
+    {"counter":"extra","target":1,"label":"Una canción o un minijuego de frases hechas","tab":"songs"}
+  ],
+  "stopWords": [
+    "the","and","that","this","with","have","from","your","they","their","there",
+    "what","when","were","would","could","about","which","these","those","them",
+    "then","than","into","just","like","been","will","shall","because","while",
+    "where","being","does","did","done","dont","cant","wont"
+  ],
+  "ai": {
+    "teacherInstruction": "You are a friendly, precise English teacher for a Spanish-speaking learner at B2 moving towards C1/C2 (Cambridge exams). Explanations are in English, short and clear. Reply with JSON only, no markdown fences. ",
+    "testRequest": "Reply with exactly: API test successful.",
+    "offlineHelp": "Aquí no hay conexión con Claude, así que te enseño las soluciones guardadas.",
+    "prompts": {
+      "writingCorrection": "Writing task: {task}\nStudent response: {response}\nCorrect the writing and explain important grammar, vocabulary, cohesion and register issues. Preserve the learner’s ideas. Return JSON {\"corrected\":\"full improved response\",\"explanation\":\"clear explanation in English\",\"strengths\":[\"...\"],\"priorities\":[\"...\"]}.",
+      "checkTransformations": "Original sentence: \"{sentence}\". Instruction given to the student: \"{instruction}\". Student versions: {versions}. For each version, decide if it is grammatical, natural, keeps the meaning and follows the instruction. Return {\"results\":[{\"ok\":true|false,\"corrected\":\"corrected or confirmed version\",\"explanation\":\"max 2 sentences naming the rule\"}]} with one result per version, in order.",
+      "generateTransformations": "Create 4 new \"rewrite the sentence\" exercises on the grammar topic \"{topic}\" at C1 level. Use light humour and these personal details where natural: cat {pet}, friend {friend}, family member {sis}, favourite food {food}, five-a-side football, Arctic Monkeys. Return {\"items\":[{\"s\":\"original sentence\",\"i\":\"short instruction such as Start with ... / Use ... / Turn it into ...\",\"m\":[\"model answer 1\",\"model answer 2\"],\"r\":\"one-sentence rule\"}]}",
+      "correctSentence": "Student sentence: \"{sentence}\". Correct it if needed, explain the main issue in at most 2 sentences, then give exactly 3 different ways to say it. Return {\"corrected\":\"...\",\"why\":\"...\",\"versions\":[{\"label\":\"Formal\",\"text\":\"...\"},{\"label\":\"Neutral\",\"text\":\"...\"},{\"label\":\"Colloquial\",\"text\":\"...\"}]}",
+      "createSongLesson": "The student pasted the lyrics of \"{title}\" by {artist} to study. Create a lesson. Never quote more than 4 consecutive words from the lyrics. Return {\"about\":\"3-4 sentences on what the song is about\",\"vocab\":[{\"w\":\"word or phrase\",\"es\":\"traducción al español\",\"ex\":\"your own example sentence, not from the lyrics\"}] (8 items),\"colloquial\":[{\"form\":\"colloquial form or slang from the lyrics\",\"meaning\":\"meaning in Spanish and plain English\"}] (up to 5),\"grammar\":[{\"point\":\"grammar point\",\"example\":\"short own example\",\"explain\":\"2 sentences\"}] (3 items),\"rewrite\":[{\"line\":number between 1 and {lineCount} (non-empty line number),\"task\":\"instruction like Put it in the passive / Report it / Use a conditional\"}] (3 items),\"questions\":[\"comprehension or opinion question\"] (4 items)}. Lyrics:\n{lyrics}",
+      "checkSongAnswers": "Correct these student answers about the song \"{title}\". Be kind. For each: is it correct and natural? Return {\"results\":[{\"ok\":true|false,\"better\":\"improved version\",\"explanation\":\"max 2 sentences naming the rule\"}]} in order. Items: {items}",
+      "validateWordOrder": "Spanish prompt: \"{spanish}\". Reference English: \"{reference}\". Student order: \"{answer}\". Is the student sentence grammatical, natural and equivalent in meaning (ignore capitalisation and punctuation)? Return {\"valid\":true|false,\"why\":\"max 2 sentences naming the word-order rule\"}.",
+      "generateWordOrder": "Create 4 word-order exercises on \"{rule}\" for a Spanish speaker at C1. Each has a Spanish sentence to translate (light humour; details you may use: cat {pet}, friend {friend}, {sis}, {food}, football, Arctic Monkeys) and 1 to 3 correct English orders. No commas or punctuation in the English. 6 to 12 words. Return {\"items\":[{\"es\":\"...\",\"a\":[\"...\",\"...\"]}]}"
+    }
+  }
 }
