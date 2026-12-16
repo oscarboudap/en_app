@@ -4,128 +4,149 @@
     "id": "string",
     "collocation": "string",
     "meaning": "string",
-    "example": "string"
+    "example": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
       "id": "co1",
       "collocation": "make a decision",
       "meaning": "decidir",
-      "example": "We need to make a decision soon."
+      "example": "We need to make a decision soon.",
+      "level": "B2"
     },
     {
       "id": "co2",
       "collocation": "take responsibility",
       "meaning": "asumir la responsabilidad",
-      "example": "She took responsibility for the mistake."
+      "example": "She took responsibility for the mistake.",
+      "level": "B2"
     },
     {
       "id": "co3",
       "collocation": "reach an agreement",
       "meaning": "llegar a un acuerdo",
-      "example": "Both sides reached an agreement."
+      "example": "Both sides reached an agreement.",
+      "level": "B2"
     },
     {
       "id": "co4",
       "collocation": "highly unlikely",
       "meaning": "muy improbable",
-      "example": "It is highly unlikely to rain today."
+      "example": "It is highly unlikely to rain today.",
+      "level": "B2"
     },
     {
       "id": "co5",
       "collocation": "strong evidence",
       "meaning": "pruebas s?lidas",
-      "example": "There is strong evidence for the claim."
+      "example": "There is strong evidence for the claim.",
+      "level": "B2"
     },
     {
       "id": "co6",
       "collocation": "deeply concerned",
       "meaning": "muy preocupado/a",
-      "example": "Residents are deeply concerned about the plan."
+      "example": "Residents are deeply concerned about the plan.",
+      "level": "B2"
     },
     {
       "id": "co7",
       "collocation": "raise awareness",
       "meaning": "concienciar",
-      "example": "The campaign raised awareness of the issue."
+      "example": "The campaign raised awareness of the issue.",
+      "level": "B2"
     },
     {
       "id": "co8",
       "collocation": "meet a deadline",
       "meaning": "cumplir un plazo",
-      "example": "We worked late to meet the deadline."
+      "example": "We worked late to meet the deadline.",
+      "level": "C1"
     },
     {
       "id": "co9",
       "collocation": "play a role",
       "meaning": "desempe?ar un papel",
-      "example": "Education plays a key role in society."
+      "example": "Education plays a key role in society.",
+      "level": "C1"
     },
     {
       "id": "co10",
       "collocation": "pose a threat",
       "meaning": "suponer una amenaza",
-      "example": "The changes may pose a threat to wildlife."
+      "example": "The changes may pose a threat to wildlife.",
+      "level": "C1"
     },
     {
       "id": "co11",
       "collocation": "draw a conclusion",
       "meaning": "sacar una conclusi?n",
-      "example": "It is too early to draw a conclusion."
+      "example": "It is too early to draw a conclusion.",
+      "level": "C1"
     },
     {
       "id": "co12",
       "collocation": "gain experience",
       "meaning": "adquirir experiencia",
-      "example": "Volunteers gain valuable experience."
+      "example": "Volunteers gain valuable experience.",
+      "level": "C1"
     },
     {
       "id": "co13",
       "collocation": "widely available",
       "meaning": "ampliamente disponible",
-      "example": "The resource is widely available online."
+      "example": "The resource is widely available online.",
+      "level": "C1"
     },
     {
       "id": "co14",
       "collocation": "strongly recommend",
       "meaning": "recomendar encarecidamente",
-      "example": "I strongly recommend this book."
+      "example": "I strongly recommend this book.",
+      "level": "C1"
     },
     {
       "id": "co15",
       "collocation": "roughly equivalent",
       "meaning": "aproximadamente equivalente",
-      "example": "The two amounts are roughly equivalent."
+      "example": "The two amounts are roughly equivalent.",
+      "level": "C2"
     },
     {
       "id": "co16",
       "collocation": "serious consequences",
       "meaning": "consecuencias graves",
-      "example": "The decision could have serious consequences."
+      "example": "The decision could have serious consequences.",
+      "level": "C2"
     },
     {
       "id": "co17",
       "collocation": "take into account",
       "meaning": "tener en cuenta",
-      "example": "We should take all views into account."
+      "example": "We should take all views into account.",
+      "level": "C2"
     },
     {
       "id": "co18",
       "collocation": "considerable effort",
       "meaning": "esfuerzo considerable",
-      "example": "The repair required considerable effort."
+      "example": "The repair required considerable effort.",
+      "level": "C2"
     },
     {
       "id": "co19",
       "collocation": "closely related",
       "meaning": "estrechamente relacionado",
-      "example": "The topics are closely related."
+      "example": "The topics are closely related.",
+      "level": "C2"
     },
     {
       "id": "co20",
       "collocation": "a growing number",
       "meaning": "un n?mero creciente",
-      "example": "A growing number of people work remotely."
+      "example": "A growing number of people work remotely.",
+      "level": "C2"
     }
   ]
 }

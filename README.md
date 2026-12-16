@@ -20,7 +20,7 @@ Open `http://localhost:8000/`. Run the logic checks from `tests.html`.
 - `data/`: versioned JSON learning banks and 36-month curriculum.
 - `sw.js`: offline precache. Increment `V` whenever a release changes cached files.
 
-Learning bank files use a top-level `schemaVersion`, a `schema` description and an `items` array. Validate content changes in the app and `tests.html` before release.
+Learning bank files use a top-level `schemaVersion`, a `schema` description and an `items` array. Run `node tools/validate.mjs` before committing content changes; the same validator runs in the GitHub Actions workflow on pushes and pull requests. It checks schemas, required fields and answers, unique IDs and sentences, CEFR levels, and protected bank-size minimums.
 
 ## Progress and AI
 

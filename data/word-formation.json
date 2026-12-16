@@ -5,7 +5,8 @@
     "sentence": "string",
     "baseWord": "string",
     "answer": "string",
-    "topic": "string"
+    "topic": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -13,140 +14,160 @@
       "sentence": "The committee reached a ______ decision after lengthy debate.",
       "baseWord": "CONSIDER",
       "answer": "CONSIDERABLE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f2",
       "sentence": "The instructions were so ______ that several people made mistakes.",
       "baseWord": "AMBIGUITY",
       "answer": "AMBIGUOUS",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f3",
       "sentence": "Regular exercise can improve your overall ______.",
       "baseWord": "HEALTHY",
       "answer": "HEALTH",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f4",
       "sentence": "The building is easily ______ from the main road.",
       "baseWord": "ACCESS",
       "answer": "ACCESSIBLE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f5",
       "sentence": "She gave a very ______ explanation of the process.",
       "baseWord": "PERSUADE",
       "answer": "PERSUASIVE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f6",
       "sentence": "There has been a significant ______ in online learning.",
       "baseWord": "GROW",
       "answer": "GROWTH",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f7",
       "sentence": "The museum hopes to attract a more ______ audience.",
       "baseWord": "DIVERSITY",
       "answer": "DIVERSE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "B2"
     },
     {
       "id": "f8",
       "sentence": "It is ______ to finish the entire course in one day.",
       "baseWord": "POSSIBLE",
       "answer": "IMPOSSIBLE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f9",
       "sentence": "The new system is more ______ than the previous one.",
       "baseWord": "RELY",
       "answer": "RELIABLE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f10",
       "sentence": "The team celebrated their unexpected ______.",
       "baseWord": "SUCCEED",
       "answer": "SUCCESS",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f11",
       "sentence": "His comments were entirely ______ to the discussion.",
       "baseWord": "RELEVANCE",
       "answer": "IRRELEVANT",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f12",
       "sentence": "We were impressed by her ______ to detail.",
       "baseWord": "ATTEND",
       "answer": "ATTENTION",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f13",
       "sentence": "The figures are not completely ______.",
       "baseWord": "ACCURACY",
       "answer": "ACCURATE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f14",
       "sentence": "The campaign aims to raise public ______ of the issue.",
       "baseWord": "AWARE",
       "answer": "AWARENESS",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C1"
     },
     {
       "id": "f15",
       "sentence": "The company has expanded ______ over the past decade.",
       "baseWord": "CONSIDER",
       "answer": "CONSIDERABLY",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     },
     {
       "id": "f16",
       "sentence": "The guide offers a ______ account of local history.",
       "baseWord": "COMPREHEND",
       "answer": "COMPREHENSIVE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     },
     {
       "id": "f17",
       "sentence": "There is growing ______ about the effects of pollution.",
       "baseWord": "CONCERNED",
       "answer": "CONCERN",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     },
     {
       "id": "f18",
       "sentence": "The scheme was introduced to reduce social ______.",
       "baseWord": "EQUAL",
       "answer": "INEQUALITY",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     },
     {
       "id": "f19",
       "sentence": "The results were ______ different from what we had expected.",
       "baseWord": "SURPRISE",
       "answer": "SURPRISINGLY",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     },
     {
       "id": "f20",
       "sentence": "He answered every question with great ______.",
       "baseWord": "CONFIDENT",
       "answer": "CONFIDENCE",
-      "topic": "word formation"
+      "topic": "word formation",
+      "level": "C2"
     }
   ]
 }

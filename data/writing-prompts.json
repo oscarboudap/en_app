@@ -3,7 +3,7 @@
   "schema": {
     "id": "string",
     "taskType": "string",
-    "level": "string",
+    "level": "B2 | C1 | C2",
     "prompt": "string",
     "skills": "string[]"
   },

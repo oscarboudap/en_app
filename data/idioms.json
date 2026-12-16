@@ -5,7 +5,8 @@
     "phrase": "string",
     "literal": "string",
     "meaning": "string",
-    "example": "string"
+    "example": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -13,210 +14,240 @@
       "phrase": "spill the beans",
       "literal": "derramar las judías",
       "meaning": "contar un secreto",
-      "example": "{friend} spilled the beans about the surprise party."
+      "example": "{friend} spilled the beans about the surprise party.",
+      "level": "B2"
     },
     {
       "id": "i2",
       "phrase": "break the ice",
       "literal": "romper el hielo",
       "meaning": "relajar el ambiente inicial",
-      "example": "{pet} was the perfect way to break the ice."
+      "example": "{pet} was the perfect way to break the ice.",
+      "level": "B2"
     },
     {
       "id": "i3",
       "phrase": "a piece of cake",
       "literal": "un trozo de tarta",
       "meaning": "pan comido",
-      "example": "The exam was a piece of cake."
+      "example": "The exam was a piece of cake.",
+      "level": "B2"
     },
     {
       "id": "i4",
       "phrase": "under the weather",
       "literal": "bajo el tiempo",
       "meaning": "pachucho, malo",
-      "example": "I'm a bit under the weather today."
+      "example": "I'm a bit under the weather today.",
+      "level": "B2"
     },
     {
       "id": "i5",
       "phrase": "hit the nail on the head",
       "literal": "dar en la cabeza del clavo",
       "meaning": "dar en el clavo",
-      "example": "You hit the nail on the head with that diagnosis."
+      "example": "You hit the nail on the head with that diagnosis.",
+      "level": "B2"
     },
     {
       "id": "i6",
       "phrase": "once in a blue moon",
       "literal": "una vez en una luna azul",
       "meaning": "de uvas a peras",
-      "example": "{friend} replies once in a blue moon."
+      "example": "{friend} replies once in a blue moon.",
+      "level": "B2"
     },
     {
       "id": "i7",
       "phrase": "cost an arm and a leg",
       "literal": "costar un brazo y una pierna",
       "meaning": "costar un ojo de la cara",
-      "example": "The tickets cost an arm and a leg."
+      "example": "The tickets cost an arm and a leg.",
+      "level": "B2"
     },
     {
       "id": "i8",
       "phrase": "let the cat out of the bag",
       "literal": "soltar al gato de la bolsa",
       "meaning": "irse de la lengua",
-      "example": "Who let the cat out of the bag?"
+      "example": "Who let the cat out of the bag?",
+      "level": "B2"
     },
     {
       "id": "i9",
       "phrase": "bite the bullet",
       "literal": "morder la bala",
       "meaning": "armarse de valor y hacerlo",
-      "example": "I had to bite the bullet and call the dentist."
+      "example": "I had to bite the bullet and call the dentist.",
+      "level": "B2"
     },
     {
       "id": "i10",
       "phrase": "the ball is in your court",
       "literal": "la pelota está en tu pista",
       "meaning": "te toca decidir a ti",
-      "example": "I've made my offer, so the ball is in your court."
+      "example": "I've made my offer, so the ball is in your court.",
+      "level": "B2"
     },
     {
       "id": "i11",
       "phrase": "kill two birds with one stone",
       "literal": "matar dos pájaros de una piedra",
       "meaning": "matar dos pájaros de un tiro",
-      "example": "Cycling to work kills two birds with one stone."
+      "example": "Cycling to work kills two birds with one stone.",
+      "level": "C1"
     },
     {
       "id": "i12",
       "phrase": "beat around the bush",
       "literal": "golpear alrededor del arbusto",
       "meaning": "andarse por las ramas",
-      "example": "Stop beating around the bush and tell me."
+      "example": "Stop beating around the bush and tell me.",
+      "level": "C1"
     },
     {
       "id": "i13",
       "phrase": "call it a day",
       "literal": "llamarlo un día",
       "meaning": "dejarlo por hoy",
-      "example": "We're knackered, so let's call it a day."
+      "example": "We're knackered, so let's call it a day.",
+      "level": "C1"
     },
     {
       "id": "i14",
       "phrase": "on the fence",
       "literal": "en la valla",
       "meaning": "indeciso/a",
-      "example": "I'm still on the fence about going."
+      "example": "I'm still on the fence about going.",
+      "level": "C1"
     },
     {
       "id": "i15",
       "phrase": "a blessing in disguise",
       "literal": "una bendición disfrazada",
       "meaning": "mal que por bien venga",
-      "example": "Missing that train was a blessing in disguise."
+      "example": "Missing that train was a blessing in disguise.",
+      "level": "C1"
     },
     {
       "id": "i16",
       "phrase": "burn the midnight oil",
       "literal": "quemar el aceite de medianoche",
       "meaning": "trasnochar trabajando",
-      "example": "I burned the midnight oil to finish the report."
+      "example": "I burned the midnight oil to finish the report.",
+      "level": "C1"
     },
     {
       "id": "i17",
       "phrase": "cut corners",
       "literal": "cortar esquinas",
       "meaning": "hacer algo a medias para ahorrar esfuerzo",
-      "example": "Never cut corners on safety."
+      "example": "Never cut corners on safety.",
+      "level": "C1"
     },
     {
       "id": "i18",
       "phrase": "get cold feet",
       "literal": "tener los pies fríos",
       "meaning": "echarse atrás por miedo",
-      "example": "He got cold feet the night before the gig."
+      "example": "He got cold feet the night before the gig.",
+      "level": "C1"
     },
     {
       "id": "i19",
       "phrase": "go the extra mile",
       "literal": "ir la milla extra",
       "meaning": "esforzarse más de lo esperado",
-      "example": "{sis} always goes the extra mile for her friends."
+      "example": "{sis} always goes the extra mile for her friends.",
+      "level": "C1"
     },
     {
       "id": "i20",
       "phrase": "hit the sack",
       "literal": "golpear el saco",
       "meaning": "irse a dormir",
-      "example": "I'm going to hit the sack."
+      "example": "I'm going to hit the sack.",
+      "level": "C1"
     },
     {
       "id": "i21",
       "phrase": "jump on the bandwagon",
       "literal": "saltar al carro de la banda",
       "meaning": "subirse al carro (de lo que está de moda)",
-      "example": "Everyone jumped on the bandwagon after the viral video."
+      "example": "Everyone jumped on the bandwagon after the viral video.",
+      "level": "C2"
     },
     {
       "id": "i22",
       "phrase": "miss the boat",
       "literal": "perder el barco",
       "meaning": "perder la oportunidad",
-      "example": "If you don't book now, you'll miss the boat."
+      "example": "If you don't book now, you'll miss the boat.",
+      "level": "C2"
     },
     {
       "id": "i23",
       "phrase": "on the ball",
       "literal": "en la pelota",
       "meaning": "espabilado/a, atento/a",
-      "example": "The new intern is really on the ball."
+      "example": "The new intern is really on the ball.",
+      "level": "C2"
     },
     {
       "id": "i24",
       "phrase": "pull someone's leg",
       "literal": "tirar de la pierna a alguien",
       "meaning": "tomarle el pelo a alguien",
-      "example": "Are you serious or are you pulling my leg?"
+      "example": "Are you serious or are you pulling my leg?",
+      "level": "C2"
     },
     {
       "id": "i25",
       "phrase": "see eye to eye",
       "literal": "ver ojo a ojo",
       "meaning": "estar de acuerdo",
-      "example": "{friend} and I don't always see eye to eye."
+      "example": "{friend} and I don't always see eye to eye.",
+      "level": "C2"
     },
     {
       "id": "i26",
       "phrase": "speak of the devil",
       "literal": "hablando del diablo",
       "meaning": "hablando del rey de Roma",
-      "example": "Speak of the devil, here comes {friend}, late as usual."
+      "example": "Speak of the devil, here comes {friend}, late as usual.",
+      "level": "C2"
     },
     {
       "id": "i27",
       "phrase": "the last straw",
       "literal": "la última paja",
       "meaning": "la gota que colma el vaso",
-      "example": "When {pet} ate my charger, that was the last straw."
+      "example": "When {pet} ate my charger, that was the last straw.",
+      "level": "C2"
     },
     {
       "id": "i28",
       "phrase": "throw in the towel",
       "literal": "tirar la toalla",
       "meaning": "rendirse",
-      "example": "Don't throw in the towel yet."
+      "example": "Don't throw in the towel yet.",
+      "level": "C2"
     },
     {
       "id": "i29",
       "phrase": "wrap your head around",
       "literal": "envolver tu cabeza alrededor de",
       "meaning": "llegar a entender algo complicado",
-      "example": "I can't wrap my head around this tense."
+      "example": "I can't wrap my head around this tense.",
+      "level": "C2"
     },
     {
       "id": "i30",
       "phrase": "back to square one",
       "literal": "de vuelta a la casilla uno",
       "meaning": "volver a empezar",
-      "example": "The file got deleted, so it's back to square one."
+      "example": "The file got deleted, so it's back to square one.",
+      "level": "C2"
     }
   ]
 }

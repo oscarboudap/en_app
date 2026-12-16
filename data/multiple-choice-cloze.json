@@ -7,7 +7,8 @@
     "gap": {
       "choices": "string[]",
       "answer": "string"
-    }
+    },
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -21,7 +22,8 @@
           "who"
         ],
         "answer": "which"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc2",
@@ -34,7 +36,8 @@
           "at"
         ],
         "answer": "in"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc3",
@@ -47,7 +50,8 @@
           "whereas"
         ],
         "answer": "nevertheless"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc4",
@@ -60,7 +64,8 @@
           "were preparing"
         ],
         "answer": "had prepared"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc5",
@@ -73,7 +78,8 @@
           "to discuss"
         ],
         "answer": "discussed"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc6",
@@ -86,7 +92,8 @@
           "met she"
         ],
         "answer": "did she meet"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc7",
@@ -99,7 +106,8 @@
           "however"
         ],
         "answer": "despite"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "mc8",
@@ -112,7 +120,8 @@
           "worry"
         ],
         "answer": "worrying"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc9",
@@ -125,7 +134,8 @@
           "of"
         ],
         "answer": "with"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc10",
@@ -138,7 +148,8 @@
           "would not miss"
         ],
         "answer": "would not have missed"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc11",
@@ -151,7 +162,8 @@
           "rise"
         ],
         "answer": "from rising"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc12",
@@ -164,7 +176,8 @@
           "I did realised"
         ],
         "answer": "did I realise"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc13",
@@ -177,7 +190,8 @@
           "during"
         ],
         "answer": "since"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc14",
@@ -190,7 +204,8 @@
           "read"
         ],
         "answer": "reading"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "mc15",
@@ -203,7 +218,8 @@
           "did we leave"
         ],
         "answer": "had we left"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "mc16",
@@ -216,7 +232,8 @@
           "who"
         ],
         "answer": "whose"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "mc17",
@@ -229,7 +246,8 @@
           "of"
         ],
         "answer": "for"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "mc18",
@@ -242,7 +260,8 @@
           "would know"
         ],
         "answer": "had known"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "mc19",
@@ -255,7 +274,8 @@
           "that"
         ],
         "answer": "which"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "mc20",
@@ -268,7 +288,8 @@
           "was"
         ],
         "answer": "being"
-      }
+      },
+      "level": "C2"
     }
   ]
 }

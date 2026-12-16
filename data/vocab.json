@@ -5,7 +5,8 @@
     "term": "string",
     "pos": "string",
     "translation": "string",
-    "example": "string"
+    "example": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -13,420 +14,480 @@
       "term": "reluctant",
       "pos": "adj",
       "translation": "reacio/a",
-      "example": "{friend} was reluctant to admit that {pet} had outsmarted him."
+      "example": "{friend} was reluctant to admit that {pet} had outsmarted him.",
+      "level": "B2"
     },
     {
       "id": "v2",
       "term": "thrive",
       "pos": "v",
       "translation": "prosperar; sentirse a gusto",
-      "example": "{pet} thrives on chaos and cardboard boxes."
+      "example": "{pet} thrives on chaos and cardboard boxes.",
+      "level": "B2"
     },
     {
       "id": "v3",
       "term": "overwhelmed",
       "pos": "adj",
       "translation": "abrumado/a",
-      "example": "I felt overwhelmed by the 14 tabs I had open."
+      "example": "I felt overwhelmed by the 14 tabs I had open.",
+      "level": "B2"
     },
     {
       "id": "v4",
       "term": "hinder",
       "pos": "v",
       "translation": "obstaculizar",
-      "example": "Slow wifi hinders my progress more than my grammar does."
+      "example": "Slow wifi hinders my progress more than my grammar does.",
+      "level": "B2"
     },
     {
       "id": "v5",
       "term": "undermine",
       "pos": "v",
       "translation": "socavar, minar",
-      "example": "Constant interruptions undermine your confidence."
+      "example": "Constant interruptions undermine your confidence.",
+      "level": "B2"
     },
     {
       "id": "v6",
       "term": "striking",
       "pos": "adj",
       "translation": "llamativo, sorprendente",
-      "example": "There is a striking similarity between that riff and early Arctic Monkeys."
+      "example": "There is a striking similarity between that riff and early Arctic Monkeys.",
+      "level": "B2"
     },
     {
       "id": "v7",
       "term": "cope with",
       "pos": "phr v",
       "translation": "sobrellevar, hacer frente a",
-      "example": "How do you cope with Monday mornings and a cat on your face?"
+      "example": "How do you cope with Monday mornings and a cat on your face?",
+      "level": "B2"
     },
     {
       "id": "v8",
       "term": "flaw",
       "pos": "n",
       "translation": "defecto, fallo",
-      "example": "The plan has one fatal flaw: it relies on {friend} being on time."
+      "example": "The plan has one fatal flaw: it relies on {friend} being on time.",
+      "level": "B2"
     },
     {
       "id": "v9",
       "term": "landmark",
       "pos": "n/adj",
       "translation": "hito; histórico",
-      "example": "It was a landmark album for British indie rock."
+      "example": "It was a landmark album for British indie rock.",
+      "level": "B2"
     },
     {
       "id": "v10",
       "term": "bear in mind",
       "pos": "phr",
       "translation": "tener en cuenta",
-      "example": "Bear in mind that the final starts at nine."
+      "example": "Bear in mind that the final starts at nine.",
+      "level": "B2"
     },
     {
       "id": "v11",
       "term": "shrug off",
       "pos": "phr v",
       "translation": "restar importancia a",
-      "example": "She shrugged off the criticism and kept playing."
+      "example": "She shrugged off the criticism and kept playing.",
+      "level": "B2"
     },
     {
       "id": "v12",
       "term": "fierce",
       "pos": "adj",
       "translation": "feroz, intenso",
-      "example": "The rivalry in our Sunday five-a-side league is fierce."
+      "example": "The rivalry in our Sunday five-a-side league is fierce.",
+      "level": "B2"
     },
     {
       "id": "v13",
       "term": "stumble upon",
       "pos": "phr v",
       "translation": "encontrar por casualidad",
-      "example": "I stumbled upon a brilliant band while looking for a phone charger."
+      "example": "I stumbled upon a brilliant band while looking for a phone charger.",
+      "level": "B2"
     },
     {
       "id": "v14",
       "term": "meaningful",
       "pos": "adj",
       "translation": "significativo",
-      "example": "Make your practice meaningful, not just long."
+      "example": "Make your practice meaningful, not just long.",
+      "level": "B2"
     },
     {
       "id": "v15",
       "term": "outcome",
       "pos": "n",
       "translation": "resultado",
-      "example": "The outcome of the match surprised everyone, especially the goalkeeper."
+      "example": "The outcome of the match surprised everyone, especially the goalkeeper.",
+      "level": "B2"
     },
     {
       "id": "v16",
       "term": "considerable",
       "pos": "adj",
       "translation": "considerable",
-      "example": "It took a considerable amount of coffee to finish that report."
+      "example": "It took a considerable amount of coffee to finish that report.",
+      "level": "B2"
     },
     {
       "id": "v17",
       "term": "rely on",
       "pos": "phr v",
       "translation": "depender de, confiar en",
-      "example": "You can't rely on autocorrect to save you."
+      "example": "You can't rely on autocorrect to save you.",
+      "level": "B2"
     },
     {
       "id": "v18",
       "term": "gradually",
       "pos": "adv",
       "translation": "poco a poco",
-      "example": "Gradually, my listening improved and the panic faded."
+      "example": "Gradually, my listening improved and the panic faded.",
+      "level": "B2"
     },
     {
       "id": "v19",
       "term": "insight",
       "pos": "n",
       "translation": "idea reveladora, perspectiva",
-      "example": "The documentary gave me real insight into how films are edited."
+      "example": "The documentary gave me real insight into how films are edited.",
+      "level": "B2"
     },
     {
       "id": "v20",
       "term": "tackle",
       "pos": "v",
       "translation": "abordar, afrontar",
-      "example": "Let's tackle the hardest exercise first."
+      "example": "Let's tackle the hardest exercise first.",
+      "level": "B2"
     },
     {
       "id": "v21",
       "term": "appeal",
       "pos": "v/n",
       "translation": "atraer; atractivo",
-      "example": "Pineapple on pizza does not appeal to me."
+      "example": "Pineapple on pizza does not appeal to me.",
+      "level": "C1"
     },
     {
       "id": "v22",
       "term": "drawback",
       "pos": "n",
       "translation": "inconveniente",
-      "example": "The only drawback is the six-hour flight."
+      "example": "The only drawback is the six-hour flight.",
+      "level": "C1"
     },
     {
       "id": "v23",
       "term": "render",
       "pos": "v",
       "translation": "volver, dejar (+ adj)",
-      "example": "The glitch rendered the app completely useless."
+      "example": "The glitch rendered the app completely useless.",
+      "level": "C1"
     },
     {
       "id": "v24",
       "term": "prone to",
       "pos": "adj",
       "translation": "propenso/a a",
-      "example": "I'm prone to losing my keys in my own flat."
+      "example": "I'm prone to losing my keys in my own flat.",
+      "level": "C1"
     },
     {
       "id": "v25",
       "term": "trivial",
       "pos": "adj",
       "translation": "trivial, insignificante",
-      "example": "Don't argue over trivial things like who finishes the {food}."
+      "example": "Don't argue over trivial things like who finishes the {food}.",
+      "level": "C1"
     },
     {
       "id": "v26",
       "term": "rigorous",
       "pos": "adj",
       "translation": "riguroso/a",
-      "example": "The exam was rigorous but fair."
+      "example": "The exam was rigorous but fair.",
+      "level": "C1"
     },
     {
       "id": "v27",
       "term": "mediocre",
       "pos": "adj",
       "translation": "mediocre",
-      "example": "The sequel was mediocre at best."
+      "example": "The sequel was mediocre at best.",
+      "level": "C1"
     },
     {
       "id": "v28",
       "term": "seamless",
       "pos": "adj",
       "translation": "fluido, sin fisuras",
-      "example": "The band made a seamless transition between songs."
+      "example": "The band made a seamless transition between songs.",
+      "level": "C1"
     },
     {
       "id": "v29",
       "term": "pitfall",
       "pos": "n",
       "translation": "trampa, peligro",
-      "example": "A common pitfall is translating word for word."
+      "example": "A common pitfall is translating word for word.",
+      "level": "C1"
     },
     {
       "id": "v30",
       "term": "endeavour",
       "pos": "n",
       "translation": "esfuerzo, empeño",
-      "example": "Learning a language is a lifelong endeavour."
+      "example": "Learning a language is a lifelong endeavour.",
+      "level": "C1"
     },
     {
       "id": "v31",
       "term": "compelling",
       "pos": "adj",
       "translation": "convincente; absorbente",
-      "example": "A compelling plot kept me up until 3 a.m."
+      "example": "A compelling plot kept me up until 3 a.m.",
+      "level": "C1"
     },
     {
       "id": "v32",
       "term": "plausible",
       "pos": "adj",
       "translation": "plausible",
-      "example": "His excuse sounded plausible until {pet} knocked the proof off the shelf."
+      "example": "His excuse sounded plausible until {pet} knocked the proof off the shelf.",
+      "level": "C1"
     },
     {
       "id": "v33",
       "term": "notorious",
       "pos": "adj",
       "translation": "de mala fama",
-      "example": "The stage was notorious for its terrible sound."
+      "example": "The stage was notorious for its terrible sound.",
+      "level": "C1"
     },
     {
       "id": "v34",
       "term": "scarce",
       "pos": "adj",
       "translation": "escaso/a",
-      "example": "Good seats were scarce, so we stood."
+      "example": "Good seats were scarce, so we stood.",
+      "level": "C1"
     },
     {
       "id": "v35",
       "term": "breakthrough",
       "pos": "n",
       "translation": "avance decisivo",
-      "example": "Learning to think in English was my breakthrough."
+      "example": "Learning to think in English was my breakthrough.",
+      "level": "C1"
     },
     {
       "id": "v36",
       "term": "fluctuate",
       "pos": "v",
       "translation": "fluctuar",
-      "example": "My motivation fluctuates with the weather."
+      "example": "My motivation fluctuates with the weather.",
+      "level": "C1"
     },
     {
       "id": "v37",
       "term": "reckon",
       "pos": "v",
       "translation": "creer, suponer (coloq.)",
-      "example": "I reckon {sis} will win the quiz tonight."
+      "example": "I reckon {sis} will win the quiz tonight.",
+      "level": "C1"
     },
     {
       "id": "v38",
       "term": "sceptical",
       "pos": "adj",
       "translation": "escéptico/a",
-      "example": "I'm sceptical about miracle diets and miracle apps."
+      "example": "I'm sceptical about miracle diets and miracle apps.",
+      "level": "C1"
     },
     {
       "id": "v39",
       "term": "foster",
       "pos": "v",
       "translation": "fomentar",
-      "example": "Good teachers foster curiosity."
+      "example": "Good teachers foster curiosity.",
+      "level": "C1"
     },
     {
       "id": "v40",
       "term": "reinforce",
       "pos": "v",
       "translation": "reforzar",
-      "example": "Songs reinforce vocabulary better than lists do."
+      "example": "Songs reinforce vocabulary better than lists do.",
+      "level": "C1"
     },
     {
       "id": "v41",
       "term": "oblige",
       "pos": "v",
       "translation": "obligar",
-      "example": "I felt obliged to laugh at his joke."
+      "example": "I felt obliged to laugh at his joke.",
+      "level": "C2"
     },
     {
       "id": "v42",
       "term": "spot",
       "pos": "v",
       "translation": "divisar, detectar",
-      "example": "Can you spot the mistake in this sentence?"
+      "example": "Can you spot the mistake in this sentence?",
+      "level": "C2"
     },
     {
       "id": "v43",
       "term": "lenient",
       "pos": "adj",
       "translation": "indulgente",
-      "example": "The referee was far too lenient."
+      "example": "The referee was far too lenient.",
+      "level": "C2"
     },
     {
       "id": "v44",
       "term": "vague",
       "pos": "adj",
       "translation": "vago/a, impreciso/a",
-      "example": "Her answer was vague, which is never a good sign."
+      "example": "Her answer was vague, which is never a good sign.",
+      "level": "C2"
     },
     {
       "id": "v45",
       "term": "whereas",
       "pos": "conj",
       "translation": "mientras que",
-      "example": "I love {food}, whereas {friend} prefers pasta."
+      "example": "I love {food}, whereas {friend} prefers pasta.",
+      "level": "C2"
     },
     {
       "id": "v46",
       "term": "hardly ever",
       "pos": "adv",
       "translation": "casi nunca",
-      "example": "{friend} hardly ever replies on time."
+      "example": "{friend} hardly ever replies on time.",
+      "level": "C2"
     },
     {
       "id": "v47",
       "term": "hence",
       "pos": "adv",
       "translation": "por lo tanto",
-      "example": "It was cheap, hence the huge queue."
+      "example": "It was cheap, hence the huge queue.",
+      "level": "C2"
     },
     {
       "id": "v48",
       "term": "sneak",
       "pos": "v",
       "translation": "colarse, moverse a hurtadillas",
-      "example": "{pet} sneaked into my suitcase again."
+      "example": "{pet} sneaked into my suitcase again.",
+      "level": "C2"
     },
     {
       "id": "v49",
       "term": "flaky",
       "pos": "adj",
       "translation": "informal: poco fiable",
-      "example": "{friend} is flaky: he cancels ten minutes before."
+      "example": "{friend} is flaky: he cancels ten minutes before.",
+      "level": "C2"
     },
     {
       "id": "v50",
       "term": "hassle",
       "pos": "n",
       "translation": "molestia, lío",
-      "example": "Parking was a real hassle."
+      "example": "Parking was a real hassle.",
+      "level": "C2"
     },
     {
       "id": "v51",
       "term": "knackered",
       "pos": "adj",
       "translation": "UK, coloq.: hecho/a polvo",
-      "example": "After the match I was absolutely knackered."
+      "example": "After the match I was absolutely knackered.",
+      "level": "C2"
     },
     {
       "id": "v52",
       "term": "grab",
       "pos": "v",
       "translation": "coger, agarrar",
-      "example": "Let's grab a coffee before the gig."
+      "example": "Let's grab a coffee before the gig.",
+      "level": "C2"
     },
     {
       "id": "v53",
       "term": "crave",
       "pos": "v",
       "translation": "ansiar, tener antojo de",
-      "example": "I crave croquetas after midnight."
+      "example": "I crave croquetas after midnight.",
+      "level": "C2"
     },
     {
       "id": "v54",
       "term": "skim",
       "pos": "v",
       "translation": "leer por encima",
-      "example": "Skim the text first, then read it closely."
+      "example": "Skim the text first, then read it closely.",
+      "level": "C2"
     },
     {
       "id": "v55",
       "term": "stand out",
       "pos": "phr v",
       "translation": "destacar",
-      "example": "Her voice really stands out on that track."
+      "example": "Her voice really stands out on that track.",
+      "level": "C2"
     },
     {
       "id": "v56",
       "term": "give up",
       "pos": "phr v",
       "translation": "rendirse, dejarlo",
-      "example": "Don't give up halfway through the chorus."
+      "example": "Don't give up halfway through the chorus.",
+      "level": "C2"
     },
     {
       "id": "v57",
       "term": "put up with",
       "pos": "phr v",
       "translation": "aguantar, soportar",
-      "example": "I can't put up with loud chewing during a film."
+      "example": "I can't put up with loud chewing during a film.",
+      "level": "C2"
     },
     {
       "id": "v58",
       "term": "come across",
       "pos": "phr v",
       "translation": "encontrarse con; parecer",
-      "example": "He comes across as shy, but he is hilarious."
+      "example": "He comes across as shy, but he is hilarious.",
+      "level": "C2"
     },
     {
       "id": "v59",
       "term": "turn out",
       "pos": "phr v",
       "translation": "resultar, acabar siendo",
-      "example": "It turned out the file was empty."
+      "example": "It turned out the file was empty.",
+      "level": "C2"
     },
     {
       "id": "v60",
       "term": "get away with",
       "pos": "phr v",
       "translation": "salirse con la suya",
-      "example": "{pet} gets away with everything."
+      "example": "{pet} gets away with everything.",
+      "level": "C2"
     }
   ]
 }

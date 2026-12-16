@@ -7,7 +7,8 @@
     "gap": {
       "prompt": "string",
       "answer": "string"
-    }
+    },
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -17,7 +18,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "which"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c2",
@@ -26,7 +28,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "in"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c3",
@@ -35,7 +38,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "nevertheless"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c4",
@@ -44,7 +48,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "had prepared"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c5",
@@ -53,7 +58,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "discussed"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c6",
@@ -62,7 +68,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "did she meet"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c7",
@@ -71,7 +78,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "despite"
-      }
+      },
+      "level": "B2"
     },
     {
       "id": "c8",
@@ -80,7 +88,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "worrying"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c9",
@@ -89,7 +98,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "with"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c10",
@@ -98,7 +108,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "would not have missed"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c11",
@@ -107,7 +118,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "from rising"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c12",
@@ -116,7 +128,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "did I realise"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c13",
@@ -125,7 +138,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "since"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c14",
@@ -134,7 +148,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "reading"
-      }
+      },
+      "level": "C1"
     },
     {
       "id": "c15",
@@ -143,7 +158,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "had we left"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "c16",
@@ -152,7 +168,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "whose"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "c17",
@@ -161,7 +178,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "for"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "c18",
@@ -170,7 +188,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "had known"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "c19",
@@ -179,7 +198,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "which"
-      }
+      },
+      "level": "C2"
     },
     {
       "id": "c20",
@@ -188,7 +208,8 @@
       "gap": {
         "prompt": "Complete the gap.",
         "answer": "being"
-      }
+      },
+      "level": "C2"
     }
   ]
 }

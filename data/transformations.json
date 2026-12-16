@@ -6,7 +6,8 @@
     "s": "string",
     "i": "string",
     "m": "string[]",
-    "r": "string"
+    "r": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -18,7 +19,8 @@
         "The gig was cancelled by the band at the last minute.",
         "The gig was cancelled at the last minute."
       ],
-      "r": "Passive = be + past participle. The 'by' agent is optional when it is obvious or unimportant."
+      "r": "Passive = be + past participle. The 'by' agent is optional when it is obvious or unimportant.",
+      "level": "B2"
     },
     {
       "id": "r2",
@@ -28,7 +30,8 @@
       "m": [
         "{pet} is said to hate Mondays."
       ],
-      "r": "Personal passive with reporting verbs: subject + is said / thought / believed + to-infinitive."
+      "r": "Personal passive with reporting verbs: subject + is said / thought / believed + to-infinitive.",
+      "level": "B2"
     },
     {
       "id": "r3",
@@ -38,7 +41,8 @@
       "m": [
         "Had I known the exam was today, I would have revised."
       ],
-      "r": "Third conditional can drop 'if' and invert: Had + subject + past participle."
+      "r": "Third conditional can drop 'if' and invert: Had + subject + past participle.",
+      "level": "B2"
     },
     {
       "id": "r4",
@@ -49,7 +53,8 @@
         "Unless you send the file, I can't open it.",
         "I can't open it unless you send the file."
       ],
-      "r": "'Unless' means 'if ... not', so the verb after it stays positive."
+      "r": "'Unless' means 'if ... not', so the verb after it stays positive.",
+      "level": "B2"
     },
     {
       "id": "r5",
@@ -59,7 +64,8 @@
       "m": [
         "Barely had I sat down when the fire alarm went off."
       ],
-      "r": "Negative adverbials at the start trigger inversion: auxiliary before subject."
+      "r": "Negative adverbials at the start trigger inversion: auxiliary before subject.",
+      "level": "B2"
     },
     {
       "id": "r6",
@@ -69,7 +75,8 @@
       "m": [
         "Rarely will you find a better {food} than my gran's."
       ],
-      "r": "Rarely / seldom / never at the start of a clause: auxiliary + subject + verb."
+      "r": "Rarely / seldom / never at the start of a clause: auxiliary + subject + verb.",
+      "level": "B2"
     },
     {
       "id": "r7",
@@ -79,7 +86,8 @@
       "m": [
         "Not until later did I realise that my phone was on silent."
       ],
-      "r": "'Not until' + time phrase, then auxiliary + subject. The auxiliary carries the tense."
+      "r": "'Not until' + time phrase, then auxiliary + subject. The auxiliary carries the tense.",
+      "level": "B2"
     },
     {
       "id": "r8",
@@ -90,7 +98,8 @@
         "{friend} said (that) he would call me the next day.",
         "{friend} said (that) he would call me the following day."
       ],
-      "r": "Backshift will → would, and shift the time words: tomorrow → the next / following day."
+      "r": "Backshift will → would, and shift the time words: tomorrow → the next / following day.",
+      "level": "B2"
     },
     {
       "id": "r9",
@@ -101,7 +110,8 @@
         "She asked me why I hadn't replied.",
         "She asked me why I had not replied."
       ],
-      "r": "Reported questions use statement order (no do/did, no inversion) and backshift the tense."
+      "r": "Reported questions use statement order (no do/did, no inversion) and backshift the tense.",
+      "level": "C1"
     },
     {
       "id": "r10",
@@ -113,7 +123,8 @@
         "The singer (whom) I met last year is from Sheffield.",
         "The singer that I met last year is from Sheffield."
       ],
-      "r": "A defining relative clause identifies the noun. The relative pronoun can be dropped when it is the object."
+      "r": "A defining relative clause identifies the noun. The relative pronoun can be dropped when it is the object.",
+      "level": "C1"
     },
     {
       "id": "r11",
@@ -124,7 +135,8 @@
         "My flatmate owns six guitars, none of which he ever plays.",
         "My flatmate owns six guitars, none of which he plays."
       ],
-      "r": "Quantifier + of + which/whom introduces a non-defining clause, separated by a comma."
+      "r": "Quantifier + of + which/whom introduces a non-defining clause, separated by a comma.",
+      "level": "C1"
     },
     {
       "id": "r12",
@@ -136,7 +148,8 @@
         "Despite the expensive tickets, we went anyway.",
         "Despite the tickets being expensive, we went."
       ],
-      "r": "Despite + noun phrase or -ing form (never a full clause with a finite verb)."
+      "r": "Despite + noun phrase or -ing form (never a full clause with a finite verb).",
+      "level": "C1"
     },
     {
       "id": "r13",
@@ -146,7 +159,8 @@
       "m": [
         "He trained hard so as to win the five-a-side final."
       ],
-      "r": "'So as to' + base verb expresses purpose, and the subject of both parts must be the same."
+      "r": "'So as to' + base verb expresses purpose, and the subject of both parts must be the same.",
+      "level": "C1"
     },
     {
       "id": "r14",
@@ -157,7 +171,8 @@
         "I wish I had learned to drive earlier.",
         "I wish I had learnt to drive earlier."
       ],
-      "r": "Wish + past perfect for regrets about the past."
+      "r": "Wish + past perfect for regrets about the past.",
+      "level": "C1"
     },
     {
       "id": "r15",
@@ -168,7 +183,8 @@
         "I wish you wouldn't always leave 14 tabs open.",
         "I wish you wouldn't leave 14 tabs open all the time."
       ],
-      "r": "Wish + would for annoying habits or things we want someone to change."
+      "r": "Wish + would for annoying habits or things we want someone to change.",
+      "level": "C1"
     },
     {
       "id": "r16",
@@ -178,7 +194,8 @@
       "m": [
         "I had my laptop fixed yesterday."
       ],
-      "r": "Causative: have + object + past participle when someone else does the job for us."
+      "r": "Causative: have + object + past participle when someone else does the job for us.",
+      "level": "C2"
     },
     {
       "id": "r17",
@@ -188,7 +205,8 @@
       "m": [
         "What annoys me most is {friend}'s lateness."
       ],
-      "r": "Wh-cleft: What + clause + be + focused element. It puts the emphasis at the end."
+      "r": "Wh-cleft: What + clause + be + focused element. It puts the emphasis at the end.",
+      "level": "C2"
     },
     {
       "id": "r18",
@@ -199,7 +217,8 @@
         "It was my keys that I lost, not my phone.",
         "It was my keys I lost, not my phone."
       ],
-      "r": "It-cleft: It + be + focused element + that-clause, good for contrast."
+      "r": "It-cleft: It + be + focused element + that-clause, good for contrast.",
+      "level": "C2"
     },
     {
       "id": "r19",
@@ -209,7 +228,8 @@
       "m": [
         "He must have forgotten the password."
       ],
-      "r": "Deduction about the past: must / can't / might + have + past participle."
+      "r": "Deduction about the past: must / can't / might + have + past participle.",
+      "level": "C2"
     },
     {
       "id": "r20",
@@ -219,7 +239,8 @@
       "m": [
         "The train might have been delayed."
       ],
-      "r": "Possibility about the past: might + have + past participle. A passive adds 'been'."
+      "r": "Possibility about the past: might + have + past participle. A passive adds 'been'.",
+      "level": "C2"
     },
     {
       "id": "r21",
@@ -230,7 +251,8 @@
         "Walking home, I realised I had forgotten my keys.",
         "Walking home, I realised I'd forgotten my keys."
       ],
-      "r": "A participle clause replaces the 'as' clause when both actions share the same subject."
+      "r": "A participle clause replaces the 'as' clause when both actions share the same subject.",
+      "level": "C2"
     },
     {
       "id": "r22",
@@ -240,7 +262,8 @@
       "m": [
         "The original is better than the sequel."
       ],
-      "r": "Not as + adj + as can be flipped: swap the subjects and use the comparative + than."
+      "r": "Not as + adj + as can be flipped: swap the subjects and use the comparative + than.",
+      "level": "C2"
     }
   ]
 }

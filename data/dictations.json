@@ -2,88 +2,109 @@
   "schemaVersion": 1,
   "schema": {
     "id": "string",
-    "text": "string"
+    "text": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
       "id": "d1",
-      "text": "Although the weather was awful, the outdoor concert went ahead as planned."
+      "text": "Although the weather was awful, the outdoor concert went ahead as planned.",
+      "level": "B2"
     },
     {
       "id": "d2",
-      "text": "By the time we arrived, the last seats had already been taken."
+      "text": "By the time we arrived, the last seats had already been taken.",
+      "level": "B2"
     },
     {
       "id": "d3",
-      "text": "If you had told me earlier, I could have helped you prepare."
+      "text": "If you had told me earlier, I could have helped you prepare.",
+      "level": "B2"
     },
     {
       "id": "d4",
-      "text": "She tends to put off difficult tasks until the very last minute."
+      "text": "She tends to put off difficult tasks until the very last minute.",
+      "level": "B2"
     },
     {
       "id": "d5",
-      "text": "Not only did the team win, but they also broke the league record."
+      "text": "Not only did the team win, but they also broke the league record.",
+      "level": "B2"
     },
     {
       "id": "d6",
-      "text": "The museum is worth visiting, especially if you are interested in local history."
+      "text": "The museum is worth visiting, especially if you are interested in local history.",
+      "level": "B2"
     },
     {
       "id": "d7",
-      "text": "I would rather walk home than wait another hour for the bus."
+      "text": "I would rather walk home than wait another hour for the bus.",
+      "level": "B2"
     },
     {
       "id": "d8",
-      "text": "We were surprised by how quickly the situation changed."
+      "text": "We were surprised by how quickly the situation changed.",
+      "level": "C1"
     },
     {
       "id": "d9",
-      "text": "The more carefully you listen, the easier the details become to recognise."
+      "text": "The more carefully you listen, the easier the details become to recognise.",
+      "level": "C1"
     },
     {
       "id": "d10",
-      "text": "He apologised for being late and promised it would not happen again."
+      "text": "He apologised for being late and promised it would not happen again.",
+      "level": "C1"
     },
     {
       "id": "d11",
-      "text": "Despite having little experience, she handled the interview confidently."
+      "text": "Despite having little experience, she handled the interview confidently.",
+      "level": "C1"
     },
     {
       "id": "d12",
-      "text": "It is essential that every applicant complete the form before Friday."
+      "text": "It is essential that every applicant complete the form before Friday.",
+      "level": "C1"
     },
     {
       "id": "d13",
-      "text": "They have been renovating the old theatre since the beginning of spring."
+      "text": "They have been renovating the old theatre since the beginning of spring.",
+      "level": "C1"
     },
     {
       "id": "d14",
-      "text": "Rarely have I heard such a convincing explanation of the problem."
+      "text": "Rarely have I heard such a convincing explanation of the problem.",
+      "level": "C1"
     },
     {
       "id": "d15",
-      "text": "We had barely started dinner when the doorbell rang."
+      "text": "We had barely started dinner when the doorbell rang.",
+      "level": "C2"
     },
     {
       "id": "d16",
-      "text": "The report highlights several issues that deserve further investigation."
+      "text": "The report highlights several issues that deserve further investigation.",
+      "level": "C2"
     },
     {
       "id": "d17",
-      "text": "Unless we leave now, we will miss the beginning of the performance."
+      "text": "Unless we leave now, we will miss the beginning of the performance.",
+      "level": "C2"
     },
     {
       "id": "d18",
-      "text": "Her latest novel explores the impact of technology on family life."
+      "text": "Her latest novel explores the impact of technology on family life.",
+      "level": "C2"
     },
     {
       "id": "d19",
-      "text": "Having reviewed the evidence, the panel reached a unanimous decision."
+      "text": "Having reviewed the evidence, the panel reached a unanimous decision.",
+      "level": "C2"
     },
     {
       "id": "d20",
-      "text": "What matters most is that everyone has an opportunity to contribute."
+      "text": "What matters most is that everyone has an opportunity to contribute.",
+      "level": "C2"
     }
   ]
 }

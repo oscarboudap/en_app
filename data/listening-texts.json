@@ -3,9 +3,9 @@
   "schema": {
     "id": "string",
     "title": "string",
-    "text": "80-200 words",
+    "text": "string",
     "level": "B2 | C1 | C2",
-    "questions": "3 multiple-choice questions with answers and explanations"
+    "questions": "object[]"
   },
   "items": [
     {

@@ -4,7 +4,8 @@
     "id": "string",
     "rule": "string",
     "es": "string",
-    "a": "string[]"
+    "a": "string[]",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -14,7 +15,8 @@
       "a": [
         "I always arrive late on Mondays",
         "On Mondays I always arrive late"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w2",
@@ -22,7 +24,8 @@
       "es": "¿Sabes a qué hora empieza el concierto?",
       "a": [
         "Do you know what time the concert starts"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w3",
@@ -31,7 +34,8 @@
       "a": [
         "Not only is he clever but he is also kind",
         "Not only is he clever but also kind"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w4",
@@ -40,7 +44,8 @@
       "a": [
         "Hardly had I arrived when it started to rain",
         "Barely had I arrived when it started to rain"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w5",
@@ -49,7 +54,8 @@
       "a": [
         "She told me she didn't know where my cat was",
         "She told me that she didn't know where my cat was"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w6",
@@ -60,7 +66,8 @@
         "Turn the light off please",
         "Please turn off the light",
         "Please turn the light off"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w7",
@@ -68,7 +75,8 @@
       "es": "Mi hermana tiene un precioso coche antiguo rojo.",
       "a": [
         "My sister has a lovely old red car"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w8",
@@ -78,7 +86,8 @@
         "Neither have I seen that series",
         "I haven't seen that series either",
         "I have not seen that series either"
-      ]
+      ],
+      "level": "B2"
     },
     {
       "id": "w9",
@@ -87,7 +96,8 @@
       "a": [
         "It isn't big enough for everyone",
         "It is not big enough for everyone"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w10",
@@ -96,7 +106,8 @@
       "a": [
         "What annoys me is his lateness",
         "What annoys me is his unpunctuality"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w11",
@@ -105,7 +116,8 @@
       "a": [
         "Never had I heard such a good song",
         "I had never heard such a good song"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w12",
@@ -115,7 +127,8 @@
         "If I had known the truth I would have told you",
         "Had I known the truth I would have told you",
         "I would have told you if I had known the truth"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w13",
@@ -124,7 +137,8 @@
       "a": [
         "He had his laptop fixed",
         "He got his laptop fixed"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w14",
@@ -133,7 +147,8 @@
       "a": [
         "Who did you give the present to",
         "To whom did you give the present"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w15",
@@ -142,7 +157,8 @@
       "a": [
         "{pet} always sleeps on the keyboard",
         "{pet} sleeps on the keyboard all the time"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w16",
@@ -151,7 +167,8 @@
       "a": [
         "The more I practise the better I speak",
         "The more I practice the better I speak"
-      ]
+      ],
+      "level": "C1"
     },
     {
       "id": "w17",
@@ -159,7 +176,8 @@
       "es": "Mi hermano normalmente toma caf? por la ma?ana.",
       "a": [
         "My brother usually drinks coffee in the morning"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w18",
@@ -167,7 +185,8 @@
       "es": "?Podr?as decirme d?nde est? la estaci?n?",
       "a": [
         "Could you tell me where the station is"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w19",
@@ -175,7 +194,8 @@
       "es": "Rara vez vemos una actuaci?n tan buena.",
       "a": [
         "Rarely do we see such a good performance"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w20",
@@ -183,7 +203,8 @@
       "es": "Si tuviera m?s tiempo, aprender?a italiano.",
       "a": [
         "If I had more time I would learn Italian"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w21",
@@ -191,7 +212,8 @@
       "es": "Apagaron las luces despu?s del concierto.",
       "a": [
         "They turned off the lights after the concert"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w22",
@@ -199,7 +221,8 @@
       "es": "Cuanto m?s leo, m?s palabras aprendo.",
       "a": [
         "The more I read the more words I learn"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w23",
@@ -207,7 +230,8 @@
       "es": "Me pregunt? si hab?a terminado el ejercicio.",
       "a": [
         "She asked me if I had finished the exercise"
-      ]
+      ],
+      "level": "C2"
     },
     {
       "id": "w24",
@@ -215,7 +239,8 @@
       "es": "Compr? una peque?a mesa redonda de madera.",
       "a": [
         "She bought a small round wooden table"
-      ]
+      ],
+      "level": "C2"
     }
   ]
 }

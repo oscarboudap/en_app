@@ -3,8 +3,9 @@
   "schema": {
     "id": "string",
     "title": "string",
-    "blocks": "token[][]",
-    "trick": "string"
+    "blocks": "string[][][]",
+    "trick": "string",
+    "level": "B2 | C1 | C2"
   },
   "items": [
     {
@@ -70,7 +71,8 @@
           ]
         ]
       ],
-      "trick": "Manner, then Place, then Time. Say M-P-T and the order sticks. Short before long."
+      "trick": "Manner, then Place, then Time. Say M-P-T and the order sticks. Short before long.",
+      "level": "B2"
     },
     {
       "id": "g2",
@@ -119,7 +121,8 @@
           ]
         ]
       ],
-      "trick": "Before the main verb, but after am / is / are and after the first auxiliary."
+      "trick": "Before the main verb, but after am / is / are and after the first auxiliary.",
+      "level": "B2"
     },
     {
       "id": "g3",
@@ -176,7 +179,8 @@
           ]
         ]
       ],
-      "trick": "Question word, auxiliary, subject, verb. If the question word IS the subject (Who broke it?), there is no auxiliary."
+      "trick": "Question word, auxiliary, subject, verb. If the question word IS the subject (Who broke it?), there is no auxiliary.",
+      "level": "B2"
     },
     {
       "id": "g4",
@@ -219,7 +223,8 @@
           ]
         ]
       ],
-      "trick": "After 'Do you know…' or 'I wonder…', drop do/does/did and don't invert. Treat it as a normal sentence."
+      "trick": "After 'Do you know…' or 'I wonder…', drop do/does/did and don't invert. Treat it as a normal sentence.",
+      "level": "B2"
     },
     {
       "id": "g5",
@@ -270,7 +275,8 @@
           ]
         ]
       ],
-      "trick": "Pick one: 'I haven't seen anything' or 'I have seen nothing'. Never both ('I haven't seen nothing')."
+      "trick": "Pick one: 'I haven't seen anything' or 'I have seen nothing'. Never both ('I haven't seen nothing').",
+      "level": "B2"
     },
     {
       "id": "g6",
@@ -301,7 +307,8 @@
           ]
         ]
       ],
-      "trick": "Inside the clause, order stays Subject + Verb. If the clause comes first, put a comma after it."
+      "trick": "Inside the clause, order stays Subject + Verb. If the clause comes first, put a comma after it.",
+      "level": "B2"
     },
     {
       "id": "g7",
@@ -358,7 +365,8 @@
           ]
         ]
       ],
-      "trick": "Negative or restrictive word first? Treat the sentence like a question: auxiliary, then subject."
+      "trick": "Negative or restrictive word first? Treat the sentence like a question: auxiliary, then subject.",
+      "level": "B2"
     },
     {
       "id": "g8",
@@ -383,7 +391,8 @@
           ]
         ]
       ],
-      "trick": "Use the present perfect for a present result; use the past simple with a finished past time."
+      "trick": "Use the present perfect for a present result; use the past simple with a finished past time.",
+      "level": "C1"
     },
     {
       "id": "g9",
@@ -404,7 +413,8 @@
           ]
         ]
       ],
-      "trick": "Use the past perfect for an event earlier than another past event."
+      "trick": "Use the past perfect for an event earlier than another past event.",
+      "level": "C1"
     },
     {
       "id": "g10",
@@ -425,7 +435,8 @@
           ]
         ]
       ],
-      "trick": "Use modal + have + past participle to make deductions about the past."
+      "trick": "Use modal + have + past participle to make deductions about the past.",
+      "level": "C1"
     },
     {
       "id": "g11",
@@ -460,7 +471,8 @@
           ]
         ]
       ],
-      "trick": "Use no article for general uncountable nouns and the for a specific reference."
+      "trick": "Use no article for general uncountable nouns and the for a specific reference.",
+      "level": "C1"
     },
     {
       "id": "g12",
@@ -485,7 +497,8 @@
           ]
         ]
       ],
-      "trick": "A verb immediately after a preposition takes the -ing form."
+      "trick": "A verb immediately after a preposition takes the -ing form.",
+      "level": "C1"
     },
     {
       "id": "g13",
@@ -510,7 +523,8 @@
           ]
         ]
       ],
-      "trick": "Use the + comparative in both clauses to describe linked change."
+      "trick": "Use the + comparative in both clauses to describe linked change.",
+      "level": "C1"
     },
     {
       "id": "g14",
@@ -535,7 +549,8 @@
           ]
         ]
       ],
-      "trick": "A perfect participle shows that the first action happened before the main clause."
+      "trick": "A perfect participle shows that the first action happened before the main clause.",
+      "level": "C1"
     },
     {
       "id": "g15",
@@ -556,7 +571,8 @@
           ]
         ]
       ],
-      "trick": "A what-cleft focuses the information after be."
+      "trick": "A what-cleft focuses the information after be.",
+      "level": "C2"
     },
     {
       "id": "g16",
@@ -577,7 +593,8 @@
           ]
         ]
       ],
-      "trick": "Use wish + past simple for an unreal or unwanted present situation."
+      "trick": "Use wish + past simple for an unreal or unwanted present situation.",
+      "level": "C2"
     },
     {
       "id": "g17",
@@ -598,7 +615,8 @@
           ]
         ]
       ],
-      "trick": "Use will be + -ing for an action in progress at a future time."
+      "trick": "Use will be + -ing for an action in progress at a future time.",
+      "level": "C2"
     },
     {
       "id": "g18",
@@ -619,7 +637,8 @@
           ]
         ]
       ],
-      "trick": "Use will have + past participle for completion before a future deadline."
+      "trick": "Use will have + past participle for completion before a future deadline.",
+      "level": "C2"
     },
     {
       "id": "g19",
@@ -644,7 +663,8 @@
           ]
         ]
       ],
-      "trick": "Although introduces a full clause; despite is followed by a noun or -ing form."
+      "trick": "Although introduces a full clause; despite is followed by a noun or -ing form.",
+      "level": "C2"
     },
     {
       "id": "g20",
@@ -669,7 +689,8 @@
           ]
         ]
       ],
-      "trick": "Whose expresses possession in a relative clause."
+      "trick": "Whose expresses possession in a relative clause.",
+      "level": "C2"
     }
   ]
 }
