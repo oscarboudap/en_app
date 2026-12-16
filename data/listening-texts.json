@@ -1,131 +1,832 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "schema": {
     "id": "string",
     "title": "string",
-    "text": "string",
-    "level": "string"
+    "text": "80-200 words",
+    "level": "B2 | C1 | C2",
+    "questions": "3 multiple-choice questions with answers and explanations"
   },
   "items": [
     {
       "id": "l1",
       "title": "A walking tour of York",
-      "text": "The guide explains how the city walls were built and why several gates still carry their original names. Visitors are advised to wear comfortable shoes.",
-      "level": "B2"
+      "text": "The guide began beside York’s city wall, explaining that Roman builders started it and later residents repaired it. At Bootham Bar, visitors learned how the gate once controlled entry and collected tolls from traders. The group followed a quieter section still used by residents walking to work. Several cobbled streets are steep, so comfortable shoes are recommended. The tour ends near the river, where people can stay for lunch or return to the station. A short question period follows, and the guide gives each visitor a map marking accessible routes and public toilets.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l1-q1",
+          "question": "When did construction of the wall begin?",
+          "choices": [
+            "In Roman times",
+            "Entry was controlled and tolls were collected",
+            "Some streets are steep and cobbled"
+          ],
+          "answer": "In Roman times",
+          "explanation": "The guide says Roman builders started the wall."
+        },
+        {
+          "id": "l1-q2",
+          "question": "What happened at Bootham Bar?",
+          "choices": [
+            "Entry was controlled and tolls were collected",
+            "Tickets sold out quickly",
+            "They changed the schedule without increasing capacity"
+          ],
+          "answer": "Entry was controlled and tolls were collected",
+          "explanation": "The gate controlled entry and collected traders’ tolls."
+        },
+        {
+          "id": "l1-q3",
+          "question": "Why are comfortable shoes recommended?",
+          "choices": [
+            "Some streets are steep and cobbled",
+            "To study wildlife responses to shoreline changes",
+            "Community groups requested media equipment"
+          ],
+          "answer": "Some streets are steep and cobbled",
+          "explanation": "The guide warns that several cobbled streets are steep."
+        }
+      ]
     },
     {
       "id": "l2",
       "title": "Community garden project",
-      "text": "Residents transformed an unused car park into a garden. The project now supplies fresh vegetables to a nearby community kitchen.",
-      "level": "C1"
+      "text": "When a supermarket closed, the neighbourhood lost one of its few places to buy fresh food. Residents proposed turning an empty car park into a garden, but the council worried about maintenance costs. A local charity helped the group prepare a budget and secure a three-year lease. Volunteers now grow vegetables in raised beds, and a nearby kitchen uses some produce for affordable meals. Weekend workshops introduce children to planting and composting. Organisers say the garden has become a meeting place as well as a source of food, helping neighbours who previously had little reason to meet.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l2-q1",
+          "question": "Why did residents want to create a garden?",
+          "choices": [
+            "Nearby access to fresh food had decreased",
+            "Staff should not be expected to answer at any hour",
+            "Their sleep patterns"
+          ],
+          "answer": "Nearby access to fresh food had decreased",
+          "explanation": "The supermarket closure left few nearby places to buy fresh food."
+        },
+        {
+          "id": "l2-q2",
+          "question": "How was the council’s concern addressed?",
+          "choices": [
+            "A charity helped with the budget and lease",
+            "Every twenty minutes",
+            "Market Street"
+          ],
+          "answer": "A charity helped with the budget and lease",
+          "explanation": "The charity helped prepare a budget and obtain a three-year lease."
+        },
+        {
+          "id": "l2-q3",
+          "question": "What do organisers value besides the vegetables?",
+          "choices": [
+            "The garden brings neighbours together",
+            "More cyclists and busier cafés",
+            "The weather and comparison data may affect the results"
+          ],
+          "answer": "The garden brings neighbours together",
+          "explanation": "They describe it as a meeting place as well as a source of food."
+        }
+      ]
     },
     {
       "id": "l3",
       "title": "A changing workplace",
-      "text": "A recent survey suggests that flexible hours improve staff satisfaction, although clear communication remains essential.",
-      "level": "C2"
+      "text": "A regional survey found that flexible hours were associated with higher staff satisfaction, though the findings were more complex than some headlines suggested. Employees valued shifting their start time when caring responsibilities or long commutes made fixed hours difficult. Teams, however, struggled to arrange meetings when colleagues had no shared availability. Researchers recommend a short daily period when everyone can be contacted, alongside freedom over the rest of the schedule. They also warn that flexibility must not imply answering messages at any hour. The report calls for clear boundaries and regular evaluation instead of one policy copied across every organisation.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l3-q1",
+          "question": "What made the survey findings more complex?",
+          "choices": [
+            "Flexible hours helped, but coordination remained difficult",
+            "Their total study time",
+            "Repeatedly retrieving words from memory"
+          ],
+          "answer": "Flexible hours helped, but coordination remained difficult",
+          "explanation": "Employees valued flexibility, while teams reported problems arranging meetings."
+        },
+        {
+          "id": "l3-q2",
+          "question": "What practical arrangement do researchers recommend?",
+          "choices": [
+            "A shared daily availability period",
+            "To help demonstrate use for future funding",
+            "It travelled far and was heavily taxed"
+          ],
+          "answer": "A shared daily availability period",
+          "explanation": "They recommend a brief period when everyone can be contacted."
+        },
+        {
+          "id": "l3-q3",
+          "question": "What boundary should employers protect?",
+          "choices": [
+            "Staff should not be expected to answer at any hour",
+            "By themes such as journeys and celebrations",
+            "Objects will be returned to their lenders"
+          ],
+          "answer": "Staff should not be expected to answer at any hour",
+          "explanation": "The report warns against treating flexibility as constant availability."
+        }
+      ]
     },
     {
       "id": "l4",
       "title": "The science of sleep",
-      "text": "Researchers found that keeping a regular bedtime may improve concentration. They recommend avoiding bright screens shortly before bed.",
-      "level": "B2"
+      "text": "Researchers asked volunteers to keep a sleep diary for four weeks. Those who went to bed at roughly the same time most nights reported finding it easier to concentrate in morning classes. The study did not prove that regular bedtimes alone caused the improvement; exercise, stress and work schedules may also have played a part. The team nevertheless recommends a consistent evening routine and dimmer lights before bed. It advises people to silence phone notifications overnight. Researchers plan a larger study that will measure sleep directly rather than rely only on diaries, allowing them to compare people’s reports with recorded patterns.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l4-q1",
+          "question": "What did participants record?",
+          "choices": [
+            "Their sleep patterns",
+            "Bird and plant sightings",
+            "To study wildlife responses to shoreline changes"
+          ],
+          "answer": "Their sleep patterns",
+          "explanation": "Volunteers kept a sleep diary for four weeks."
+        },
+        {
+          "id": "l4-q2",
+          "question": "Why are the findings not conclusive?",
+          "choices": [
+            "Other factors could also affect concentration",
+            "It alternated demanding work with shorter reviews",
+            "The time needed for writing"
+          ],
+          "answer": "Other factors could also affect concentration",
+          "explanation": "The researchers mention exercise, stress and work schedules as other influences."
+        },
+        {
+          "id": "l4-q3",
+          "question": "What will the next study do?",
+          "choices": [
+            "Measure sleep directly",
+            "It could damage the fragile surface and cost more",
+            "They wanted to help neighbours"
+          ],
+          "answer": "Measure sleep directly",
+          "explanation": "The planned study will measure sleep rather than rely only on diaries."
+        }
+      ]
     },
     {
       "id": "l5",
       "title": "Local music festival",
-      "text": "Organisers have added a second stage after tickets sold out earlier than expected. The final programme will be announced next week.",
-      "level": "C1"
+      "text": "Organisers of the Riverside Festival added a second stage after the first group of tickets sold out in less than a day. The extra space will host emerging local acts, while headline performers remain on the main stage. Rather than increase the site’s capacity, organisers extended the event by two hours and staggered performances. This followed residents’ concerns about traffic and noise near the park. The final programme will be announced next week. Ticket holders will receive the revised timetable by email, and unused tickets can be refunded until Friday. The organisers say the additional stage should improve the experience without overcrowding the site.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l5-q1",
+          "question": "Why was a second stage added?",
+          "choices": [
+            "Tickets sold out quickly",
+            "Expanding global trade",
+            "More cyclists and busier cafés"
+          ],
+          "answer": "Tickets sold out quickly",
+          "explanation": "The first group of tickets sold out in less than a day."
+        },
+        {
+          "id": "l5-q2",
+          "question": "How did organisers respond to residents?",
+          "choices": [
+            "They changed the schedule without increasing capacity",
+            "Do not leave food outdoors",
+            "Only a limited number of locations were studied"
+          ],
+          "answer": "They changed the schedule without increasing capacity",
+          "explanation": "They extended the event and staggered performances rather than increasing capacity."
+        },
+        {
+          "id": "l5-q3",
+          "question": "Until when can unused tickets be refunded?",
+          "choices": [
+            "Friday",
+            "Many residents could not visit during the day",
+            "Stay longer and attend curator talks"
+          ],
+          "answer": "Friday",
+          "explanation": "The passage says refunds are available until Friday."
+        }
+      ]
     },
     {
       "id": "l6",
       "title": "Learning a language",
-      "text": "Short daily practice can be more effective than a single long session because it gives learners frequent opportunities to retrieve information.",
-      "level": "C2"
+      "text": "A language centre compared learners who practised for fifteen minutes each day with those studying for a longer session once a week. Both groups spent a similar total amount of time, yet daily learners recalled more vocabulary a month later. Tutors believe repeated retrieval helped: learners had to bring words back to mind at regular intervals instead of simply rereading them. Short sessions still need a clear purpose, the centre stresses. It recommends mixing recall with listening and sentence-making, and recording mistakes for later review. A longer weekly session remains useful for discussion and extended writing, which need sustained attention.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l6-q1",
+          "question": "What was similar between the two groups?",
+          "choices": [
+            "Their total study time",
+            "Objects connected to personal stories",
+            "By themes such as journeys and celebrations"
+          ],
+          "answer": "Their total study time",
+          "explanation": "Both groups spent a similar total amount of time studying."
+        },
+        {
+          "id": "l6-q2",
+          "question": "What may explain the daily group’s stronger recall?",
+          "choices": [
+            "Repeatedly retrieving words from memory",
+            "New helpers shadow an experienced worker",
+            "Volunteers use reusable containers"
+          ],
+          "answer": "Repeatedly retrieving words from memory",
+          "explanation": "Tutors point to regular retrieval rather than simply rereading."
+        },
+        {
+          "id": "l6-q3",
+          "question": "What is a longer weekly session still useful for?",
+          "choices": [
+            "Discussion and extended writing",
+            "Ice makes maintenance difficult",
+            "Tourism supports the railway while limits protect the landscape"
+          ],
+          "answer": "Discussion and extended writing",
+          "explanation": "The passage says longer sessions suit discussion and extended writing."
+        }
+      ]
     },
     {
       "id": "l7",
       "title": "Public transport update",
-      "text": "Several bus routes will change next month. Passengers can check the revised timetable at the station or on the council website.",
-      "level": "B2"
+      "text": "From Monday, three bus routes in the eastern district will follow a revised timetable. The changes aim to improve connections with the hospital, where staff have reported missing the last bus after evening shifts. Most weekday services will leave five minutes earlier, while the number 14 will run every twenty minutes instead of every half hour. A temporary stop outside the library will close during roadworks, so passengers should use Market Street. Printed timetables are available at the station, and the council website includes a journey planner. The changes will be reviewed after six weeks.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l7-q1",
+          "question": "Why are the routes changing?",
+          "choices": [
+            "To improve links with the hospital",
+            "Keep one area visible and reproduce the pattern elsewhere",
+            "It could damage the fragile surface and cost more"
+          ],
+          "answer": "To improve links with the hospital",
+          "explanation": "The changes are intended to improve hospital connections."
+        },
+        {
+          "id": "l7-q2",
+          "question": "How often will the number 14 run?",
+          "choices": [
+            "Every twenty minutes",
+            "Course content and teaching arrangements",
+            "Use online tours and sample lectures"
+          ],
+          "answer": "Every twenty minutes",
+          "explanation": "The new frequency is every twenty minutes rather than every half hour."
+        },
+        {
+          "id": "l7-q3",
+          "question": "Where should passengers go while the library stop is closed?",
+          "choices": [
+            "Market Street",
+            "The garden brings neighbours together",
+            "Flexible hours helped, but coordination remained difficult"
+          ],
+          "answer": "Market Street",
+          "explanation": "Passengers are directed to the stop on Market Street."
+        }
+      ]
     },
     {
       "id": "l8",
       "title": "Coastal conservation",
-      "text": "Volunteers removed plastic waste from the beach and recorded wildlife sightings for a long-term conservation project.",
-      "level": "C1"
+      "text": "Volunteers spent Saturday clearing plastic from a stretch of coastline that is difficult to reach by road. They collected less rubbish than expected, but the team leader warned against interpreting this as proof that the beach is clean. Recent storms may have carried waste back out to sea, and some material may be buried beneath the sand. Alongside the clean-up, volunteers recorded bird and plant sightings on a standard form. Those observations will be compared with records from earlier years. The project aims to understand how wildlife responds to shoreline changes, not simply to count bags of rubbish.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l8-q1",
+          "question": "Why did the team leader question the low rubbish total?",
+          "choices": [
+            "Waste may have been carried away or buried",
+            "Whether smaller cafés can join without extra work",
+            "Many residents could not visit during the day"
+          ],
+          "answer": "Waste may have been carried away or buried",
+          "explanation": "Storms may have taken waste out to sea or it may be buried."
+        },
+        {
+          "id": "l8-q2",
+          "question": "What did volunteers record?",
+          "choices": [
+            "Bird and plant sightings",
+            "Entry was controlled and tolls were collected",
+            "Some streets are steep and cobbled"
+          ],
+          "answer": "Bird and plant sightings",
+          "explanation": "They recorded wildlife observations on a standard form."
+        },
+        {
+          "id": "l8-q3",
+          "question": "What is the project’s wider aim?",
+          "choices": [
+            "To study wildlife responses to shoreline changes",
+            "Tickets sold out quickly",
+            "They changed the schedule without increasing capacity"
+          ],
+          "answer": "To study wildlife responses to shoreline changes",
+          "explanation": "The project studies how wildlife responds to changes in the shoreline."
+        }
+      ]
     },
     {
       "id": "l9",
       "title": "A new library service",
-      "text": "The library now lends recording equipment as well as books. Members must complete a short introduction before borrowing specialist items.",
-      "level": "C2"
+      "text": "The central library has begun lending audio recorders, microphones and portable lights to community groups producing podcasts and short films. Borrowers must attend a twenty-minute induction before taking specialist equipment home. The session covers safe handling and explains how to return items on time; it is not a technical course. The library bought the equipment with a grant, but future funding will depend partly on evidence that it is being used. Staff are therefore asking borrowers to complete a brief survey after each loan. Books and ordinary media can still be borrowed without an induction.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l9-q1",
+          "question": "Why did the library introduce the service?",
+          "choices": [
+            "Community groups requested media equipment",
+            "Stone and timber",
+            "Ice makes maintenance difficult"
+          ],
+          "answer": "Community groups requested media equipment",
+          "explanation": "The service responds to groups making podcasts and short films."
+        },
+        {
+          "id": "l9-q2",
+          "question": "What does the induction explain?",
+          "choices": [
+            "Safe handling and returns",
+            "Staff should not be expected to answer at any hour",
+            "Their sleep patterns"
+          ],
+          "answer": "Safe handling and returns",
+          "explanation": "The induction covers safe handling and returning equipment."
+        },
+        {
+          "id": "l9-q3",
+          "question": "Why is feedback requested after each loan?",
+          "choices": [
+            "To help demonstrate use for future funding",
+            "Every twenty minutes",
+            "Market Street"
+          ],
+          "answer": "To help demonstrate use for future funding",
+          "explanation": "Future funding partly depends on evidence of equipment use."
+        }
+      ]
     },
     {
       "id": "l10",
       "title": "The history of tea",
-      "text": "Tea became widely popular in Britain during the eighteenth century, when improved trade links made it more affordable.",
-      "level": "B2"
+      "text": "Tea was known in Britain before the eighteenth century, but it remained expensive because it travelled a long way and was heavily taxed. As trade expanded, more tea arrived at ports such as London, and its price gradually fell. Drinking tea became fashionable among wealthier households first, then spread to a wider public. Tea gardens offered music and conversation as well as refreshments, making the drink part of social life. The tax was later reduced, helping limit smuggling. Historians note that tea’s popularity also depended on sugar and other imports, reflecting Britain’s expanding global trade.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l10-q1",
+          "question": "Why was tea initially expensive?",
+          "choices": [
+            "It travelled far and was heavily taxed",
+            "A charity helped with the budget and lease",
+            "The garden brings neighbours together"
+          ],
+          "answer": "It travelled far and was heavily taxed",
+          "explanation": "The text links the price to transport and taxation."
+        },
+        {
+          "id": "l10-q2",
+          "question": "What did tea gardens offer?",
+          "choices": [
+            "Music and conversation",
+            "Their total study time",
+            "Repeatedly retrieving words from memory"
+          ],
+          "answer": "Music and conversation",
+          "explanation": "Tea gardens offered music and conversation as well as refreshments."
+        },
+        {
+          "id": "l10-q3",
+          "question": "What wider development did tea’s popularity reflect?",
+          "choices": [
+            "Expanding global trade",
+            "To help demonstrate use for future funding",
+            "It travelled far and was heavily taxed"
+          ],
+          "answer": "Expanding global trade",
+          "explanation": "The passage connects tea and other imports with expanding trade."
+        }
+      ]
     },
     {
       "id": "l11",
       "title": "Cycling to work",
-      "text": "The new cycle lane has reduced journey times for many commuters. Local businesses have also reported an increase in morning customers.",
-      "level": "C1"
+      "text": "A protected cycle lane opened along the north side of the city last spring. Early counts show more people cycling through the area during the morning rush, and several nearby cafés report busier weekday breakfasts. The council says the evidence is encouraging but not conclusive: weather was unusually dry during the first month, and no comparison has been made with the same period last year. A second survey will track journeys in winter. Local businesses have asked for clearer loading times, since delivery vans sometimes block the lane. Planners say the review will consider safety and access together.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l11-q1",
+          "question": "What suggests the lane may be affecting the area?",
+          "choices": [
+            "More cyclists and busier cafés",
+            "Measure sleep directly",
+            "Tickets sold out quickly"
+          ],
+          "answer": "More cyclists and busier cafés",
+          "explanation": "Counts show more cyclists, and cafés report busier weekday mornings."
+        },
+        {
+          "id": "l11-q2",
+          "question": "Why is the council cautious?",
+          "choices": [
+            "The weather and comparison data may affect the results",
+            "Bird and plant sightings",
+            "To study wildlife responses to shoreline changes"
+          ],
+          "answer": "The weather and comparison data may affect the results",
+          "explanation": "The council notes unusual weather and the lack of a year-on-year comparison."
+        },
+        {
+          "id": "l11-q3",
+          "question": "What concern have businesses raised?",
+          "choices": [
+            "Delivery vans sometimes block the lane",
+            "The time needed for writing",
+            "To make the schedule resilient to interruptions"
+          ],
+          "answer": "Delivery vans sometimes block the lane",
+          "explanation": "Businesses say delivery vans sometimes obstruct the cycle lane."
+        }
+      ]
     },
     {
       "id": "l12",
       "title": "Planning a study week",
-      "text": "Tutors suggest alternating demanding tasks with shorter review activities to help students maintain focus throughout the week.",
-      "level": "C2"
+      "text": "Tutors tested a weekly study planner with adult learners preparing for professional exams. Instead of assigning one subject to each day, the planner alternated demanding activities with shorter review tasks. Participants said this helped them continue when their energy dipped, although some initially underestimated the time needed for writing. Tutors advise reserving brief sessions for recalling earlier material and protecting one longer block for tasks requiring sustained attention. They also recommend leaving a little unplanned time. A schedule that is too rigid, they argue, can turn one interruption into a reason to abandon the whole week.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l12-q1",
+          "question": "How did the planner arrange activities?",
+          "choices": [
+            "It alternated demanding work with shorter reviews",
+            "To improve links with the hospital",
+            "Every twenty minutes"
+          ],
+          "answer": "It alternated demanding work with shorter reviews",
+          "explanation": "The planner alternated demanding activities with review tasks."
+        },
+        {
+          "id": "l12-q2",
+          "question": "What did some participants underestimate?",
+          "choices": [
+            "The time needed for writing",
+            "Expanding global trade",
+            "More cyclists and busier cafés"
+          ],
+          "answer": "The time needed for writing",
+          "explanation": "Some learners initially underestimated writing time."
+        },
+        {
+          "id": "l12-q3",
+          "question": "Why leave some time unplanned?",
+          "choices": [
+            "To make the schedule resilient to interruptions",
+            "Only a limited number of locations were studied",
+            "Painted panels were discovered"
+          ],
+          "answer": "To make the schedule resilient to interruptions",
+          "explanation": "A small buffer can stop one interruption derailing the whole week."
+        }
+      ]
     },
     {
       "id": "l13",
       "title": "An unusual exhibition",
-      "text": "The gallery invited visitors to contribute everyday objects and explain the personal stories connected with them.",
-      "level": "B2"
+      "text": "The city gallery invited residents to lend an object that tells a personal story. More than two hundred people responded, bringing items ranging from a cracked football trophy to a recipe book covered in handwritten notes. Curators asked each lender to record a short audio description, which visitors can hear beside the display. The objects are not arranged by age or price; instead, they are grouped around themes such as journeys, celebrations and loss. A quiet room is available for people who want to listen without crowds. The gallery will return every object when the exhibition closes in September.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l13-q1",
+          "question": "What were residents invited to lend?",
+          "choices": [
+            "Objects connected to personal stories",
+            "Safe handling and returns",
+            "To help demonstrate use for future funding"
+          ],
+          "answer": "Objects connected to personal stories",
+          "explanation": "The gallery requested an object that tells a personal story."
+        },
+        {
+          "id": "l13-q2",
+          "question": "How are the displays organised?",
+          "choices": [
+            "By themes such as journeys and celebrations",
+            "Objects connected to personal stories",
+            "Objects will be returned to their lenders"
+          ],
+          "answer": "By themes such as journeys and celebrations",
+          "explanation": "The objects are grouped by themes rather than age or price."
+        },
+        {
+          "id": "l13-q3",
+          "question": "What will happen when the exhibition closes?",
+          "choices": [
+            "Objects will be returned to their lenders",
+            "Volunteers use reusable containers",
+            "They do not replace careful menu planning"
+          ],
+          "answer": "Objects will be returned to their lenders",
+          "explanation": "The gallery promises to return every object in September."
+        }
+      ]
     },
     {
       "id": "l14",
       "title": "Wildlife in the city",
-      "text": "Foxes have adapted to urban areas by changing their feeding habits, but experts advise residents not to leave food outdoors.",
-      "level": "C1"
+      "text": "Foxes have become a familiar sight in several neighbourhoods, but a study suggests they are changing their routines rather than simply becoming less cautious. Researchers used cameras near parks and housing estates. Foxes in busier areas were more active late at night, when fewer people were outside, while those near large parks continued to appear at dusk. Researchers advise residents not to leave food outdoors, as regular feeding may encourage animals to approach roads and buildings. They stress that the findings come from a limited number of locations and may not describe every urban fox population.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l14-q1",
+          "question": "What did researchers observe in busier areas?",
+          "choices": [
+            "Foxes were more active late at night",
+            "Delivery vans sometimes block the lane",
+            "It alternated demanding work with shorter reviews"
+          ],
+          "answer": "Foxes were more active late at night",
+          "explanation": "The study found increased late-night activity in busier areas."
+        },
+        {
+          "id": "l14-q2",
+          "question": "What do researchers advise residents?",
+          "choices": [
+            "Do not leave food outdoors",
+            "It could damage the fragile surface and cost more",
+            "They wanted to help neighbours"
+          ],
+          "answer": "Do not leave food outdoors",
+          "explanation": "Feeding may bring foxes closer to roads and buildings."
+        },
+        {
+          "id": "l14-q3",
+          "question": "Why should the results be treated cautiously?",
+          "choices": [
+            "Only a limited number of locations were studied",
+            "Use online tours and sample lectures",
+            "Some courses require portfolios or interviews"
+          ],
+          "answer": "Only a limited number of locations were studied",
+          "explanation": "The researchers say their locations may not represent every urban population."
+        }
+      ]
     },
     {
       "id": "l15",
       "title": "A theatre restoration",
-      "text": "The restoration team discovered painted decorations beneath several layers of wallpaper while repairing the building.",
-      "level": "C2"
+      "text": "During repairs to the Royal Exchange Theatre, workers found painted panels hidden behind several layers of wallpaper. The designs appear to date from the building’s first major renovation, though specialists are comparing pigments before confirming the period. The discovery changed the schedule: part of the auditorium had to close while conservators documented and stabilised the paint. The team will preserve a small visible area and use photographs to reproduce the pattern elsewhere. Some campaigners wanted the whole design uncovered, but the theatre says removing more material could damage the fragile surface and would require additional funding.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l15-q1",
+          "question": "What changed the restoration schedule?",
+          "choices": [
+            "Painted panels were discovered",
+            "Foxes were more active late at night",
+            "Do not leave food outdoors"
+          ],
+          "answer": "Painted panels were discovered",
+          "explanation": "The discovery required documentation and conservation work."
+        },
+        {
+          "id": "l15-q2",
+          "question": "What does the team plan to do?",
+          "choices": [
+            "Keep one area visible and reproduce the pattern elsewhere",
+            "Many residents could not visit during the day",
+            "Stay longer and attend curator talks"
+          ],
+          "answer": "Keep one area visible and reproduce the pattern elsewhere",
+          "explanation": "The plan preserves a small section and uses photographs for the rest."
+        },
+        {
+          "id": "l15-q3",
+          "question": "Why not uncover the whole design?",
+          "choices": [
+            "It could damage the fragile surface and cost more",
+            "Some streets are steep and cobbled",
+            "Nearby access to fresh food had decreased"
+          ],
+          "answer": "It could damage the fragile surface and cost more",
+          "explanation": "The theatre cites potential damage and additional funding."
+        }
+      ]
     },
     {
       "id": "l16",
       "title": "The value of volunteering",
-      "text": "Volunteers gain practical experience and help local organisations provide services that would otherwise be difficult to fund.",
-      "level": "B2"
+      "text": "A survey of people volunteering at local advice centres found that many joined because they wanted to help neighbours, not because they expected formal training. Over time, volunteers developed practical skills such as listening carefully, explaining forms and referring visitors to specialist services. The organisations benefit too: regular helpers keep drop-in sessions open when paid staff are busy. Coordinators warn that volunteers should not make decisions beyond their training. Each new helper therefore shadows an experienced worker before meeting visitors alone. The survey concludes that volunteering can support individuals and communities when responsibilities are clear.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l16-q1",
+          "question": "Why did many people first volunteer?",
+          "choices": [
+            "They wanted to help neighbours",
+            "New helpers shadow an experienced worker",
+            "Volunteers use reusable containers"
+          ],
+          "answer": "They wanted to help neighbours",
+          "explanation": "Many joined to help people nearby rather than to receive training."
+        },
+        {
+          "id": "l16-q2",
+          "question": "Which skills did volunteers develop?",
+          "choices": [
+            "Listening and explaining forms",
+            "Ice makes maintenance difficult",
+            "Tourism supports the railway while limits protect the landscape"
+          ],
+          "answer": "Listening and explaining forms",
+          "explanation": "The passage lists listening carefully and explaining forms among the skills."
+        },
+        {
+          "id": "l16-q3",
+          "question": "What safeguard do coordinators use?",
+          "choices": [
+            "New helpers shadow an experienced worker",
+            "Their sleep patterns",
+            "Other factors could also affect concentration"
+          ],
+          "answer": "New helpers shadow an experienced worker",
+          "explanation": "New volunteers shadow experienced workers before meeting visitors alone."
+        }
+      ]
     },
     {
       "id": "l17",
       "title": "Food waste initiative",
-      "text": "Restaurants can now donate unsold meals through a collection scheme that links kitchens with local charities.",
-      "level": "C1"
+      "text": "Restaurants can now offer unsold meals through a collection scheme run by local charities. Participating kitchens list the number of portions available before closing time, and volunteers collect them in reusable containers. The scheme began with six restaurants and now includes more than thirty. Organisers say it has redirected thousands of meals, although donation is not a substitute for planning menus carefully. Food safety rules remain strict: each kitchen must label ingredients and record when a meal was prepared. The next phase will test whether smaller cafés can participate without creating extra work for their staff.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l17-q1",
+          "question": "How are meals collected?",
+          "choices": [
+            "Volunteers use reusable containers",
+            "Course content and teaching arrangements",
+            "Use online tours and sample lectures"
+          ],
+          "answer": "Volunteers use reusable containers",
+          "explanation": "Volunteers collect the portions in reusable containers."
+        },
+        {
+          "id": "l17-q2",
+          "question": "What do organisers say about donations?",
+          "choices": [
+            "They do not replace careful menu planning",
+            "The garden brings neighbours together",
+            "Flexible hours helped, but coordination remained difficult"
+          ],
+          "answer": "They do not replace careful menu planning",
+          "explanation": "Organisers stress that donations are not a substitute for planning menus."
+        },
+        {
+          "id": "l17-q3",
+          "question": "What will the next phase test?",
+          "choices": [
+            "Whether smaller cafés can join without extra work",
+            "Repeatedly retrieving words from memory",
+            "Discussion and extended writing"
+          ],
+          "answer": "Whether smaller cafés can join without extra work",
+          "explanation": "The next phase focuses on participation by smaller cafés."
+        }
+      ]
     },
     {
       "id": "l18",
       "title": "A museum after dark",
-      "text": "Evening opening hours have attracted people who cannot visit during the day, particularly students and families.",
-      "level": "C2"
+      "text": "The city museum introduced Thursday evening openings after research showed that many residents could not visit during standard daytime hours. Attendance has risen, particularly among students and families, but staff say the change is not simply about extending the day. Evening visitors often spend longer in galleries and are more likely to attend short curator talks. The museum adjusted lighting to protect sensitive objects while keeping rooms comfortable. The trial continues until winter, when managers will compare visitor numbers, costs and feedback. If the figures support it, the museum may keep one late opening each week rather than expand the programme.",
+      "level": "C2",
+      "questions": [
+        {
+          "id": "l18-q1",
+          "question": "Why were evening openings introduced?",
+          "choices": [
+            "Many residents could not visit during the day",
+            "Entry was controlled and tolls were collected",
+            "Some streets are steep and cobbled"
+          ],
+          "answer": "Many residents could not visit during the day",
+          "explanation": "Research found that standard daytime hours excluded many residents."
+        },
+        {
+          "id": "l18-q2",
+          "question": "What do evening visitors often do?",
+          "choices": [
+            "Stay longer and attend curator talks",
+            "Tickets sold out quickly",
+            "They changed the schedule without increasing capacity"
+          ],
+          "answer": "Stay longer and attend curator talks",
+          "explanation": "They spend longer in galleries and often attend talks."
+        },
+        {
+          "id": "l18-q3",
+          "question": "What will managers review in winter?",
+          "choices": [
+            "Visitor numbers, costs and feedback",
+            "To study wildlife responses to shoreline changes",
+            "Community groups requested media equipment"
+          ],
+          "answer": "Visitor numbers, costs and feedback",
+          "explanation": "These are the three measures named for the trial review."
+        }
+      ]
     },
     {
       "id": "l19",
       "title": "Choosing a university course",
-      "text": "Applicants are encouraged to compare course content, teaching methods and support services rather than relying on rankings alone.",
-      "level": "B2"
+      "text": "Applicants often begin by comparing university rankings, but advisers suggest looking beyond a single league table. Course content matters, especially when programmes have similar titles but teach different skills. Applicants should check how much teaching takes place in seminars, whether placements are available and what support is offered. A visit can help, though not everyone can travel, so many universities now provide online tours and sample lectures. Advisers recommend writing questions before contacting admissions staff. They also remind students to check deadlines early, since some courses require portfolios or interviews in addition to standard application forms.",
+      "level": "B2",
+      "questions": [
+        {
+          "id": "l19-q1",
+          "question": "What should applicants compare besides rankings?",
+          "choices": [
+            "Course content and teaching arrangements",
+            "Staff should not be expected to answer at any hour",
+            "Their sleep patterns"
+          ],
+          "answer": "Course content and teaching arrangements",
+          "explanation": "Advisers recommend checking content, seminars, placements and support."
+        },
+        {
+          "id": "l19-q2",
+          "question": "What can applicants do if they cannot visit?",
+          "choices": [
+            "Use online tours and sample lectures",
+            "Every twenty minutes",
+            "Market Street"
+          ],
+          "answer": "Use online tours and sample lectures",
+          "explanation": "Many universities provide these online alternatives."
+        },
+        {
+          "id": "l19-q3",
+          "question": "Why check deadlines early?",
+          "choices": [
+            "Some courses require portfolios or interviews",
+            "More cyclists and busier cafés",
+            "The weather and comparison data may affect the results"
+          ],
+          "answer": "Some courses require portfolios or interviews",
+          "explanation": "Some courses require extra materials beyond the standard form."
+        }
+      ]
     },
     {
       "id": "l20",
       "title": "A mountain railway",
-      "text": "The railway was originally built to carry materials to the summit. Today it offers visitors a way to explore the surrounding landscape.",
-      "level": "C1"
+      "text": "The narrow-gauge railway was built to carry stone and timber to a summit construction site. Once the work was finished, local campaigners persuaded the company to keep the line open for visitors. Today, the train climbs through woodland before crossing an exposed ridge, where passengers can see a wide stretch of coastline. The railway operates fewer services in winter because ice makes maintenance difficult. Visitors are asked to book ahead on busy weekends, but walkers may use the parallel footpath without a ticket. The operator says tourism supports the line, while careful limits help protect the landscape that attracts people.",
+      "level": "C1",
+      "questions": [
+        {
+          "id": "l20-q1",
+          "question": "What did the railway originally carry?",
+          "choices": [
+            "Stone and timber",
+            "Their total study time",
+            "Repeatedly retrieving words from memory"
+          ],
+          "answer": "Stone and timber",
+          "explanation": "The line was built to transport materials to the summit."
+        },
+        {
+          "id": "l20-q2",
+          "question": "Why are there fewer winter services?",
+          "choices": [
+            "Ice makes maintenance difficult",
+            "To help demonstrate use for future funding",
+            "It travelled far and was heavily taxed"
+          ],
+          "answer": "Ice makes maintenance difficult",
+          "explanation": "Winter ice complicates railway maintenance."
+        },
+        {
+          "id": "l20-q3",
+          "question": "How does the operator balance tourism and conservation?",
+          "choices": [
+            "Tourism supports the railway while limits protect the landscape",
+            "By themes such as journeys and celebrations",
+            "Objects will be returned to their lenders"
+          ],
+          "answer": "Tourism supports the railway while limits protect the landscape",
+          "explanation": "The operator credits tourism but also stresses careful limits."
+        }
+      ]
     }
   ]
 }
