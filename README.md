@@ -20,7 +20,7 @@ Open `http://localhost:8000/`. Run the logic checks from `tests.html`.
 - `data/`: JSON learning banks, 36-month curriculum, and support content (including AI prompt templates, daily-task labels, and word lists).
 - `sw.js`: offline precache. Increment `V` whenever a release changes cached files.
 
-Learning bank files use a top-level `schemaVersion`, a `schema` description and an `items` array. Run `node tools/validate.mjs` before committing content changes; the same validator runs in the GitHub Actions workflow on pushes and pull requests. It checks schemas, required fields and answers, unique IDs and sentences, CEFR levels, and protected bank-size minimums.
+Learning bank files use a top-level `schemaVersion`, a `schema` description and an `items` array. Run `node tools/validate.mjs` before committing content changes; the same validator runs in the GitHub Actions workflow on pushes and pull requests. It checks schemas, required fields and answers, unique IDs and sentences, CEFR levels, and protected bank-size minimums. The transformation bank is checked for Cambridge-style uppercase keywords, 3-6-word answers, repeated answer tails and duplicate source openings.
 
 ## Progress and AI
 

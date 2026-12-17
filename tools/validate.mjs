@@ -8,7 +8,7 @@ const allowedLevels = new Set(['B2', 'C1', 'C2']);
 const minimumCounts = {
   vocab: 60,
   idioms: 30,
-  transformations: 22,
+  transformations: 300,
   'word-order': 24
 };
 const sentenceFields = new Set(['text', 'sentence', 's', 'prompt', 'example', 'es']);
@@ -101,6 +101,23 @@ function validateAnswers(name, item, file) {
   if (name === 'transformations' && (!Array.isArray(item.m) || !item.m.some(value => typeof value === 'string' && value.trim()))) {
     fail(file, `${item.id} has no model answer`);
   }
+  if (name === 'transformations') {
+    if (typeof item.keyword !== 'string' || !/^[A-Z]+$/.test(item.keyword)) {
+      fail(file, `${item.id} keyword must be one uppercase word`);
+    }
+    if (typeof item.i !== 'string' || !/_{3,}/.test(item.i)) {
+      fail(file, `${item.id} must provide a second-sentence stem with a blank`);
+    }
+    for (const answer of item.m || []) {
+      const words = answer.trim().split(/\s+/);
+      if (words.length < 3 || words.length > 6) {
+        fail(file, `${item.id} model answer must contain 3-6 words`);
+      }
+      if (typeof item.keyword === 'string' && !normalizeSentence(answer).split(/\s+/).includes(item.keyword.toLowerCase())) {
+        fail(file, `${item.id} model answer must use its keyword unchanged`);
+      }
+    }
+  }
   if ((name === 'cloze' || name === 'multiple-choice-cloze') &&
       (!isObject(item.gap) || typeof item.gap.answer !== 'string' || !item.gap.answer.trim())) {
     fail(file, `${item.id} has no gap answer`);
@@ -181,6 +198,8 @@ for (const file of files) {
   }
   const seenIds = new Set();
   const seenSentences = new Map();
+  const transformationOpenings = new Map();
+  const transformationTails = new Map();
   for (const [index, item] of bank.items.entries()) {
     if (!isObject(item)) {
       fail(file, `items[${index}] must be an object`);
@@ -208,6 +227,26 @@ for (const file of files) {
         fail(file, `duplicate sentence in ${seenSentences.get(sentence)} and ${item.id}`);
       } else {
         seenSentences.set(sentence, item.id);
+      }
+      if (name === 'transformations' && typeof item.s === 'string' && Array.isArray(item.m) && item.m.length) {
+        const sourceWords = normalizeSentence(item.s).split(/\s+/).filter(Boolean);
+        const answerWords = normalizeSentence(item.m[0]).split(/\s+/).filter(Boolean);
+        const opening = sourceWords.slice(0, 4).join(' ');
+        const tail = answerWords.slice(-3).join(' ');
+        if (sourceWords.length >= 4) {
+          if (transformationOpenings.has(opening)) {
+            fail(file, `duplicate opening "${opening}" in ${transformationOpenings.get(opening)} and ${item.id}`);
+          } else {
+            transformationOpenings.set(opening, item.id);
+          }
+        }
+        if (answerWords.length >= 3) {
+          if (transformationTails.has(tail)) {
+            fail(file, `repeated model-answer tail "${tail}" in ${transformationTails.get(tail)} and ${item.id}`);
+          } else {
+            transformationTails.set(tail, item.id);
+          }
+        }
       }
     }
     validateAnswers(name, item, file);

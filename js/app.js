@@ -358,7 +358,7 @@ function examPracticeHtml(){
   if(!item)return h+'<p class="mut" style="margin-top:10px">No hay ejercicios pendientes de revisión para este bloque. Se desbloquearán cuando vuelvan a estar a punto.</p></div>';
   ui.examCurrent={kind:block.kind,item:item};
   if(block.kind==='transformations'){
-    h+='<p style="font-size:20px;margin-top:12px"><b>'+esc(item.s)+'</b></p><p class="trick">'+esc(item.i)+'</p><label class="lab" for="examAnswer">Tu respuesta</label><textarea id="examAnswer" rows="2"></textarea>';
+    h+='<p class="mono mut" style="margin-top:12px">Original sentence</p><p style="font-size:20px"><b>'+esc(item.s)+'</b></p><p class="mono mut">Complete the second sentence</p><p style="font-size:20px">'+esc(item.i)+'</p><p class="trick"><b>KEY WORD: '+esc(item.keyword)+'</b><br>Use 3-6 words. Do not change the key word.</p><label class="lab" for="examAnswer">Missing words only</label><input id="examAnswer" autocomplete="off">';
   }else if(block.kind==='word-formation'){
     h+='<p style="font-size:20px;margin:12px 0">'+esc(item.sentence)+'</p><p class="mono mut">Word given: '+esc(item.baseWord)+'</p><label class="lab" for="examAnswer">Tu respuesta</label><input id="examAnswer" autocomplete="off">';
   }else{
@@ -393,9 +393,11 @@ function rReform(){
   if(!ex){h+='<p>No hay ejercicios en este tema.</p>'}
   else{
     h+='<div class="card"><div class="row" style="justify-content:space-between"><span class="pill">'+esc(ex.topic)+'</span><span class="mono mut">'+(ui.rx+1)+' / '+list.length+(S.exDone[ex.id]?' · hecho':'')+'</span></div>';
-    h+='<p style="font-size:20px;margin:12px 0 6px"><b>'+esc(ex.s)+'</b></p><p class="trick">'+esc(ex.i)+'</p>';
-    h+='<p class="mono mut" style="margin:14px 0 6px">Escribe hasta 3 versiones</p>';
-    for(var k=0;k<3;k++)h+='<div style="margin-bottom:8px"><label class="lab" for="rv'+k+'">Versión '+(k+1)+'</label><textarea id="rv'+k+'" data-in="rv" data-k="'+k+'" rows="2">'+esc(ui.rv[k])+'</textarea></div>';
+    h+='<p style="font-size:20px;margin:12px 0 6px"><b>'+esc(ex.s)+'</b></p>';
+    if(ex.keyword)h+='<p class="mono mut">Complete the second sentence</p><p style="font-size:20px">'+esc(ex.i)+'</p><p class="trick"><b>KEY WORD: '+esc(ex.keyword)+'</b><br>Use 3-6 words. Do not change the key word.</p>';
+    else h+='<p class="trick">'+esc(ex.i)+'</p>';
+    h+='<p class="mono mut" style="margin:14px 0 6px">'+(ex.keyword?'Escribe solo las palabras que faltan (3-6)':'Escribe hasta 3 versiones')+'</p>';
+    for(var k=0;k<(ex.keyword?1:3);k++)h+='<div style="margin-bottom:8px"><label class="lab" for="rv'+k+'">'+(ex.keyword?'Tu respuesta':'Versión '+(k+1))+'</label><textarea id="rv'+k+'" data-in="rv" data-k="'+k+'" rows="2">'+esc(ui.rv[k])+'</textarea></div>';
     h+='<div class="row"><button class="btn pri" data-act="rcheck">Comprobar</button><button class="btn" data-act="rsol">Ver soluciones</button><button class="btn" data-act="rnext">Otra frase</button></div>';
     h+='<div id="rres">'+(ui.rres||'')+'</div></div>';
   }
@@ -415,7 +417,7 @@ async function reformCheck(){
   var res=$('#rres');res.innerHTML='<p style="margin-top:12px"><span class="spin"></span> Comprobando…</p>';
   var html='',oks=0;
   try{
-    var r=await claudeJSON(aiPrompt('checkTransformations',{sentence:ex.s,instruction:ex.i,versions:JSON.stringify(vs)}));
+    var r=await claudeJSON(aiPrompt('checkTransformations',{sentence:ex.s,instruction:ex.i,keyword:ex.keyword||'not specified',versions:JSON.stringify(vs)}));
     var rs=r.results||[];
     vs.forEach(function(v,i){var x=rs[i]||{};var ok=!!x.ok;if(ok)oks++;else recErr('reformular',ex.s,v,x.corrected||ex.m[0]);
       html+='<div class="card flat" style="margin-top:10px"><span class="pill '+(ok?'ok':'bad')+'">'+(ok?'Correcta':'A mejorar')+'</span> <b>'+esc(v)+'</b>'+(ok?'':'<p class="good" style="margin-top:6px">→ '+esc(x.corrected||'')+'</p>')+'<p class="mut" style="margin-top:6px">'+esc(x.explanation||'')+'</p></div>'});
@@ -435,7 +437,7 @@ async function reformGen(){
   var topic=ui.rf==='All'?pick(topics):ui.rf;
   try{
     var r=await claudeJSON(aiPrompt('generateTransformations',{topic:topic}));
-    (r.items||[]).forEach(function(it,k){if(it&&it.s&&it.i&&it.m&&it.m.length)S.extraEx.push({id:'x'+Date.now()+k,topic:topic,s:it.s,i:it.i,m:it.m,r:it.r||''})});
+    (r.items||[]).forEach(function(it,k){if(it&&it.s&&it.i&&/^[A-Z]+$/.test(it.keyword||'')&&/_{3,}/.test(it.i)&&Array.isArray(it.m)&&it.m.length&&it.m.every(function(answer){var words=String(answer).trim().split(/\s+/);return words.length>=3&&words.length<=6&&norm(answer).split(' ').indexOf(it.keyword.toLowerCase())>=0}))S.extraEx.push({id:'x'+Date.now()+k,topic:topic,s:it.s,i:it.i,keyword:it.keyword,m:it.m,r:it.r||''})});
     save();toast('Ejercicios añadidos');rReform();
   }catch(e){s.innerHTML='<span class="mut">Esta función necesita Claude y no funciona en la app instalada. Practica con el banco que ya tienes.</span>'}
 }
