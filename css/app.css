@@ -124,5 +124,14 @@ a{color:var(--acc)}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--fg)}
 svg text{font-family:var(--f-m);fill:var(--fg)}
 @media (prefers-reduced-motion:reduce){.spin{animation:none}.btn:active{transform:none}}
-@media (max-width:480px){h2{font-size:30px}.flash .w{font-size:36px}.big{font-size:48px}}
+@media (max-width:480px){
+  h2{font-size:30px}
+  .flash .w{font-size:36px}
+  .big{font-size:48px}
+  .plan-task{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start}
+  .plan-task .box{grid-column:1;grid-row:1}
+  .plan-task .tl{grid-column:2;grid-row:1;min-width:0;overflow-wrap:break-word;word-break:normal;hyphens:none}
+  .plan-task .plan-actions{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+  .plan-actions .btn{max-width:100%;white-space:normal;word-break:normal}
+}
 
