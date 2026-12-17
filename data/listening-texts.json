@@ -30,8 +30,8 @@
           "question": "What happened at Bootham Bar?",
           "choices": [
             "Entry was controlled and tolls were collected",
-            "Tickets sold out quickly",
-            "They changed the schedule without increasing capacity"
+            "In Roman times",
+            "Some streets are steep and cobbled"
           ],
           "answer": "Entry was controlled and tolls were collected",
           "explanation": "The gate controlled entry and collected traders’ tolls."
@@ -41,8 +41,8 @@
           "question": "Why are comfortable shoes recommended?",
           "choices": [
             "Some streets are steep and cobbled",
-            "To study wildlife responses to shoreline changes",
-            "Community groups requested media equipment"
+            "In Roman times",
+            "Entry was controlled and tolls were collected"
           ],
           "answer": "Some streets are steep and cobbled",
           "explanation": "The guide warns that several cobbled streets are steep."
@@ -60,8 +60,8 @@
           "question": "Why did residents want to create a garden?",
           "choices": [
             "Nearby access to fresh food had decreased",
-            "Staff should not be expected to answer at any hour",
-            "Their sleep patterns"
+            "A charity helped with the budget and lease",
+            "The garden brings neighbours together"
           ],
           "answer": "Nearby access to fresh food had decreased",
           "explanation": "The supermarket closure left few nearby places to buy fresh food."
@@ -71,8 +71,8 @@
           "question": "How was the council’s concern addressed?",
           "choices": [
             "A charity helped with the budget and lease",
-            "Every twenty minutes",
-            "Market Street"
+            "Nearby access to fresh food had decreased",
+            "The garden brings neighbours together"
           ],
           "answer": "A charity helped with the budget and lease",
           "explanation": "The charity helped prepare a budget and obtain a three-year lease."
@@ -82,8 +82,8 @@
           "question": "What do organisers value besides the vegetables?",
           "choices": [
             "The garden brings neighbours together",
-            "More cyclists and busier cafés",
-            "The weather and comparison data may affect the results"
+            "Nearby access to fresh food had decreased",
+            "A charity helped with the budget and lease"
           ],
           "answer": "The garden brings neighbours together",
           "explanation": "They describe it as a meeting place as well as a source of food."
@@ -101,8 +101,8 @@
           "question": "What made the survey findings more complex?",
           "choices": [
             "Flexible hours helped, but coordination remained difficult",
-            "Their total study time",
-            "Repeatedly retrieving words from memory"
+            "A shared daily availability period",
+            "Staff should not be expected to answer at any hour"
           ],
           "answer": "Flexible hours helped, but coordination remained difficult",
           "explanation": "Employees valued flexibility, while teams reported problems arranging meetings."
@@ -112,8 +112,8 @@
           "question": "What practical arrangement do researchers recommend?",
           "choices": [
             "A shared daily availability period",
-            "To help demonstrate use for future funding",
-            "It travelled far and was heavily taxed"
+            "Flexible hours helped, but coordination remained difficult",
+            "Staff should not be expected to answer at any hour"
           ],
           "answer": "A shared daily availability period",
           "explanation": "They recommend a brief period when everyone can be contacted."
@@ -123,8 +123,8 @@
           "question": "What boundary should employers protect?",
           "choices": [
             "Staff should not be expected to answer at any hour",
-            "By themes such as journeys and celebrations",
-            "Objects will be returned to their lenders"
+            "Flexible hours helped, but coordination remained difficult",
+            "A shared daily availability period"
           ],
           "answer": "Staff should not be expected to answer at any hour",
           "explanation": "The report warns against treating flexibility as constant availability."
@@ -142,8 +142,8 @@
           "question": "What did participants record?",
           "choices": [
             "Their sleep patterns",
-            "Bird and plant sightings",
-            "To study wildlife responses to shoreline changes"
+            "Other factors could also affect concentration",
+            "Measure sleep directly"
           ],
           "answer": "Their sleep patterns",
           "explanation": "Volunteers kept a sleep diary for four weeks."
@@ -153,8 +153,8 @@
           "question": "Why are the findings not conclusive?",
           "choices": [
             "Other factors could also affect concentration",
-            "It alternated demanding work with shorter reviews",
-            "The time needed for writing"
+            "Their sleep patterns",
+            "Measure sleep directly"
           ],
           "answer": "Other factors could also affect concentration",
           "explanation": "The researchers mention exercise, stress and work schedules as other influences."
@@ -164,8 +164,8 @@
           "question": "What will the next study do?",
           "choices": [
             "Measure sleep directly",
-            "It could damage the fragile surface and cost more",
-            "They wanted to help neighbours"
+            "Their sleep patterns",
+            "Other factors could also affect concentration"
           ],
           "answer": "Measure sleep directly",
           "explanation": "The planned study will measure sleep rather than rely only on diaries."
@@ -183,8 +183,8 @@
           "question": "Why was a second stage added?",
           "choices": [
             "Tickets sold out quickly",
-            "Expanding global trade",
-            "More cyclists and busier cafés"
+            "They changed the schedule without increasing capacity",
+            "Friday"
           ],
           "answer": "Tickets sold out quickly",
           "explanation": "The first group of tickets sold out in less than a day."
@@ -194,8 +194,8 @@
           "question": "How did organisers respond to residents?",
           "choices": [
             "They changed the schedule without increasing capacity",
-            "Do not leave food outdoors",
-            "Only a limited number of locations were studied"
+            "Tickets sold out quickly",
+            "Friday"
           ],
           "answer": "They changed the schedule without increasing capacity",
           "explanation": "They extended the event and staggered performances rather than increasing capacity."
@@ -205,8 +205,8 @@
           "question": "Until when can unused tickets be refunded?",
           "choices": [
             "Friday",
-            "Many residents could not visit during the day",
-            "Stay longer and attend curator talks"
+            "Tickets sold out quickly",
+            "They changed the schedule without increasing capacity"
           ],
           "answer": "Friday",
           "explanation": "The passage says refunds are available until Friday."
@@ -224,8 +224,8 @@
           "question": "What was similar between the two groups?",
           "choices": [
             "Their total study time",
-            "Objects connected to personal stories",
-            "By themes such as journeys and celebrations"
+            "Repeatedly retrieving words from memory",
+            "Discussion and extended writing"
           ],
           "answer": "Their total study time",
           "explanation": "Both groups spent a similar total amount of time studying."
@@ -235,8 +235,8 @@
           "question": "What may explain the daily group’s stronger recall?",
           "choices": [
             "Repeatedly retrieving words from memory",
-            "New helpers shadow an experienced worker",
-            "Volunteers use reusable containers"
+            "Their total study time",
+            "Discussion and extended writing"
           ],
           "answer": "Repeatedly retrieving words from memory",
           "explanation": "Tutors point to regular retrieval rather than simply rereading."
@@ -246,8 +246,8 @@
           "question": "What is a longer weekly session still useful for?",
           "choices": [
             "Discussion and extended writing",
-            "Ice makes maintenance difficult",
-            "Tourism supports the railway while limits protect the landscape"
+            "Their total study time",
+            "Repeatedly retrieving words from memory"
           ],
           "answer": "Discussion and extended writing",
           "explanation": "The passage says longer sessions suit discussion and extended writing."
@@ -265,8 +265,8 @@
           "question": "Why are the routes changing?",
           "choices": [
             "To improve links with the hospital",
-            "Keep one area visible and reproduce the pattern elsewhere",
-            "It could damage the fragile surface and cost more"
+            "Every twenty minutes",
+            "Market Street"
           ],
           "answer": "To improve links with the hospital",
           "explanation": "The changes are intended to improve hospital connections."
@@ -276,8 +276,8 @@
           "question": "How often will the number 14 run?",
           "choices": [
             "Every twenty minutes",
-            "Course content and teaching arrangements",
-            "Use online tours and sample lectures"
+            "To improve links with the hospital",
+            "Market Street"
           ],
           "answer": "Every twenty minutes",
           "explanation": "The new frequency is every twenty minutes rather than every half hour."
@@ -287,8 +287,8 @@
           "question": "Where should passengers go while the library stop is closed?",
           "choices": [
             "Market Street",
-            "The garden brings neighbours together",
-            "Flexible hours helped, but coordination remained difficult"
+            "To improve links with the hospital",
+            "Every twenty minutes"
           ],
           "answer": "Market Street",
           "explanation": "Passengers are directed to the stop on Market Street."
@@ -306,8 +306,8 @@
           "question": "Why did the team leader question the low rubbish total?",
           "choices": [
             "Waste may have been carried away or buried",
-            "Whether smaller cafés can join without extra work",
-            "Many residents could not visit during the day"
+            "Bird and plant sightings",
+            "To study wildlife responses to shoreline changes"
           ],
           "answer": "Waste may have been carried away or buried",
           "explanation": "Storms may have taken waste out to sea or it may be buried."
@@ -317,8 +317,8 @@
           "question": "What did volunteers record?",
           "choices": [
             "Bird and plant sightings",
-            "Entry was controlled and tolls were collected",
-            "Some streets are steep and cobbled"
+            "Waste may have been carried away or buried",
+            "To study wildlife responses to shoreline changes"
           ],
           "answer": "Bird and plant sightings",
           "explanation": "They recorded wildlife observations on a standard form."
@@ -328,8 +328,8 @@
           "question": "What is the project’s wider aim?",
           "choices": [
             "To study wildlife responses to shoreline changes",
-            "Tickets sold out quickly",
-            "They changed the schedule without increasing capacity"
+            "Waste may have been carried away or buried",
+            "Bird and plant sightings"
           ],
           "answer": "To study wildlife responses to shoreline changes",
           "explanation": "The project studies how wildlife responds to changes in the shoreline."
@@ -347,8 +347,8 @@
           "question": "Why did the library introduce the service?",
           "choices": [
             "Community groups requested media equipment",
-            "Stone and timber",
-            "Ice makes maintenance difficult"
+            "Safe handling and returns",
+            "To help demonstrate use for future funding"
           ],
           "answer": "Community groups requested media equipment",
           "explanation": "The service responds to groups making podcasts and short films."
@@ -358,8 +358,8 @@
           "question": "What does the induction explain?",
           "choices": [
             "Safe handling and returns",
-            "Staff should not be expected to answer at any hour",
-            "Their sleep patterns"
+            "Community groups requested media equipment",
+            "To help demonstrate use for future funding"
           ],
           "answer": "Safe handling and returns",
           "explanation": "The induction covers safe handling and returning equipment."
@@ -369,8 +369,8 @@
           "question": "Why is feedback requested after each loan?",
           "choices": [
             "To help demonstrate use for future funding",
-            "Every twenty minutes",
-            "Market Street"
+            "Community groups requested media equipment",
+            "Safe handling and returns"
           ],
           "answer": "To help demonstrate use for future funding",
           "explanation": "Future funding partly depends on evidence of equipment use."
@@ -388,8 +388,8 @@
           "question": "Why was tea initially expensive?",
           "choices": [
             "It travelled far and was heavily taxed",
-            "A charity helped with the budget and lease",
-            "The garden brings neighbours together"
+            "Music and conversation",
+            "Expanding global trade"
           ],
           "answer": "It travelled far and was heavily taxed",
           "explanation": "The text links the price to transport and taxation."
@@ -399,8 +399,8 @@
           "question": "What did tea gardens offer?",
           "choices": [
             "Music and conversation",
-            "Their total study time",
-            "Repeatedly retrieving words from memory"
+            "It travelled far and was heavily taxed",
+            "Expanding global trade"
           ],
           "answer": "Music and conversation",
           "explanation": "Tea gardens offered music and conversation as well as refreshments."
@@ -410,8 +410,8 @@
           "question": "What wider development did tea’s popularity reflect?",
           "choices": [
             "Expanding global trade",
-            "To help demonstrate use for future funding",
-            "It travelled far and was heavily taxed"
+            "It travelled far and was heavily taxed",
+            "Music and conversation"
           ],
           "answer": "Expanding global trade",
           "explanation": "The passage connects tea and other imports with expanding trade."
@@ -429,8 +429,8 @@
           "question": "What suggests the lane may be affecting the area?",
           "choices": [
             "More cyclists and busier cafés",
-            "Measure sleep directly",
-            "Tickets sold out quickly"
+            "The weather and comparison data may affect the results",
+            "Delivery vans sometimes block the lane"
           ],
           "answer": "More cyclists and busier cafés",
           "explanation": "Counts show more cyclists, and cafés report busier weekday mornings."
@@ -440,8 +440,8 @@
           "question": "Why is the council cautious?",
           "choices": [
             "The weather and comparison data may affect the results",
-            "Bird and plant sightings",
-            "To study wildlife responses to shoreline changes"
+            "More cyclists and busier cafés",
+            "Delivery vans sometimes block the lane"
           ],
           "answer": "The weather and comparison data may affect the results",
           "explanation": "The council notes unusual weather and the lack of a year-on-year comparison."
@@ -451,8 +451,8 @@
           "question": "What concern have businesses raised?",
           "choices": [
             "Delivery vans sometimes block the lane",
-            "The time needed for writing",
-            "To make the schedule resilient to interruptions"
+            "More cyclists and busier cafés",
+            "The weather and comparison data may affect the results"
           ],
           "answer": "Delivery vans sometimes block the lane",
           "explanation": "Businesses say delivery vans sometimes obstruct the cycle lane."
@@ -470,8 +470,8 @@
           "question": "How did the planner arrange activities?",
           "choices": [
             "It alternated demanding work with shorter reviews",
-            "To improve links with the hospital",
-            "Every twenty minutes"
+            "The time needed for writing",
+            "To make the schedule resilient to interruptions"
           ],
           "answer": "It alternated demanding work with shorter reviews",
           "explanation": "The planner alternated demanding activities with review tasks."
@@ -481,8 +481,8 @@
           "question": "What did some participants underestimate?",
           "choices": [
             "The time needed for writing",
-            "Expanding global trade",
-            "More cyclists and busier cafés"
+            "It alternated demanding work with shorter reviews",
+            "To make the schedule resilient to interruptions"
           ],
           "answer": "The time needed for writing",
           "explanation": "Some learners initially underestimated writing time."
@@ -492,8 +492,8 @@
           "question": "Why leave some time unplanned?",
           "choices": [
             "To make the schedule resilient to interruptions",
-            "Only a limited number of locations were studied",
-            "Painted panels were discovered"
+            "It alternated demanding work with shorter reviews",
+            "The time needed for writing"
           ],
           "answer": "To make the schedule resilient to interruptions",
           "explanation": "A small buffer can stop one interruption derailing the whole week."
@@ -511,8 +511,8 @@
           "question": "What were residents invited to lend?",
           "choices": [
             "Objects connected to personal stories",
-            "Safe handling and returns",
-            "To help demonstrate use for future funding"
+            "By themes such as journeys and celebrations",
+            "Objects will be returned to their lenders"
           ],
           "answer": "Objects connected to personal stories",
           "explanation": "The gallery requested an object that tells a personal story."
@@ -533,8 +533,8 @@
           "question": "What will happen when the exhibition closes?",
           "choices": [
             "Objects will be returned to their lenders",
-            "Volunteers use reusable containers",
-            "They do not replace careful menu planning"
+            "Objects connected to personal stories",
+            "By themes such as journeys and celebrations"
           ],
           "answer": "Objects will be returned to their lenders",
           "explanation": "The gallery promises to return every object in September."
@@ -552,8 +552,8 @@
           "question": "What did researchers observe in busier areas?",
           "choices": [
             "Foxes were more active late at night",
-            "Delivery vans sometimes block the lane",
-            "It alternated demanding work with shorter reviews"
+            "Do not leave food outdoors",
+            "Only a limited number of locations were studied"
           ],
           "answer": "Foxes were more active late at night",
           "explanation": "The study found increased late-night activity in busier areas."
@@ -563,8 +563,8 @@
           "question": "What do researchers advise residents?",
           "choices": [
             "Do not leave food outdoors",
-            "It could damage the fragile surface and cost more",
-            "They wanted to help neighbours"
+            "Foxes were more active late at night",
+            "Only a limited number of locations were studied"
           ],
           "answer": "Do not leave food outdoors",
           "explanation": "Feeding may bring foxes closer to roads and buildings."
@@ -574,8 +574,8 @@
           "question": "Why should the results be treated cautiously?",
           "choices": [
             "Only a limited number of locations were studied",
-            "Use online tours and sample lectures",
-            "Some courses require portfolios or interviews"
+            "Foxes were more active late at night",
+            "Do not leave food outdoors"
           ],
           "answer": "Only a limited number of locations were studied",
           "explanation": "The researchers say their locations may not represent every urban population."
@@ -593,8 +593,8 @@
           "question": "What changed the restoration schedule?",
           "choices": [
             "Painted panels were discovered",
-            "Foxes were more active late at night",
-            "Do not leave food outdoors"
+            "Keep one area visible and reproduce the pattern elsewhere",
+            "It could damage the fragile surface and cost more"
           ],
           "answer": "Painted panels were discovered",
           "explanation": "The discovery required documentation and conservation work."
@@ -604,8 +604,8 @@
           "question": "What does the team plan to do?",
           "choices": [
             "Keep one area visible and reproduce the pattern elsewhere",
-            "Many residents could not visit during the day",
-            "Stay longer and attend curator talks"
+            "Painted panels were discovered",
+            "It could damage the fragile surface and cost more"
           ],
           "answer": "Keep one area visible and reproduce the pattern elsewhere",
           "explanation": "The plan preserves a small section and uses photographs for the rest."
@@ -615,8 +615,8 @@
           "question": "Why not uncover the whole design?",
           "choices": [
             "It could damage the fragile surface and cost more",
-            "Some streets are steep and cobbled",
-            "Nearby access to fresh food had decreased"
+            "Painted panels were discovered",
+            "Keep one area visible and reproduce the pattern elsewhere"
           ],
           "answer": "It could damage the fragile surface and cost more",
           "explanation": "The theatre cites potential damage and additional funding."
@@ -634,8 +634,8 @@
           "question": "Why did many people first volunteer?",
           "choices": [
             "They wanted to help neighbours",
-            "New helpers shadow an experienced worker",
-            "Volunteers use reusable containers"
+            "Listening and explaining forms",
+            "New helpers shadow an experienced worker"
           ],
           "answer": "They wanted to help neighbours",
           "explanation": "Many joined to help people nearby rather than to receive training."
@@ -645,8 +645,8 @@
           "question": "Which skills did volunteers develop?",
           "choices": [
             "Listening and explaining forms",
-            "Ice makes maintenance difficult",
-            "Tourism supports the railway while limits protect the landscape"
+            "They wanted to help neighbours",
+            "New helpers shadow an experienced worker"
           ],
           "answer": "Listening and explaining forms",
           "explanation": "The passage lists listening carefully and explaining forms among the skills."
@@ -656,8 +656,8 @@
           "question": "What safeguard do coordinators use?",
           "choices": [
             "New helpers shadow an experienced worker",
-            "Their sleep patterns",
-            "Other factors could also affect concentration"
+            "They wanted to help neighbours",
+            "Listening and explaining forms"
           ],
           "answer": "New helpers shadow an experienced worker",
           "explanation": "New volunteers shadow experienced workers before meeting visitors alone."
@@ -675,8 +675,8 @@
           "question": "How are meals collected?",
           "choices": [
             "Volunteers use reusable containers",
-            "Course content and teaching arrangements",
-            "Use online tours and sample lectures"
+            "They do not replace careful menu planning",
+            "Whether smaller cafés can join without extra work"
           ],
           "answer": "Volunteers use reusable containers",
           "explanation": "Volunteers collect the portions in reusable containers."
@@ -686,8 +686,8 @@
           "question": "What do organisers say about donations?",
           "choices": [
             "They do not replace careful menu planning",
-            "The garden brings neighbours together",
-            "Flexible hours helped, but coordination remained difficult"
+            "Volunteers use reusable containers",
+            "Whether smaller cafés can join without extra work"
           ],
           "answer": "They do not replace careful menu planning",
           "explanation": "Organisers stress that donations are not a substitute for planning menus."
@@ -697,8 +697,8 @@
           "question": "What will the next phase test?",
           "choices": [
             "Whether smaller cafés can join without extra work",
-            "Repeatedly retrieving words from memory",
-            "Discussion and extended writing"
+            "Volunteers use reusable containers",
+            "They do not replace careful menu planning"
           ],
           "answer": "Whether smaller cafés can join without extra work",
           "explanation": "The next phase focuses on participation by smaller cafés."
@@ -716,8 +716,8 @@
           "question": "Why were evening openings introduced?",
           "choices": [
             "Many residents could not visit during the day",
-            "Entry was controlled and tolls were collected",
-            "Some streets are steep and cobbled"
+            "Stay longer and attend curator talks",
+            "Visitor numbers, costs and feedback"
           ],
           "answer": "Many residents could not visit during the day",
           "explanation": "Research found that standard daytime hours excluded many residents."
@@ -727,8 +727,8 @@
           "question": "What do evening visitors often do?",
           "choices": [
             "Stay longer and attend curator talks",
-            "Tickets sold out quickly",
-            "They changed the schedule without increasing capacity"
+            "Many residents could not visit during the day",
+            "Visitor numbers, costs and feedback"
           ],
           "answer": "Stay longer and attend curator talks",
           "explanation": "They spend longer in galleries and often attend talks."
@@ -738,8 +738,8 @@
           "question": "What will managers review in winter?",
           "choices": [
             "Visitor numbers, costs and feedback",
-            "To study wildlife responses to shoreline changes",
-            "Community groups requested media equipment"
+            "Many residents could not visit during the day",
+            "Stay longer and attend curator talks"
           ],
           "answer": "Visitor numbers, costs and feedback",
           "explanation": "These are the three measures named for the trial review."
@@ -757,8 +757,8 @@
           "question": "What should applicants compare besides rankings?",
           "choices": [
             "Course content and teaching arrangements",
-            "Staff should not be expected to answer at any hour",
-            "Their sleep patterns"
+            "Use online tours and sample lectures",
+            "Some courses require portfolios or interviews"
           ],
           "answer": "Course content and teaching arrangements",
           "explanation": "Advisers recommend checking content, seminars, placements and support."
@@ -768,8 +768,8 @@
           "question": "What can applicants do if they cannot visit?",
           "choices": [
             "Use online tours and sample lectures",
-            "Every twenty minutes",
-            "Market Street"
+            "Course content and teaching arrangements",
+            "Some courses require portfolios or interviews"
           ],
           "answer": "Use online tours and sample lectures",
           "explanation": "Many universities provide these online alternatives."
@@ -779,8 +779,8 @@
           "question": "Why check deadlines early?",
           "choices": [
             "Some courses require portfolios or interviews",
-            "More cyclists and busier cafés",
-            "The weather and comparison data may affect the results"
+            "Course content and teaching arrangements",
+            "Use online tours and sample lectures"
           ],
           "answer": "Some courses require portfolios or interviews",
           "explanation": "Some courses require extra materials beyond the standard form."
@@ -798,8 +798,8 @@
           "question": "What did the railway originally carry?",
           "choices": [
             "Stone and timber",
-            "Their total study time",
-            "Repeatedly retrieving words from memory"
+            "Ice makes maintenance difficult",
+            "Tourism supports the railway while limits protect the landscape"
           ],
           "answer": "Stone and timber",
           "explanation": "The line was built to transport materials to the summit."
@@ -809,8 +809,8 @@
           "question": "Why are there fewer winter services?",
           "choices": [
             "Ice makes maintenance difficult",
-            "To help demonstrate use for future funding",
-            "It travelled far and was heavily taxed"
+            "Stone and timber",
+            "Tourism supports the railway while limits protect the landscape"
           ],
           "answer": "Ice makes maintenance difficult",
           "explanation": "Winter ice complicates railway maintenance."
@@ -820,8 +820,8 @@
           "question": "How does the operator balance tourism and conservation?",
           "choices": [
             "Tourism supports the railway while limits protect the landscape",
-            "By themes such as journeys and celebrations",
-            "Objects will be returned to their lenders"
+            "Stone and timber",
+            "Ice makes maintenance difficult"
           ],
           "answer": "Tourism supports the railway while limits protect the landscape",
           "explanation": "The operator credits tourism but also stresses careful limits."

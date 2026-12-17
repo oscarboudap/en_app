@@ -210,6 +210,1006 @@
         "answer": "being"
       },
       "level": "C2"
+    },
+    {
+      "id": "c21",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, the researchers insisted _____ the raw data before drawing a conclusion.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "on examining"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c22",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, rarely _____ such a clear account of the problem.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "have we heard"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c23",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, the scheme will proceed _____ local residents are consulted.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "provided that"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c24",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, the report, _____ last week, has already influenced policy.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "published"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c25",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, she would rather the committee _____ its decision until Monday.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "delayed"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c26",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, the figures were revised, _____ the original forecast had been too optimistic.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "since"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c27",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, not until the final interview _____ the scale of the project.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "did we understand"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c28",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, the editor objected _____ the article without checking its sources.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "to publishing"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c29",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, the proposal was rejected, _____ its apparent popularity.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "notwithstanding"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c30",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, had the warning been taken seriously, the damage _____ avoided.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "could have been"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c31",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, the charity aims to provide families _____ reliable information.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "with"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c32",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, there is little justification _____ public funds in this way.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "for spending"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c33",
+      "topic": "career transitions",
+      "text": "In discussions of career transitions, the more carefully the evidence is examined, _____ the conclusion becomes.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "the more convincing"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c34",
+      "topic": "career transitions",
+      "text": "In discussions of career transitions, only after the trial ended _____ the full results.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "were they released"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c35",
+      "topic": "food systems",
+      "text": "In discussions of food systems, the lecturer recommended that each claim _____ independently verified.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "be"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c36",
+      "topic": "food systems",
+      "text": "In discussions of food systems, much _____ the scheme has achieved, several gaps remain.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "as"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c37",
+      "topic": "food systems",
+      "text": "In discussions of food systems, the archive contains letters, many of _____ have never been published.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "which"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c38",
+      "topic": "urban design",
+      "text": "In discussions of urban design, it is high time the council _____ a decision about the site.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "made"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c39",
+      "topic": "urban design",
+      "text": "In discussions of urban design, the team succeeded _____ a shortage of time and funding.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "despite"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c40",
+      "topic": "urban design",
+      "text": "In discussions of urban design, no sooner _____ the announcement than questions began to arise.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "had they made"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c41",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, the researchers insisted _____ the raw data before drawing a conclusion.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "on examining"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c42",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, rarely _____ such a clear account of the problem.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "have we heard"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c43",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, the scheme will proceed _____ local residents are consulted.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "provided that"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "c44",
+      "topic": "scientific responsibility",
+      "text": "In discussions of scientific responsibility, the report, _____ last week, has already influenced policy.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "published"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c45",
+      "topic": "scientific responsibility",
+      "text": "In discussions of scientific responsibility, she would rather the committee _____ its decision until Monday.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "delayed"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c46",
+      "topic": "public policy",
+      "text": "In discussions of public policy, the figures were revised, _____ the original forecast had been too optimistic.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "since"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c47",
+      "topic": "public policy",
+      "text": "In discussions of public policy, not until the final interview _____ the scale of the project.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "did we understand"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c48",
+      "topic": "public policy",
+      "text": "In discussions of public policy, the editor objected _____ the article without checking its sources.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "to publishing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c49",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, the proposal was rejected, _____ its apparent popularity.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "notwithstanding"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c50",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, had the warning been taken seriously, the damage _____ avoided.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "could have been"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c51",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, the charity aims to provide families _____ reliable information.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "with"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c52",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, there is little justification _____ public funds in this way.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "for spending"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c53",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, the more carefully the evidence is examined, _____ the conclusion becomes.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "the more convincing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c54",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, only after the trial ended _____ the full results.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "were they released"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c55",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, the lecturer recommended that each claim _____ independently verified.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "be"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c56",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, much _____ the scheme has achieved, several gaps remain.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "as"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c57",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, the archive contains letters, many of _____ have never been published.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "which"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c58",
+      "topic": "migration",
+      "text": "In discussions of migration, it is high time the council _____ a decision about the site.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "made"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c59",
+      "topic": "migration",
+      "text": "In discussions of migration, the team succeeded _____ a shortage of time and funding.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "despite"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c60",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, no sooner _____ the announcement than questions began to arise.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "had they made"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c61",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, the researchers insisted _____ the raw data before drawing a conclusion.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "on examining"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c62",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, rarely _____ such a clear account of the problem.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "have we heard"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c63",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, the scheme will proceed _____ local residents are consulted.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "provided that"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c64",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, the report, _____ last week, has already influenced policy.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "published"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c65",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, she would rather the committee _____ its decision until Monday.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "delayed"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c66",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, the figures were revised, _____ the original forecast had been too optimistic.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "since"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c67",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, not until the final interview _____ the scale of the project.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "did we understand"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c68",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, the editor objected _____ the article without checking its sources.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "to publishing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c69",
+      "topic": "educational access",
+      "text": "In discussions of educational access, the proposal was rejected, _____ its apparent popularity.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "notwithstanding"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c70",
+      "topic": "educational access",
+      "text": "In discussions of educational access, had the warning been taken seriously, the damage _____ avoided.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "could have been"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c71",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, the charity aims to provide families _____ reliable information.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "with"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c72",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, there is little justification _____ public funds in this way.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "for spending"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c73",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, the more carefully the evidence is examined, _____ the conclusion becomes.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "the more convincing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c74",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, only after the trial ended _____ the full results.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "were they released"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c75",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, the lecturer recommended that each claim _____ independently verified.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "be"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c76",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, much _____ the scheme has achieved, several gaps remain.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "as"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c77",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, the archive contains letters, many of _____ have never been published.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "which"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c78",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, it is high time the council _____ a decision about the site.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "made"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c79",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, the team succeeded _____ a shortage of time and funding.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "despite"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c80",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, no sooner _____ the announcement than questions began to arise.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "had they made"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c81",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, the researchers insisted _____ the raw data before drawing a conclusion.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "on examining"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c82",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, rarely _____ such a clear account of the problem.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "have we heard"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c83",
+      "topic": "public architecture",
+      "text": "In discussions of public architecture, the scheme will proceed _____ local residents are consulted.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "provided that"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c84",
+      "topic": "public architecture",
+      "text": "In discussions of public architecture, the report, _____ last week, has already influenced policy.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "published"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c85",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, she would rather the committee _____ its decision until Monday.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "delayed"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c86",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, the figures were revised, _____ the original forecast had been too optimistic.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "since"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c87",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, not until the final interview _____ the scale of the project.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "did we understand"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "c88",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, the editor objected _____ the article without checking its sources.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "to publishing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c89",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, the proposal was rejected, _____ its apparent popularity.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "notwithstanding"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c90",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, had the warning been taken seriously, the damage _____ avoided.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "could have been"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c91",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, the charity aims to provide families _____ reliable information.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "with"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c92",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, there is little justification _____ public funds in this way.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "for spending"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c93",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, the more carefully the evidence is examined, _____ the conclusion becomes.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "the more convincing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c94",
+      "topic": "online identity",
+      "text": "In discussions of online identity, only after the trial ended _____ the full results.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "were they released"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c95",
+      "topic": "online identity",
+      "text": "In discussions of online identity, the lecturer recommended that each claim _____ independently verified.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "be"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c96",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, much _____ the scheme has achieved, several gaps remain.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "as"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c97",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, the archive contains letters, many of _____ have never been published.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "which"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c98",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, it is high time the council _____ a decision about the site.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "made"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c99",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, the team succeeded _____ a shortage of time and funding.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "despite"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c100",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, no sooner _____ the announcement than questions began to arise.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "had they made"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c101",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, the researchers insisted _____ the raw data before drawing a conclusion.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "on examining"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c102",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, rarely _____ such a clear account of the problem.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "have we heard"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c103",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, the scheme will proceed _____ local residents are consulted.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "provided that"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c104",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, the report, _____ last week, has already influenced policy.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "published"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c105",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, she would rather the committee _____ its decision until Monday.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "delayed"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c106",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, the figures were revised, _____ the original forecast had been too optimistic.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "since"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c107",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, not until the final interview _____ the scale of the project.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "did we understand"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c108",
+      "topic": "academic argument",
+      "text": "In discussions of academic argument, the editor objected _____ the article without checking its sources.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "to publishing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c109",
+      "topic": "academic argument",
+      "text": "In discussions of academic argument, the proposal was rejected, _____ its apparent popularity.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "notwithstanding"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c110",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, had the warning been taken seriously, the damage _____ avoided.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "could have been"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c111",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, the charity aims to provide families _____ reliable information.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "with"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c112",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, there is little justification _____ public funds in this way.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "for spending"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c113",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, the more carefully the evidence is examined, _____ the conclusion becomes.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "the more convincing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c114",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, only after the trial ended _____ the full results.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "were they released"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c115",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, the lecturer recommended that each claim _____ independently verified.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "be"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c116",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, much _____ the scheme has achieved, several gaps remain.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "as"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c117",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, the archive contains letters, many of _____ have never been published.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "which"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c118",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, it is high time the council _____ a decision about the site.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "made"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c119",
+      "topic": "register and audience",
+      "text": "In discussions of register and audience, the team succeeded _____ a shortage of time and funding.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "despite"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "c120",
+      "topic": "register and audience",
+      "text": "In discussions of register and audience, no sooner _____ the announcement than questions began to arise.",
+      "gap": {
+        "prompt": "Complete the gap.",
+        "answer": "had they made"
+      },
+      "level": "C2"
     }
   ]
 }

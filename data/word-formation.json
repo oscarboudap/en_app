@@ -168,6 +168,806 @@
       "answer": "CONFIDENCE",
       "topic": "word formation",
       "level": "C2"
+    },
+    {
+      "id": "f21",
+      "sentence": "The committee reached a ______ decision after lengthy debate, which prompted further research.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f22",
+      "sentence": "The instructions were so ______ that several people made mistakes, which prompted further research.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f23",
+      "sentence": "Regular exercise can improve your overall ______, which prompted further research.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f24",
+      "sentence": "The building is easily ______ from the main road, which prompted further research.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f25",
+      "sentence": "She gave a very ______ explanation of the process, which prompted further research.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f26",
+      "sentence": "There has been a significant ______ in online learning, which prompted further research.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f27",
+      "sentence": "The museum hopes to attract a more ______ audience, which prompted further research.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f28",
+      "sentence": "It is ______ to finish the entire course in one day, which prompted further research.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f29",
+      "sentence": "The new system is more ______ than the previous one, which prompted further research.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f30",
+      "sentence": "The team celebrated their unexpected ______, which prompted further research.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f31",
+      "sentence": "His comments were entirely ______ to the discussion, which prompted further research.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f32",
+      "sentence": "We were impressed by her ______ to detail, which prompted further research.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f33",
+      "sentence": "The figures are not completely ______, which prompted further research.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f34",
+      "sentence": "The campaign aims to raise public ______ of the issue, which prompted further research.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f35",
+      "sentence": "The company has expanded ______ over the past decade, which prompted further research.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLY",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f36",
+      "sentence": "The guide offers a ______ account of local history, which prompted further research.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f37",
+      "sentence": "There is growing ______ about the effects of pollution, which prompted further research.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f38",
+      "sentence": "The scheme was introduced to reduce social ______, which prompted further research.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f39",
+      "sentence": "The results were ______ different from what we had expected, which prompted further research.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f40",
+      "sentence": "He answered every question with great ______, which prompted further research.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "scientific responsibility",
+      "level": "B2"
+    },
+    {
+      "id": "f41",
+      "sentence": "The committee reached a ______ decision after lengthy debate, a question that divided the panel.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLE",
+      "topic": "public policy",
+      "level": "B2"
+    },
+    {
+      "id": "f42",
+      "sentence": "The instructions were so ______ that several people made mistakes, a question that divided the panel.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "public policy",
+      "level": "B2"
+    },
+    {
+      "id": "f43",
+      "sentence": "Regular exercise can improve your overall ______, a question that divided the panel.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "public policy",
+      "level": "B2"
+    },
+    {
+      "id": "f44",
+      "sentence": "The building is easily ______ from the main road, a question that divided the panel.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f45",
+      "sentence": "She gave a very ______ explanation of the process, a question that divided the panel.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f46",
+      "sentence": "There has been a significant ______ in online learning, a question that divided the panel.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f47",
+      "sentence": "The museum hopes to attract a more ______ audience, a question that divided the panel.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f48",
+      "sentence": "It is ______ to finish the entire course in one day, a question that divided the panel.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f49",
+      "sentence": "The new system is more ______ than the previous one, a question that divided the panel.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f50",
+      "sentence": "The team celebrated their unexpected ______, a question that divided the panel.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f51",
+      "sentence": "His comments were entirely ______ to the discussion, a question that divided the panel.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f52",
+      "sentence": "We were impressed by her ______ to detail, a question that divided the panel.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f53",
+      "sentence": "The figures are not completely ______, a question that divided the panel.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f54",
+      "sentence": "The campaign aims to raise public ______ of the issue, a question that divided the panel.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f55",
+      "sentence": "The company has expanded ______ over the past decade, a question that divided the panel.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLY",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f56",
+      "sentence": "The guide offers a ______ account of local history, a question that divided the panel.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f57",
+      "sentence": "There is growing ______ about the effects of pollution, a question that divided the panel.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f58",
+      "sentence": "The scheme was introduced to reduce social ______, a question that divided the panel.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f59",
+      "sentence": "The results were ______ different from what we had expected, a question that divided the panel.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f60",
+      "sentence": "He answered every question with great ______, a question that divided the panel.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "public policy",
+      "level": "C1"
+    },
+    {
+      "id": "f61",
+      "sentence": "The committee reached a ______ decision after lengthy debate, as the final report made clear.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f62",
+      "sentence": "The instructions were so ______ that several people made mistakes, as the final report made clear.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f63",
+      "sentence": "Regular exercise can improve your overall ______, as the final report made clear.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f64",
+      "sentence": "The building is easily ______ from the main road, as the final report made clear.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f65",
+      "sentence": "She gave a very ______ explanation of the process, as the final report made clear.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f66",
+      "sentence": "There has been a significant ______ in online learning, as the final report made clear.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f67",
+      "sentence": "The museum hopes to attract a more ______ audience, as the final report made clear.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f68",
+      "sentence": "It is ______ to finish the entire course in one day, as the final report made clear.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f69",
+      "sentence": "The new system is more ______ than the previous one, as the final report made clear.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f70",
+      "sentence": "The team celebrated their unexpected ______, as the final report made clear.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f71",
+      "sentence": "His comments were entirely ______ to the discussion, as the final report made clear.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f72",
+      "sentence": "We were impressed by her ______ to detail, as the final report made clear.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f73",
+      "sentence": "The figures are not completely ______, as the final report made clear.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f74",
+      "sentence": "The campaign aims to raise public ______ of the issue, as the final report made clear.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f75",
+      "sentence": "The company has expanded ______ over the past decade, as the final report made clear.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLY",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f76",
+      "sentence": "The guide offers a ______ account of local history, as the final report made clear.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f77",
+      "sentence": "There is growing ______ about the effects of pollution, as the final report made clear.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f78",
+      "sentence": "The scheme was introduced to reduce social ______, as the final report made clear.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f79",
+      "sentence": "The results were ______ different from what we had expected, as the final report made clear.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f80",
+      "sentence": "He answered every question with great ______, as the final report made clear.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "personal finance",
+      "level": "C1"
+    },
+    {
+      "id": "f81",
+      "sentence": "The committee reached a ______ decision after lengthy debate, despite considerable public debate.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLE",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f82",
+      "sentence": "The instructions were so ______ that several people made mistakes, despite considerable public debate.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f83",
+      "sentence": "Regular exercise can improve your overall ______, despite considerable public debate.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f84",
+      "sentence": "The building is easily ______ from the main road, despite considerable public debate.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f85",
+      "sentence": "She gave a very ______ explanation of the process, despite considerable public debate.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f86",
+      "sentence": "There has been a significant ______ in online learning, despite considerable public debate.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f87",
+      "sentence": "The museum hopes to attract a more ______ audience, despite considerable public debate.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "performing arts",
+      "level": "C1"
+    },
+    {
+      "id": "f88",
+      "sentence": "It is ______ to finish the entire course in one day, despite considerable public debate.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f89",
+      "sentence": "The new system is more ______ than the previous one, despite considerable public debate.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f90",
+      "sentence": "The team celebrated their unexpected ______, despite considerable public debate.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f91",
+      "sentence": "His comments were entirely ______ to the discussion, despite considerable public debate.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f92",
+      "sentence": "We were impressed by her ______ to detail, despite considerable public debate.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f93",
+      "sentence": "The figures are not completely ______, despite considerable public debate.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f94",
+      "sentence": "The campaign aims to raise public ______ of the issue, despite considerable public debate.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f95",
+      "sentence": "The company has expanded ______ over the past decade, despite considerable public debate.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLY",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f96",
+      "sentence": "The guide offers a ______ account of local history, despite considerable public debate.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f97",
+      "sentence": "There is growing ______ about the effects of pollution, despite considerable public debate.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f98",
+      "sentence": "The scheme was introduced to reduce social ______, despite considerable public debate.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f99",
+      "sentence": "The results were ______ different from what we had expected, despite considerable public debate.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f100",
+      "sentence": "He answered every question with great ______, despite considerable public debate.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "performing arts",
+      "level": "C2"
+    },
+    {
+      "id": "f101",
+      "sentence": "The committee reached a ______ decision after lengthy debate, according to the latest assessment.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f102",
+      "sentence": "The instructions were so ______ that several people made mistakes, according to the latest assessment.",
+      "baseWord": "AMBIGUITY",
+      "answer": "AMBIGUOUS",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f103",
+      "sentence": "Regular exercise can improve your overall ______, according to the latest assessment.",
+      "baseWord": "HEALTHY",
+      "answer": "HEALTH",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f104",
+      "sentence": "The building is easily ______ from the main road, according to the latest assessment.",
+      "baseWord": "ACCESS",
+      "answer": "ACCESSIBLE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f105",
+      "sentence": "She gave a very ______ explanation of the process, according to the latest assessment.",
+      "baseWord": "PERSUADE",
+      "answer": "PERSUASIVE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f106",
+      "sentence": "There has been a significant ______ in online learning, according to the latest assessment.",
+      "baseWord": "GROW",
+      "answer": "GROWTH",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f107",
+      "sentence": "The museum hopes to attract a more ______ audience, according to the latest assessment.",
+      "baseWord": "DIVERSITY",
+      "answer": "DIVERSE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f108",
+      "sentence": "It is ______ to finish the entire course in one day, according to the latest assessment.",
+      "baseWord": "POSSIBLE",
+      "answer": "IMPOSSIBLE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f109",
+      "sentence": "The new system is more ______ than the previous one, according to the latest assessment.",
+      "baseWord": "RELY",
+      "answer": "RELIABLE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f110",
+      "sentence": "The team celebrated their unexpected ______, according to the latest assessment.",
+      "baseWord": "SUCCEED",
+      "answer": "SUCCESS",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f111",
+      "sentence": "His comments were entirely ______ to the discussion, according to the latest assessment.",
+      "baseWord": "RELEVANCE",
+      "answer": "IRRELEVANT",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f112",
+      "sentence": "We were impressed by her ______ to detail, according to the latest assessment.",
+      "baseWord": "ATTEND",
+      "answer": "ATTENTION",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f113",
+      "sentence": "The figures are not completely ______, according to the latest assessment.",
+      "baseWord": "ACCURACY",
+      "answer": "ACCURATE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f114",
+      "sentence": "The campaign aims to raise public ______ of the issue, according to the latest assessment.",
+      "baseWord": "AWARE",
+      "answer": "AWARENESS",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f115",
+      "sentence": "The company has expanded ______ over the past decade, according to the latest assessment.",
+      "baseWord": "CONSIDER",
+      "answer": "CONSIDERABLY",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f116",
+      "sentence": "The guide offers a ______ account of local history, according to the latest assessment.",
+      "baseWord": "COMPREHEND",
+      "answer": "COMPREHENSIVE",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f117",
+      "sentence": "There is growing ______ about the effects of pollution, according to the latest assessment.",
+      "baseWord": "CONCERNED",
+      "answer": "CONCERN",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f118",
+      "sentence": "The scheme was introduced to reduce social ______, according to the latest assessment.",
+      "baseWord": "EQUAL",
+      "answer": "INEQUALITY",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f119",
+      "sentence": "The results were ______ different from what we had expected, according to the latest assessment.",
+      "baseWord": "SURPRISE",
+      "answer": "SURPRISINGLY",
+      "topic": "news literacy",
+      "level": "C2"
+    },
+    {
+      "id": "f120",
+      "sentence": "He answered every question with great ______, according to the latest assessment.",
+      "baseWord": "CONFIDENT",
+      "answer": "CONFIDENCE",
+      "topic": "news literacy",
+      "level": "C2"
     }
   ]
 }

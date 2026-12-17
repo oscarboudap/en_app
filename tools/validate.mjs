@@ -9,7 +9,11 @@ const minimumCounts = {
   vocab: 60,
   idioms: 30,
   transformations: 300,
-  'word-order': 24
+  'word-order': 24,
+  cloze: 120,
+  'multiple-choice-cloze': 120,
+  'word-formation': 120,
+  'writing-prompts': 120
 };
 const sentenceFields = new Set(['text', 'sentence', 's', 'prompt', 'example', 'es']);
 const failures = [];

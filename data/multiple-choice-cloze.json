@@ -290,6 +290,1406 @@
         "answer": "being"
       },
       "level": "C2"
+    },
+    {
+      "id": "mc21",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, the committee was responsible _____ assessing the long-term effects.",
+      "gap": {
+        "choices": [
+          "for",
+          "of",
+          "to"
+        ],
+        "answer": "for"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc22",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, the findings were consistent _____ earlier research in the field.",
+      "gap": {
+        "choices": [
+          "to",
+          "for",
+          "with"
+        ],
+        "answer": "with"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc23",
+      "topic": "family relationships",
+      "text": "In discussions of family relationships, she denied _____ the confidential figures to the press.",
+      "gap": {
+        "choices": [
+          "leaking",
+          "having leaked",
+          "to leak"
+        ],
+        "answer": "having leaked"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc24",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, little _____ that the decision would provoke such a response.",
+      "gap": {
+        "choices": [
+          "did they realise",
+          "they realised",
+          "they did realise"
+        ],
+        "answer": "did they realise"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc25",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, the museum has acquired a collection _____ origins remain disputed.",
+      "gap": {
+        "choices": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": "whose"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc26",
+      "topic": "learning and memory",
+      "text": "In discussions of learning and memory, the plan was abandoned _____ a lack of public support.",
+      "gap": {
+        "choices": [
+          "despite",
+          "owing to",
+          "although"
+        ],
+        "answer": "owing to"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc27",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, the chair asked that the minutes _____ circulated by noon.",
+      "gap": {
+        "choices": [
+          "be",
+          "are",
+          "were"
+        ],
+        "answer": "be"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc28",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, if the figures _____ checked earlier, the error would have been noticed.",
+      "gap": {
+        "choices": [
+          "were",
+          "would be",
+          "had been"
+        ],
+        "answer": "had been"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc29",
+      "topic": "biodiversity",
+      "text": "In discussions of biodiversity, the more the issue was debated, _____ the positions became.",
+      "gap": {
+        "choices": [
+          "the most entrenched",
+          "the more entrenched",
+          "more entrenched"
+        ],
+        "answer": "the more entrenched"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc30",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, the report is worth _____ in full before the meeting.",
+      "gap": {
+        "choices": [
+          "reading",
+          "to read",
+          "read"
+        ],
+        "answer": "reading"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc31",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, only when the contract expires _____ to renegotiate the terms.",
+      "gap": {
+        "choices": [
+          "we will be able",
+          "are we able",
+          "will we be able"
+        ],
+        "answer": "will we be able"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc32",
+      "topic": "digital privacy",
+      "text": "In discussions of digital privacy, the organisation is committed _____ equal access to its services.",
+      "gap": {
+        "choices": [
+          "to ensure",
+          "to ensuring",
+          "for ensuring"
+        ],
+        "answer": "to ensuring"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc33",
+      "topic": "career transitions",
+      "text": "In discussions of career transitions, much _____ I respect her judgement, I cannot support this proposal.",
+      "gap": {
+        "choices": [
+          "as",
+          "although",
+          "despite"
+        ],
+        "answer": "as"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc34",
+      "topic": "career transitions",
+      "text": "In discussions of career transitions, the witnesses gave accounts, none of _____ matched the official version.",
+      "gap": {
+        "choices": [
+          "who",
+          "that",
+          "which"
+        ],
+        "answer": "which"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc35",
+      "topic": "food systems",
+      "text": "In discussions of food systems, the data would be more useful if it _____ by region.",
+      "gap": {
+        "choices": [
+          "would be categorised",
+          "were categorised",
+          "categorises"
+        ],
+        "answer": "were categorised"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc36",
+      "topic": "food systems",
+      "text": "In discussions of food systems, he spoke as though he _____ the outcome in advance.",
+      "gap": {
+        "choices": [
+          "had known",
+          "would know",
+          "knows"
+        ],
+        "answer": "had known"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc37",
+      "topic": "food systems",
+      "text": "In discussions of food systems, the new guidance is intended to prevent staff _____ personal data.",
+      "gap": {
+        "choices": [
+          "to disclose",
+          "disclose",
+          "from disclosing"
+        ],
+        "answer": "from disclosing"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc38",
+      "topic": "urban design",
+      "text": "In discussions of urban design, no sooner _____ the platform than the announcement appeared.",
+      "gap": {
+        "choices": [
+          "did we leave",
+          "had we left",
+          "we had left"
+        ],
+        "answer": "had we left"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc39",
+      "topic": "urban design",
+      "text": "In discussions of urban design, the proposal was rejected, not because it was costly, _____ because it was impractical.",
+      "gap": {
+        "choices": [
+          "but",
+          "and",
+          "or"
+        ],
+        "answer": "but"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc40",
+      "topic": "urban design",
+      "text": "In discussions of urban design, the archive is believed _____ the earliest surviving copy.",
+      "gap": {
+        "choices": [
+          "containing",
+          "that it contains",
+          "to contain"
+        ],
+        "answer": "to contain"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc41",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, the committee was responsible _____ assessing the long-term effects.",
+      "gap": {
+        "choices": [
+          "to",
+          "for",
+          "of"
+        ],
+        "answer": "for"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc42",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, the findings were consistent _____ earlier research in the field.",
+      "gap": {
+        "choices": [
+          "with",
+          "to",
+          "for"
+        ],
+        "answer": "with"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc43",
+      "topic": "responsible travel",
+      "text": "In discussions of responsible travel, she denied _____ the confidential figures to the press.",
+      "gap": {
+        "choices": [
+          "to leak",
+          "leaking",
+          "having leaked"
+        ],
+        "answer": "having leaked"
+      },
+      "level": "B2"
+    },
+    {
+      "id": "mc44",
+      "topic": "scientific responsibility",
+      "text": "In discussions of scientific responsibility, little _____ that the decision would provoke such a response.",
+      "gap": {
+        "choices": [
+          "they did realise",
+          "did they realise",
+          "they realised"
+        ],
+        "answer": "did they realise"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc45",
+      "topic": "scientific responsibility",
+      "text": "In discussions of scientific responsibility, the museum has acquired a collection _____ origins remain disputed.",
+      "gap": {
+        "choices": [
+          "whose",
+          "which",
+          "who"
+        ],
+        "answer": "whose"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc46",
+      "topic": "public policy",
+      "text": "In discussions of public policy, the plan was abandoned _____ a lack of public support.",
+      "gap": {
+        "choices": [
+          "although",
+          "despite",
+          "owing to"
+        ],
+        "answer": "owing to"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc47",
+      "topic": "public policy",
+      "text": "In discussions of public policy, the chair asked that the minutes _____ circulated by noon.",
+      "gap": {
+        "choices": [
+          "were",
+          "be",
+          "are"
+        ],
+        "answer": "be"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc48",
+      "topic": "public policy",
+      "text": "In discussions of public policy, if the figures _____ checked earlier, the error would have been noticed.",
+      "gap": {
+        "choices": [
+          "had been",
+          "were",
+          "would be"
+        ],
+        "answer": "had been"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc49",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, the more the issue was debated, _____ the positions became.",
+      "gap": {
+        "choices": [
+          "more entrenched",
+          "the most entrenched",
+          "the more entrenched"
+        ],
+        "answer": "the more entrenched"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc50",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, the report is worth _____ in full before the meeting.",
+      "gap": {
+        "choices": [
+          "read",
+          "reading",
+          "to read"
+        ],
+        "answer": "reading"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc51",
+      "topic": "personal finance",
+      "text": "In discussions of personal finance, only when the contract expires _____ to renegotiate the terms.",
+      "gap": {
+        "choices": [
+          "will we be able",
+          "we will be able",
+          "are we able"
+        ],
+        "answer": "will we be able"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc52",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, the organisation is committed _____ equal access to its services.",
+      "gap": {
+        "choices": [
+          "for ensuring",
+          "to ensure",
+          "to ensuring"
+        ],
+        "answer": "to ensuring"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc53",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, much _____ I respect her judgement, I cannot support this proposal.",
+      "gap": {
+        "choices": [
+          "despite",
+          "as",
+          "although"
+        ],
+        "answer": "as"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc54",
+      "topic": "performing arts",
+      "text": "In discussions of performing arts, the witnesses gave accounts, none of _____ matched the official version.",
+      "gap": {
+        "choices": [
+          "which",
+          "who",
+          "that"
+        ],
+        "answer": "which"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc55",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, the data would be more useful if it _____ by region.",
+      "gap": {
+        "choices": [
+          "categorises",
+          "would be categorised",
+          "were categorised"
+        ],
+        "answer": "were categorised"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc56",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, he spoke as though he _____ the outcome in advance.",
+      "gap": {
+        "choices": [
+          "knows",
+          "had known",
+          "would know"
+        ],
+        "answer": "had known"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc57",
+      "topic": "news literacy",
+      "text": "In discussions of news literacy, the new guidance is intended to prevent staff _____ personal data.",
+      "gap": {
+        "choices": [
+          "from disclosing",
+          "to disclose",
+          "disclose"
+        ],
+        "answer": "from disclosing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc58",
+      "topic": "migration",
+      "text": "In discussions of migration, no sooner _____ the platform than the announcement appeared.",
+      "gap": {
+        "choices": [
+          "we had left",
+          "did we leave",
+          "had we left"
+        ],
+        "answer": "had we left"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc59",
+      "topic": "migration",
+      "text": "In discussions of migration, the proposal was rejected, not because it was costly, _____ because it was impractical.",
+      "gap": {
+        "choices": [
+          "or",
+          "but",
+          "and"
+        ],
+        "answer": "but"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc60",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, the archive is believed _____ the earliest surviving copy.",
+      "gap": {
+        "choices": [
+          "to contain",
+          "containing",
+          "that it contains"
+        ],
+        "answer": "to contain"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc61",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, the committee was responsible _____ assessing the long-term effects.",
+      "gap": {
+        "choices": [
+          "of",
+          "to",
+          "for"
+        ],
+        "answer": "for"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc62",
+      "topic": "healthy ageing",
+      "text": "In discussions of healthy ageing, the findings were consistent _____ earlier research in the field.",
+      "gap": {
+        "choices": [
+          "for",
+          "with",
+          "to"
+        ],
+        "answer": "with"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc63",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, she denied _____ the confidential figures to the press.",
+      "gap": {
+        "choices": [
+          "having leaked",
+          "to leak",
+          "leaking"
+        ],
+        "answer": "having leaked"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc64",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, little _____ that the decision would provoke such a response.",
+      "gap": {
+        "choices": [
+          "they realised",
+          "they did realise",
+          "did they realise"
+        ],
+        "answer": "did they realise"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc65",
+      "topic": "justice and rehabilitation",
+      "text": "In discussions of justice and rehabilitation, the museum has acquired a collection _____ origins remain disputed.",
+      "gap": {
+        "choices": [
+          "who",
+          "whose",
+          "which"
+        ],
+        "answer": "whose"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc66",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, the plan was abandoned _____ a lack of public support.",
+      "gap": {
+        "choices": [
+          "owing to",
+          "although",
+          "despite"
+        ],
+        "answer": "owing to"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc67",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, the chair asked that the minutes _____ circulated by noon.",
+      "gap": {
+        "choices": [
+          "are",
+          "were",
+          "be"
+        ],
+        "answer": "be"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc68",
+      "topic": "wildlife protection",
+      "text": "In discussions of wildlife protection, if the figures _____ checked earlier, the error would have been noticed.",
+      "gap": {
+        "choices": [
+          "would be",
+          "had been",
+          "were"
+        ],
+        "answer": "had been"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc69",
+      "topic": "educational access",
+      "text": "In discussions of educational access, the more the issue was debated, _____ the positions became.",
+      "gap": {
+        "choices": [
+          "the more entrenched",
+          "more entrenched",
+          "the most entrenched"
+        ],
+        "answer": "the more entrenched"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc70",
+      "topic": "educational access",
+      "text": "In discussions of educational access, the report is worth _____ in full before the meeting.",
+      "gap": {
+        "choices": [
+          "to read",
+          "read",
+          "reading"
+        ],
+        "answer": "reading"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc71",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, only when the contract expires _____ to renegotiate the terms.",
+      "gap": {
+        "choices": [
+          "are we able",
+          "will we be able",
+          "we will be able"
+        ],
+        "answer": "will we be able"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc72",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, the organisation is committed _____ equal access to its services.",
+      "gap": {
+        "choices": [
+          "to ensuring",
+          "for ensuring",
+          "to ensure"
+        ],
+        "answer": "to ensuring"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc73",
+      "topic": "future mobility",
+      "text": "In discussions of future mobility, much _____ I respect her judgement, I cannot support this proposal.",
+      "gap": {
+        "choices": [
+          "although",
+          "despite",
+          "as"
+        ],
+        "answer": "as"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc74",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, the witnesses gave accounts, none of _____ matched the official version.",
+      "gap": {
+        "choices": [
+          "that",
+          "which",
+          "who"
+        ],
+        "answer": "which"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc75",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, the data would be more useful if it _____ by region.",
+      "gap": {
+        "choices": [
+          "were categorised",
+          "categorises",
+          "would be categorised"
+        ],
+        "answer": "were categorised"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc76",
+      "topic": "historical memory",
+      "text": "In discussions of historical memory, he spoke as though he _____ the outcome in advance.",
+      "gap": {
+        "choices": [
+          "would know",
+          "knows",
+          "had known"
+        ],
+        "answer": "had known"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc77",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, the new guidance is intended to prevent staff _____ personal data.",
+      "gap": {
+        "choices": [
+          "disclose",
+          "from disclosing",
+          "to disclose"
+        ],
+        "answer": "from disclosing"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc78",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, no sooner _____ the platform than the announcement appeared.",
+      "gap": {
+        "choices": [
+          "had we left",
+          "we had left",
+          "did we leave"
+        ],
+        "answer": "had we left"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc79",
+      "topic": "workplace culture",
+      "text": "In discussions of workplace culture, the proposal was rejected, not because it was costly, _____ because it was impractical.",
+      "gap": {
+        "choices": [
+          "and",
+          "or",
+          "but"
+        ],
+        "answer": "but"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc80",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, the archive is believed _____ the earliest surviving copy.",
+      "gap": {
+        "choices": [
+          "that it contains",
+          "to contain",
+          "containing"
+        ],
+        "answer": "to contain"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc81",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, the committee was responsible _____ assessing the long-term effects.",
+      "gap": {
+        "choices": [
+          "for",
+          "of",
+          "to"
+        ],
+        "answer": "for"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc82",
+      "topic": "multilingual communities",
+      "text": "In discussions of multilingual communities, the findings were consistent _____ earlier research in the field.",
+      "gap": {
+        "choices": [
+          "to",
+          "for",
+          "with"
+        ],
+        "answer": "with"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc83",
+      "topic": "public architecture",
+      "text": "In discussions of public architecture, she denied _____ the confidential figures to the press.",
+      "gap": {
+        "choices": [
+          "leaking",
+          "having leaked",
+          "to leak"
+        ],
+        "answer": "having leaked"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc84",
+      "topic": "public architecture",
+      "text": "In discussions of public architecture, little _____ that the decision would provoke such a response.",
+      "gap": {
+        "choices": [
+          "did they realise",
+          "they realised",
+          "they did realise"
+        ],
+        "answer": "did they realise"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc85",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, the museum has acquired a collection _____ origins remain disputed.",
+      "gap": {
+        "choices": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": "whose"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc86",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, the plan was abandoned _____ a lack of public support.",
+      "gap": {
+        "choices": [
+          "despite",
+          "owing to",
+          "although"
+        ],
+        "answer": "owing to"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc87",
+      "topic": "climate adaptation",
+      "text": "In discussions of climate adaptation, the chair asked that the minutes _____ circulated by noon.",
+      "gap": {
+        "choices": [
+          "be",
+          "are",
+          "were"
+        ],
+        "answer": "be"
+      },
+      "level": "C1"
+    },
+    {
+      "id": "mc88",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, if the figures _____ checked earlier, the error would have been noticed.",
+      "gap": {
+        "choices": [
+          "were",
+          "would be",
+          "had been"
+        ],
+        "answer": "had been"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc89",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, the more the issue was debated, _____ the positions became.",
+      "gap": {
+        "choices": [
+          "the most entrenched",
+          "the more entrenched",
+          "more entrenched"
+        ],
+        "answer": "the more entrenched"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc90",
+      "topic": "philosophy of knowledge",
+      "text": "In discussions of philosophy of knowledge, the report is worth _____ in full before the meeting.",
+      "gap": {
+        "choices": [
+          "reading",
+          "to read",
+          "read"
+        ],
+        "answer": "reading"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc91",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, only when the contract expires _____ to renegotiate the terms.",
+      "gap": {
+        "choices": [
+          "we will be able",
+          "are we able",
+          "will we be able"
+        ],
+        "answer": "will we be able"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc92",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, the organisation is committed _____ equal access to its services.",
+      "gap": {
+        "choices": [
+          "to ensure",
+          "to ensuring",
+          "for ensuring"
+        ],
+        "answer": "to ensuring"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc93",
+      "topic": "international cooperation",
+      "text": "In discussions of international cooperation, much _____ I respect her judgement, I cannot support this proposal.",
+      "gap": {
+        "choices": [
+          "as",
+          "although",
+          "despite"
+        ],
+        "answer": "as"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc94",
+      "topic": "online identity",
+      "text": "In discussions of online identity, the witnesses gave accounts, none of _____ matched the official version.",
+      "gap": {
+        "choices": [
+          "who",
+          "that",
+          "which"
+        ],
+        "answer": "which"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc95",
+      "topic": "online identity",
+      "text": "In discussions of online identity, the data would be more useful if it _____ by region.",
+      "gap": {
+        "choices": [
+          "would be categorised",
+          "were categorised",
+          "categorises"
+        ],
+        "answer": "were categorised"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc96",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, he spoke as though he _____ the outcome in advance.",
+      "gap": {
+        "choices": [
+          "had known",
+          "would know",
+          "knows"
+        ],
+        "answer": "had known"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc97",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, the new guidance is intended to prevent staff _____ personal data.",
+      "gap": {
+        "choices": [
+          "to disclose",
+          "disclose",
+          "from disclosing"
+        ],
+        "answer": "from disclosing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc98",
+      "topic": "ambiguity and humour",
+      "text": "In discussions of ambiguity and humour, no sooner _____ the platform than the announcement appeared.",
+      "gap": {
+        "choices": [
+          "did we leave",
+          "had we left",
+          "we had left"
+        ],
+        "answer": "had we left"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc99",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, the proposal was rejected, not because it was costly, _____ because it was impractical.",
+      "gap": {
+        "choices": [
+          "but",
+          "and",
+          "or"
+        ],
+        "answer": "but"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc100",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, the archive is believed _____ the earliest surviving copy.",
+      "gap": {
+        "choices": [
+          "containing",
+          "that it contains",
+          "to contain"
+        ],
+        "answer": "to contain"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc101",
+      "topic": "art criticism",
+      "text": "In discussions of art criticism, the committee was responsible _____ assessing the long-term effects.",
+      "gap": {
+        "choices": [
+          "to",
+          "for",
+          "of"
+        ],
+        "answer": "for"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc102",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, the findings were consistent _____ earlier research in the field.",
+      "gap": {
+        "choices": [
+          "with",
+          "to",
+          "for"
+        ],
+        "answer": "with"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc103",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, she denied _____ the confidential figures to the press.",
+      "gap": {
+        "choices": [
+          "to leak",
+          "leaking",
+          "having leaked"
+        ],
+        "answer": "having leaked"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc104",
+      "topic": "public rhetoric",
+      "text": "In discussions of public rhetoric, little _____ that the decision would provoke such a response.",
+      "gap": {
+        "choices": [
+          "they did realise",
+          "did they realise",
+          "they realised"
+        ],
+        "answer": "did they realise"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc105",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, the museum has acquired a collection _____ origins remain disputed.",
+      "gap": {
+        "choices": [
+          "whose",
+          "which",
+          "who"
+        ],
+        "answer": "whose"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc106",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, the plan was abandoned _____ a lack of public support.",
+      "gap": {
+        "choices": [
+          "although",
+          "despite",
+          "owing to"
+        ],
+        "answer": "owing to"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc107",
+      "topic": "crisis communication",
+      "text": "In discussions of crisis communication, the chair asked that the minutes _____ circulated by noon.",
+      "gap": {
+        "choices": [
+          "were",
+          "be",
+          "are"
+        ],
+        "answer": "be"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc108",
+      "topic": "academic argument",
+      "text": "In discussions of academic argument, if the figures _____ checked earlier, the error would have been noticed.",
+      "gap": {
+        "choices": [
+          "had been",
+          "were",
+          "would be"
+        ],
+        "answer": "had been"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc109",
+      "topic": "academic argument",
+      "text": "In discussions of academic argument, the more the issue was debated, _____ the positions became.",
+      "gap": {
+        "choices": [
+          "more entrenched",
+          "the most entrenched",
+          "the more entrenched"
+        ],
+        "answer": "the more entrenched"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc110",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, the report is worth _____ in full before the meeting.",
+      "gap": {
+        "choices": [
+          "read",
+          "reading",
+          "to read"
+        ],
+        "answer": "reading"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc111",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, only when the contract expires _____ to renegotiate the terms.",
+      "gap": {
+        "choices": [
+          "will we be able",
+          "we will be able",
+          "are we able"
+        ],
+        "answer": "will we be able"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc112",
+      "topic": "technology ethics",
+      "text": "In discussions of technology ethics, the organisation is committed _____ equal access to its services.",
+      "gap": {
+        "choices": [
+          "for ensuring",
+          "to ensure",
+          "to ensuring"
+        ],
+        "answer": "to ensuring"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc113",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, much _____ I respect her judgement, I cannot support this proposal.",
+      "gap": {
+        "choices": [
+          "despite",
+          "as",
+          "although"
+        ],
+        "answer": "as"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc114",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, the witnesses gave accounts, none of _____ matched the official version.",
+      "gap": {
+        "choices": [
+          "which",
+          "who",
+          "that"
+        ],
+        "answer": "which"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc115",
+      "topic": "cultural memory",
+      "text": "In discussions of cultural memory, the data would be more useful if it _____ by region.",
+      "gap": {
+        "choices": [
+          "categorises",
+          "would be categorised",
+          "were categorised"
+        ],
+        "answer": "were categorised"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc116",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, he spoke as though he _____ the outcome in advance.",
+      "gap": {
+        "choices": [
+          "knows",
+          "had known",
+          "would know"
+        ],
+        "answer": "had known"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc117",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, the new guidance is intended to prevent staff _____ personal data.",
+      "gap": {
+        "choices": [
+          "from disclosing",
+          "to disclose",
+          "disclose"
+        ],
+        "answer": "from disclosing"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc118",
+      "topic": "evidence and uncertainty",
+      "text": "In discussions of evidence and uncertainty, no sooner _____ the platform than the announcement appeared.",
+      "gap": {
+        "choices": [
+          "we had left",
+          "did we leave",
+          "had we left"
+        ],
+        "answer": "had we left"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc119",
+      "topic": "register and audience",
+      "text": "In discussions of register and audience, the proposal was rejected, not because it was costly, _____ because it was impractical.",
+      "gap": {
+        "choices": [
+          "or",
+          "but",
+          "and"
+        ],
+        "answer": "but"
+      },
+      "level": "C2"
+    },
+    {
+      "id": "mc120",
+      "topic": "register and audience",
+      "text": "In discussions of register and audience, the archive is believed _____ the earliest surviving copy.",
+      "gap": {
+        "choices": [
+          "to contain",
+          "containing",
+          "that it contains"
+        ],
+        "answer": "to contain"
+      },
+      "level": "C2"
     }
   ]
 }

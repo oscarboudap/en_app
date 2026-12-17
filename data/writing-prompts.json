@@ -227,6 +227,1106 @@
         "cohesion",
         "register"
       ]
+    },
+    {
+      "id": "wp21",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Assess the case for and against access to education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp22",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Assess the case for and against urban wildlife; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp23",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Assess the case for and against online privacy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp24",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Assess the case for and against public libraries; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp25",
+      "taskType": "article",
+      "level": "B2",
+      "prompt": "Assess the case for and against renewable energy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp26",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Assess the case for and against local journalism; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp27",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Assess the case for and against community sport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp28",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Assess the case for and against food waste; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp29",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Assess the case for and against historic buildings; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp30",
+      "taskType": "article",
+      "level": "B2",
+      "prompt": "Assess the case for and against mental health services; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp31",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Assess the case for and against public transport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp32",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Assess the case for and against artificial intelligence; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp33",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Assess the case for and against language learning; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp34",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Assess the case for and against remote work; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp35",
+      "taskType": "article",
+      "level": "B2",
+      "prompt": "Assess the case for and against cultural festivals; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp36",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Assess the case for and against scientific funding; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp37",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Assess the case for and against consumer debt; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp38",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Assess the case for and against water conservation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp39",
+      "taskType": "proposal",
+      "level": "B2",
+      "prompt": "Assess the case for and against ageing populations; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp40",
+      "taskType": "article",
+      "level": "B2",
+      "prompt": "Assess the case for and against youth participation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp41",
+      "taskType": "essay",
+      "level": "B2",
+      "prompt": "Recommend practical ways to improve museum collections; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp42",
+      "taskType": "report",
+      "level": "B2",
+      "prompt": "Recommend practical ways to improve coastal protection; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp43",
+      "taskType": "review",
+      "level": "B2",
+      "prompt": "Recommend practical ways to improve music education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp44",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve housing affordability; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp45",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve international aid; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp46",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve access to education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp47",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve urban wildlife; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp48",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve online privacy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp49",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve public libraries; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp50",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve renewable energy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp51",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve local journalism; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp52",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve community sport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp53",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve food waste; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp54",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve historic buildings; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp55",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve mental health services; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp56",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve public transport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp57",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve artificial intelligence; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp58",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve language learning; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp59",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve remote work; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp60",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Recommend practical ways to improve cultural festivals; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp61",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of scientific funding; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp62",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of consumer debt; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp63",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of water conservation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp64",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of ageing populations; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp65",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of youth participation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp66",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of museum collections; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp67",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of coastal protection; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp68",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of music education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp69",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of housing affordability; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp70",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of international aid; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp71",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of access to education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp72",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of urban wildlife; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp73",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of online privacy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp74",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of public libraries; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp75",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of renewable energy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp76",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of local journalism; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp77",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of community sport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp78",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of food waste; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp79",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of historic buildings; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp80",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Evaluate the long-term effects of mental health services; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp81",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Discuss how far society should support public transport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp82",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Discuss how far society should support artificial intelligence; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp83",
+      "taskType": "review",
+      "level": "C1",
+      "prompt": "Discuss how far society should support language learning; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp84",
+      "taskType": "proposal",
+      "level": "C1",
+      "prompt": "Discuss how far society should support remote work; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp85",
+      "taskType": "article",
+      "level": "C1",
+      "prompt": "Discuss how far society should support cultural festivals; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp86",
+      "taskType": "essay",
+      "level": "C1",
+      "prompt": "Discuss how far society should support scientific funding; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp87",
+      "taskType": "report",
+      "level": "C1",
+      "prompt": "Discuss how far society should support consumer debt; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp88",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Discuss how far society should support water conservation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp89",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Discuss how far society should support ageing populations; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp90",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Discuss how far society should support youth participation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp91",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Discuss how far society should support museum collections; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp92",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Discuss how far society should support coastal protection; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp93",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Discuss how far society should support music education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp94",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Discuss how far society should support housing affordability; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp95",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Discuss how far society should support international aid; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp96",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Discuss how far society should support access to education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp97",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Discuss how far society should support urban wildlife; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp98",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Discuss how far society should support online privacy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp99",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Discuss how far society should support public libraries; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp100",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Discuss how far society should support renewable energy; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp101",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider local journalism; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp102",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider community sport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp103",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider food waste; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp104",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider historic buildings; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp105",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider mental health services; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp106",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider public transport; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp107",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider artificial intelligence; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp108",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider language learning; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp109",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider remote work; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp110",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider cultural festivals; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp111",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider scientific funding; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp112",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider consumer debt; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp113",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider water conservation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp114",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider ageing populations; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp115",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider youth participation; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp116",
+      "taskType": "essay",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider museum collections; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp117",
+      "taskType": "report",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider coastal protection; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp118",
+      "taskType": "review",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider music education; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp119",
+      "taskType": "proposal",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider housing affordability; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
+    },
+    {
+      "id": "wp120",
+      "taskType": "article",
+      "level": "C2",
+      "prompt": "Explain why communities should reconsider international aid; include relevant examples and a clear conclusion.",
+      "skills": [
+        "argumentation",
+        "cohesion",
+        "register"
+      ]
     }
   ]
 }
