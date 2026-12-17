@@ -22,6 +22,8 @@ Open `http://localhost:8000/`. Run the logic checks from `tests.html`.
 
 Learning bank files use a top-level `schemaVersion`, a `schema` description and an `items` array. Run `node tools/validate.mjs` before committing content changes; the same validator runs in the GitHub Actions workflow on pushes and pull requests. It checks schemas, required fields and answers, unique IDs and sentences, CEFR levels, and protected bank-size minimums. The transformation bank is checked for Cambridge-style uppercase keywords, 3-6-word answers, repeated answer tails and duplicate source openings.
 
+The grammar course contains 100 lessons linked to the 36-month roadmap. Each lesson includes a short English explanation, a Spanish-speaker error note, examples, and two answer-keyed exercises; the Grammar screen can be filtered by roadmap month.
+
 ## Progress and AI
 
 Progress is stored in IndexedDB and legacy `english-setlist-v1` localStorage data is migrated on first load. JSON backups are managed from Hoy; the API key is stored separately in IndexedDB and is not included in exports. AI requests go directly from the browser to Anthropic only after the learner saves a key in Ajustes. The app remains usable without the key.

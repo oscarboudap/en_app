@@ -1,8 +1,13 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "schema": {
     "id": "string",
     "title": "string",
+    "month": "number",
+    "explanation": "string",
+    "commonError": "string",
+    "examples": "string[]",
+    "exercises": "object[]",
     "blocks": "string[][][]",
     "trick": "string",
     "level": "B2 | C1 | C2"
@@ -71,8 +76,25 @@
           ]
         ]
       ],
-      "trick": "Manner, then Place, then Time. Say M-P-T and the order sticks. Short before long.",
-      "level": "B2"
+      "trick": "Negative opener + auxiliary + subject + main verb.",
+      "level": "B2",
+      "month": 2,
+      "explanation": "Negative or limiting adverbials at the start trigger auxiliary?subject inversion.",
+      "commonError": "Mantener el orden afirmativo: *Never I have seen* ? *Never have I seen*.",
+      "examples": [
+        "Rarely do the teams agree.",
+        "Only later did we understand why."
+      ],
+      "exercises": [
+        {
+          "prompt": "Basic order: S + V + O + manner, place, time ? Exercise 1: Never _____ (the committee / receive) such clear evidence.",
+          "answer": "has the committee received"
+        },
+        {
+          "prompt": "Basic order: S + V + O + manner, place, time ? Exercise 2: Only after the vote _____ (they / announce) the result.",
+          "answer": "did they announce"
+        }
+      ]
     },
     {
       "id": "g2",
@@ -121,8 +143,25 @@
           ]
         ]
       ],
-      "trick": "Before the main verb, but after am / is / are and after the first auxiliary.",
-      "level": "B2"
+      "trick": "Adapt tone without changing the message; formality is not simply longer words.",
+      "level": "C2",
+      "month": 36,
+      "explanation": "Register shifts affect vocabulary, contractions, directness and sentence structure for audience and purpose.",
+      "commonError": "Usar slang or direct commands in formal reports, or stiff formulas in friendly messages.",
+      "examples": [
+        "Formal: We would be grateful if you could respond.",
+        "Neutral: Could you reply when you have a moment?"
+      ],
+      "exercises": [
+        {
+          "prompt": "Frequency adverbs go in the middle ? Exercise 1: Formalise: ?Send us the figures ASAP.? ? We would be grateful if you _____ the figures.",
+          "answer": "could send us"
+        },
+        {
+          "prompt": "Frequency adverbs go in the middle ? Exercise 2: Make this polite: ?I need the report now.? ? ?_____?",
+          "answer": "Could you send me the report when you have a chance?"
+        }
+      ]
     },
     {
       "id": "g3",
@@ -179,8 +218,25 @@
           ]
         ]
       ],
-      "trick": "Question word, auxiliary, subject, verb. If the question word IS the subject (Who broke it?), there is no auxiliary.",
-      "level": "B2"
+      "trick": "Negative opener + auxiliary + subject + main verb.",
+      "level": "B2",
+      "month": 2,
+      "explanation": "Negative or limiting adverbials at the start trigger auxiliary?subject inversion.",
+      "commonError": "Mantener el orden afirmativo: *Never I have seen* ? *Never have I seen*.",
+      "examples": [
+        "Rarely do the teams agree.",
+        "Only later did we understand why."
+      ],
+      "exercises": [
+        {
+          "prompt": "Questions: auxiliary before the subject ? Exercise 1: Never _____ (the committee / receive) such clear evidence.",
+          "answer": "has the committee received"
+        },
+        {
+          "prompt": "Questions: auxiliary before the subject ? Exercise 2: Only after the vote _____ (they / announce) the result.",
+          "answer": "did they announce"
+        }
+      ]
     },
     {
       "id": "g4",
@@ -223,8 +279,25 @@
           ]
         ]
       ],
-      "trick": "After 'Do you know…' or 'I wonder…', drop do/does/did and don't invert. Treat it as a normal sentence.",
-      "level": "B2"
+      "trick": "Shift only what the reporting viewpoint requires.",
+      "level": "C1",
+      "month": 13,
+      "explanation": "Reported speech can shift tense, pronouns and time expressions when the reporting viewpoint is past.",
+      "commonError": "Cambiar los tiempos siempre o dejar *tomorrow* sin adaptar al nuevo punto de vista.",
+      "examples": [
+        "?I am busy today.? ? He said he was busy that day.",
+        "?We have finished.? ? They said they had finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Indirect questions go back to statement order ? Exercise 1: ?We have finished,? they said. ? They said they _____ finished.",
+          "answer": "had"
+        },
+        {
+          "prompt": "Indirect questions go back to statement order ? Exercise 2: ?I will return tomorrow.? ? She said she would return _____.",
+          "answer": "the following day"
+        }
+      ]
     },
     {
       "id": "g5",
@@ -275,8 +348,25 @@
           ]
         ]
       ],
-      "trick": "Pick one: 'I haven't seen anything' or 'I have seen nothing'. Never both ('I haven't seen nothing').",
-      "level": "B2"
+      "trick": "Affect is usually a verb; effect is usually a noun (or a formal verb).",
+      "level": "C2",
+      "month": 28,
+      "explanation": "Context and syntax resolve lexical ambiguity; check word class and collocation.",
+      "commonError": "Elegir por traducci?n directa sin comprobar colocaci?n o categor?a gramatical.",
+      "examples": [
+        "The bank raised interest rates.",
+        "They sat on the river bank."
+      ],
+      "exercises": [
+        {
+          "prompt": "Negation: one negative per clause ? Exercise 1: The new policy may _____ small charities. (affect/effect)",
+          "answer": "affect"
+        },
+        {
+          "prompt": "Negation: one negative per clause ? Exercise 2: The committee hopes to _____ a change in attitudes.",
+          "answer": "effect"
+        }
+      ]
     },
     {
       "id": "g6",
@@ -307,8 +397,25 @@
           ]
         ]
       ],
-      "trick": "Inside the clause, order stays Subject + Verb. If the clause comes first, put a comma after it.",
-      "level": "B2"
+      "trick": "Affect is usually a verb; effect is usually a noun (or a formal verb).",
+      "level": "C2",
+      "month": 28,
+      "explanation": "Context and syntax resolve lexical ambiguity; check word class and collocation.",
+      "commonError": "Elegir por traducci?n directa sin comprobar colocaci?n o categor?a gramatical.",
+      "examples": [
+        "The bank raised interest rates.",
+        "They sat on the river bank."
+      ],
+      "exercises": [
+        {
+          "prompt": "Subordinate clauses keep S + V inside ? Exercise 1: The new policy may _____ small charities. (affect/effect)",
+          "answer": "affect"
+        },
+        {
+          "prompt": "Subordinate clauses keep S + V inside ? Exercise 2: The committee hopes to _____ a change in attitudes.",
+          "answer": "effect"
+        }
+      ]
     },
     {
       "id": "g7",
@@ -365,8 +472,25 @@
           ]
         ]
       ],
-      "trick": "Negative or restrictive word first? Treat the sentence like a question: auxiliary, then subject.",
-      "level": "B2"
+      "trick": "Negative opener + auxiliary/modal + subject + verb.",
+      "level": "C1",
+      "month": 16,
+      "explanation": "Fronted restrictive expressions such as *under no circumstances* require inversion.",
+      "commonError": "Poner orden afirmativo tras un inicio negativo: *Under no circumstances the files should...*.",
+      "examples": [
+        "Under no circumstances should the files be shared.",
+        "At no point did the witness change her account."
+      ],
+      "exercises": [
+        {
+          "prompt": "C1: negative openers invert ? Exercise 1: Under no circumstances _____ (the results / be) altered.",
+          "answer": "should the results be"
+        },
+        {
+          "prompt": "C1: negative openers invert ? Exercise 2: Not until Monday _____ (we / receive) a reply.",
+          "answer": "did we receive"
+        }
+      ]
     },
     {
       "id": "g8",
@@ -391,8 +515,25 @@
           ]
         ]
       ],
-      "trick": "Use the present perfect for a present result; use the past simple with a finished past time.",
-      "level": "C1"
+      "trick": "For + duration; since + starting point.",
+      "level": "B2",
+      "month": 1,
+      "explanation": "Use the present perfect simple for results and experience; continuous for duration or an activity still in progress.",
+      "commonError": "Confundir *for* y *since*: *since two years* ? *for two years*.",
+      "examples": [
+        "I have known her for years.",
+        "I have been working here since May."
+      ],
+      "exercises": [
+        {
+          "prompt": "Present perfect and past simple ? Exercise 1: How long _____ (you / study) English?",
+          "answer": "have you been studying"
+        },
+        {
+          "prompt": "Present perfect and past simple ? Exercise 2: I _____ (know) him since school.",
+          "answer": "have known"
+        }
+      ]
     },
     {
       "id": "g9",
@@ -413,8 +554,25 @@
           ]
         ]
       ],
-      "trick": "Use the past perfect for an event earlier than another past event.",
-      "level": "C1"
+      "trick": "Past continuous sets the scene; past simple advances events; past perfect marks earlier past.",
+      "level": "C1",
+      "month": 20,
+      "explanation": "Narrative tenses distinguish background, main events and earlier past events.",
+      "commonError": "Poner toda la narraci?n en past perfect; ?salo para el evento anterior.",
+      "examples": [
+        "While the team was travelling, the storm began.",
+        "They had left before the road closed."
+      ],
+      "exercises": [
+        {
+          "prompt": "Past perfect for earlier events ? Exercise 1: While I _____ (walk) home, I noticed the gallery was open.",
+          "answer": "was walking"
+        },
+        {
+          "prompt": "Past perfect for earlier events ? Exercise 2: By the time we arrived, the lecture _____ (begin).",
+          "answer": "had begun"
+        }
+      ]
     },
     {
       "id": "g10",
@@ -435,8 +593,25 @@
           ]
         ]
       ],
-      "trick": "Use modal + have + past participle to make deductions about the past.",
-      "level": "C1"
+      "trick": "Choose modals by evidential strength and obligation, not direct translation.",
+      "level": "C2",
+      "month": 33,
+      "explanation": "Modal hedging marks possibility, probability and obligation at different strengths.",
+      "commonError": "Usar must para posibilidad d?bil o should para obligaci?n legal estricta.",
+      "examples": [
+        "The delay may reflect staff shortages.",
+        "Providers must retain records for five years."
+      ],
+      "exercises": [
+        {
+          "prompt": "Modal verbs of deduction ? Exercise 1: The decline _____ be due to seasonal variation.",
+          "answer": "might"
+        },
+        {
+          "prompt": "Modal verbs of deduction ? Exercise 2: Under the regulations, every provider _____ retain the records.",
+          "answer": "must"
+        }
+      ]
     },
     {
       "id": "g11",
@@ -471,8 +646,25 @@
           ]
         ]
       ],
-      "trick": "Use no article for general uncountable nouns and the for a specific reference.",
-      "level": "C1"
+      "trick": "Decide whether the reference is general or identified; check countability.",
+      "level": "B2",
+      "month": 6,
+      "explanation": "Articles depend on countability and whether the reference is general or specific.",
+      "commonError": "A?adir *the* a todo sustantivo: general *Information is useful*, specific *The information you sent...*.",
+      "examples": [
+        "Clean water is essential.",
+        "The water in this bottle tastes strange."
+      ],
+      "exercises": [
+        {
+          "prompt": "Articles with general and specific nouns ? Exercise 1: _____ advice you gave me was practical.",
+          "answer": "The"
+        },
+        {
+          "prompt": "Articles with general and specific nouns ? Exercise 2: _____ public transport can reduce congestion.",
+          "answer": "Zero article"
+        }
+      ]
     },
     {
       "id": "g12",
@@ -497,8 +689,25 @@
           ]
         ]
       ],
-      "trick": "A verb immediately after a preposition takes the -ing form.",
-      "level": "C1"
+      "trick": "Learn the pattern; *stop doing* differs from *stop to do*.",
+      "level": "B2",
+      "month": 5,
+      "explanation": "Gerund or infinitive depends on the governing verb; some verbs change meaning with the form.",
+      "commonError": "Usar infinitivo tras todos los verbos: *suggest to invest* ? *suggest investing*.",
+      "examples": [
+        "They stopped to inspect the bridge.",
+        "They stopped repairing it at dusk."
+      ],
+      "exercises": [
+        {
+          "prompt": "Gerunds after prepositions ? Exercise 1: The council suggested _____ (reduce) the speed limit.",
+          "answer": "reducing"
+        },
+        {
+          "prompt": "Gerunds after prepositions ? Exercise 2: She stopped _____ (check) the map before continuing.",
+          "answer": "to check"
+        }
+      ]
     },
     {
       "id": "g13",
@@ -523,8 +732,25 @@
           ]
         ]
       ],
-      "trick": "Use the + comparative in both clauses to describe linked change.",
-      "level": "C1"
+      "trick": "Use the in both correlative clauses; by far intensifies a superlative.",
+      "level": "C1",
+      "month": 23,
+      "explanation": "Comparative patterns include the more..., the more..., far less and by far the most.",
+      "commonError": "Omitir *the* en ambas partes: *More you practise, more fluent...*.",
+      "examples": [
+        "The more varied the evidence, the more reliable the conclusion.",
+        "This is by far the least expensive option."
+      ],
+      "exercises": [
+        {
+          "prompt": "Comparative structures ? Exercise 1: The longer the delay, _____ the passengers became.",
+          "answer": "the more frustrated"
+        },
+        {
+          "prompt": "Comparative structures ? Exercise 2: This is _____ the most detailed account we have.",
+          "answer": "by far"
+        }
+      ]
     },
     {
       "id": "g14",
@@ -549,8 +775,25 @@
           ]
         ]
       ],
-      "trick": "A perfect participle shows that the first action happened before the main clause.",
-      "level": "C1"
+      "trick": "The opening participle?s understood subject must match the main subject.",
+      "level": "B2",
+      "month": 7,
+      "explanation": "Participle clauses shorten clauses when their understood subject matches the main-clause subject.",
+      "commonError": "Crear un participio colgante: *Walking home, the rain started* atribuye caminar a la lluvia.",
+      "examples": [
+        "Having reviewed the figures, the team changed its forecast.",
+        "Built in 1890, the hall is still in use."
+      ],
+      "exercises": [
+        {
+          "prompt": "Participle clauses ? Exercise 1: _____ (finish) the interviews, the researcher analysed the results.",
+          "answer": "Having finished"
+        },
+        {
+          "prompt": "Participle clauses ? Exercise 2: _____ (situate) near the station, the hotel attracts commuters.",
+          "answer": "Situated"
+        }
+      ]
     },
     {
       "id": "g15",
@@ -571,8 +814,25 @@
           ]
         ]
       ],
-      "trick": "A what-cleft focuses the information after be.",
-      "level": "C2"
+      "trick": "Use a cleft to foreground one element without changing the fact.",
+      "level": "C1",
+      "month": 9,
+      "explanation": "Clefts focus information with *It was X who/that...* or *What... is X*.",
+      "commonError": "Olvidar la concordancia: *What matters are...* ? *What matters is...*.",
+      "examples": [
+        "It was local volunteers who designed the garden.",
+        "What matters is how the scheme is evaluated."
+      ],
+      "exercises": [
+        {
+          "prompt": "Cleft sentences with what ? Exercise 1: _____ impressed the panel was the clarity of the evidence.",
+          "answer": "What"
+        },
+        {
+          "prompt": "Cleft sentences with what ? Exercise 2: It was the second trial _____ revealed the flaw.",
+          "answer": "that"
+        }
+      ]
     },
     {
       "id": "g16",
@@ -593,8 +853,25 @@
           ]
         ]
       ],
-      "trick": "Use wish + past simple for an unreal or unwanted present situation.",
-      "level": "C2"
+      "trick": "Keep *would* in the result clause, not the if-clause.",
+      "level": "B2",
+      "month": 3,
+      "explanation": "Mixed conditionals connect an unreal past condition to a present result, or a present condition to a past result.",
+      "commonError": "Poner *would* en la cl?usula con *if*: *If I would have known* ? *If I had known*.",
+      "examples": [
+        "If I had taken that course, I would have a better job now.",
+        "If she were less cautious, she would have applied."
+      ],
+      "exercises": [
+        {
+          "prompt": "Wish about present situations ? Exercise 1: If he _____ (accept) the offer, he would be living abroad now.",
+          "answer": "had accepted"
+        },
+        {
+          "prompt": "Wish about present situations ? Exercise 2: If I were more organised, I _____ (not / miss) yesterday?s deadline.",
+          "answer": "would not have missed"
+        }
+      ]
     },
     {
       "id": "g17",
@@ -615,8 +892,25 @@
           ]
         ]
       ],
-      "trick": "Use will be + -ing for an action in progress at a future time.",
-      "level": "C2"
+      "trick": "Will be + -ing for progress; will have + participle for completion.",
+      "level": "C1",
+      "month": 19,
+      "explanation": "Future continuous shows an action in progress at a future time; future perfect shows completion before a future point.",
+      "commonError": "Decir *will be travel*; use *will be travelling*.",
+      "examples": [
+        "At noon tomorrow, we will be meeting the curator.",
+        "By June, they will have completed the survey."
+      ],
+      "exercises": [
+        {
+          "prompt": "Future continuous ? Exercise 1: At this time next week, I _____ (present) the findings.",
+          "answer": "will be presenting"
+        },
+        {
+          "prompt": "Future continuous ? Exercise 2: By the time the grant ends, the team _____ (publish) its results.",
+          "answer": "will have published"
+        }
+      ]
     },
     {
       "id": "g18",
@@ -637,8 +931,25 @@
           ]
         ]
       ],
-      "trick": "Use will have + past participle for completion before a future deadline.",
-      "level": "C2"
+      "trick": "Will be + -ing for progress; will have + participle for completion.",
+      "level": "C1",
+      "month": 19,
+      "explanation": "Future continuous shows an action in progress at a future time; future perfect shows completion before a future point.",
+      "commonError": "Decir *will be travel*; use *will be travelling*.",
+      "examples": [
+        "At noon tomorrow, we will be meeting the curator.",
+        "By June, they will have completed the survey."
+      ],
+      "exercises": [
+        {
+          "prompt": "Future perfect ? Exercise 1: At this time next week, I _____ (present) the findings.",
+          "answer": "will be presenting"
+        },
+        {
+          "prompt": "Future perfect ? Exercise 2: By the time the grant ends, the team _____ (publish) its results.",
+          "answer": "will have published"
+        }
+      ]
     },
     {
       "id": "g19",
@@ -663,8 +974,25 @@
           ]
         ]
       ],
-      "trick": "Although introduces a full clause; despite is followed by a noun or -ing form.",
-      "level": "C2"
+      "trick": "Although + clause; despite/in spite of + noun or gerund.",
+      "level": "B2",
+      "month": 8,
+      "explanation": "Although takes a full clause; despite/in spite of take a noun phrase or -ing form.",
+      "commonError": "Decir *despite of* o poner una oraci?n finita directamente tras *despite*.",
+      "examples": [
+        "Although the route was steep, we continued.",
+        "Despite feeling tired, they finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Concession with although ? Exercise 1: _____ the weather was poor, the event went ahead.",
+          "answer": "Although"
+        },
+        {
+          "prompt": "Concession with although ? Exercise 2: Despite _____ (receive) little funding, the project expanded.",
+          "answer": "receiving"
+        }
+      ]
     },
     {
       "id": "g20",
@@ -689,7 +1017,2984 @@
           ]
         ]
       ],
-      "trick": "Whose expresses possession in a relative clause.",
+      "trick": "Preposition + whom for people, which for things.",
+      "level": "C1",
+      "month": 12,
+      "explanation": "Formal relative clauses can front a preposition before whom/which; informal English often strands it.",
+      "commonError": "Decir *the person with who...*; after a fronted preposition use whom/which.",
+      "examples": [
+        "The colleague with whom I worked has moved.",
+        "The issue about which they argued remains unresolved."
+      ],
+      "exercises": [
+        {
+          "prompt": "Relative clauses with whose ? Exercise 1: The principle _____ the policy is based is widely accepted.",
+          "answer": "on which"
+        },
+        {
+          "prompt": "Relative clauses with whose ? Exercise 2: The organisation for _____ she works is expanding.",
+          "answer": "which"
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "title": "Month 01 ? present perfect simple versus continuous ? Core rule",
+      "month": 1,
+      "explanation": "Use the present perfect simple for results and experience; continuous for duration or an activity still in progress.",
+      "commonError": "Confundir *for* y *since*: *since two years* ? *for two years*.",
+      "examples": [
+        "I have known her for years.",
+        "I have been working here since May."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 01 ? present perfect simple versus continuous ? Core rule ? Exercise 1: How long _____ (you / study) English?",
+          "answer": "have you been studying"
+        },
+        {
+          "prompt": "Month 01 ? present perfect simple versus continuous ? Core rule ? Exercise 2: I _____ (know) him since school.",
+          "answer": "have known"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "I have known her for years.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "I have been working here since May.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "For + duration; since + starting point.",
+      "level": "B2"
+    },
+    {
+      "id": "g22",
+      "title": "Month 01 ? present perfect simple versus continuous ? Use and contrast",
+      "month": 1,
+      "explanation": "Use the present perfect simple for results and experience; continuous for duration or an activity still in progress.",
+      "commonError": "Confundir *for* y *since*: *since two years* ? *for two years*.",
+      "examples": [
+        "I have known her for years.",
+        "I have been working here since May."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 01 ? present perfect simple versus continuous ? Use and contrast ? Exercise 1: How long _____ (you / study) English?",
+          "answer": "have you been studying"
+        },
+        {
+          "prompt": "Month 01 ? present perfect simple versus continuous ? Use and contrast ? Exercise 2: I _____ (know) him since school.",
+          "answer": "have known"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "I have known her for years.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "I have been working here since May.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "For + duration; since + starting point.",
+      "level": "B2"
+    },
+    {
+      "id": "g23",
+      "title": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Core rule",
+      "month": 2,
+      "explanation": "Negative or limiting adverbials at the start trigger auxiliary?subject inversion.",
+      "commonError": "Mantener el orden afirmativo: *Never I have seen* ? *Never have I seen*.",
+      "examples": [
+        "Rarely do the teams agree.",
+        "Only later did we understand why."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Core rule ? Exercise 1: Never _____ (the committee / receive) such clear evidence.",
+          "answer": "has the committee received"
+        },
+        {
+          "prompt": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Core rule ? Exercise 2: Only after the vote _____ (they / announce) the result.",
+          "answer": "did they announce"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Rarely do the teams agree.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Only later did we understand why.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Negative opener + auxiliary + subject + main verb.",
+      "level": "B2"
+    },
+    {
+      "id": "g24",
+      "title": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Use and contrast",
+      "month": 2,
+      "explanation": "Negative or limiting adverbials at the start trigger auxiliary?subject inversion.",
+      "commonError": "Mantener el orden afirmativo: *Never I have seen* ? *Never have I seen*.",
+      "examples": [
+        "Rarely do the teams agree.",
+        "Only later did we understand why."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Use and contrast ? Exercise 1: Never _____ (the committee / receive) such clear evidence.",
+          "answer": "has the committee received"
+        },
+        {
+          "prompt": "Month 02 ? negative adverbials with subject?auxiliary inversion ? Use and contrast ? Exercise 2: Only after the vote _____ (they / announce) the result.",
+          "answer": "did they announce"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Rarely do the teams agree.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Only later did we understand why.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Negative opener + auxiliary + subject + main verb.",
+      "level": "B2"
+    },
+    {
+      "id": "g25",
+      "title": "Month 03 ? mixed conditionals and implied conditions ? Core rule",
+      "month": 3,
+      "explanation": "Mixed conditionals connect an unreal past condition to a present result, or a present condition to a past result.",
+      "commonError": "Poner *would* en la cl?usula con *if*: *If I would have known* ? *If I had known*.",
+      "examples": [
+        "If I had taken that course, I would have a better job now.",
+        "If she were less cautious, she would have applied."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 03 ? mixed conditionals and implied conditions ? Core rule ? Exercise 1: If he _____ (accept) the offer, he would be living abroad now.",
+          "answer": "had accepted"
+        },
+        {
+          "prompt": "Month 03 ? mixed conditionals and implied conditions ? Core rule ? Exercise 2: If I were more organised, I _____ (not / miss) yesterday?s deadline.",
+          "answer": "would not have missed"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "If I had taken that course, I would have a better job now.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "If she were less cautious, she would have applied.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Keep *would* in the result clause, not the if-clause.",
+      "level": "B2"
+    },
+    {
+      "id": "g26",
+      "title": "Month 03 ? mixed conditionals and implied conditions ? Use and contrast",
+      "month": 3,
+      "explanation": "Mixed conditionals connect an unreal past condition to a present result, or a present condition to a past result.",
+      "commonError": "Poner *would* en la cl?usula con *if*: *If I would have known* ? *If I had known*.",
+      "examples": [
+        "If I had taken that course, I would have a better job now.",
+        "If she were less cautious, she would have applied."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 03 ? mixed conditionals and implied conditions ? Use and contrast ? Exercise 1: If he _____ (accept) the offer, he would be living abroad now.",
+          "answer": "had accepted"
+        },
+        {
+          "prompt": "Month 03 ? mixed conditionals and implied conditions ? Use and contrast ? Exercise 2: If I were more organised, I _____ (not / miss) yesterday?s deadline.",
+          "answer": "would not have missed"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "If I had taken that course, I would have a better job now.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "If she were less cautious, she would have applied.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Keep *would* in the result clause, not the if-clause.",
+      "level": "B2"
+    },
+    {
+      "id": "g27",
+      "title": "Month 04 ? passive reporting structures and impersonal passives ? Core rule",
+      "month": 4,
+      "explanation": "Report claims with *It is said that...* or *X is said to...*; use a perfect infinitive for earlier events.",
+      "commonError": "Calcar *people is said*; use *It is said* or *The site is said to be...*.",
+      "examples": [
+        "It is believed that the building is empty.",
+        "The building is believed to be empty."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Core rule ? Exercise 1: The company is reported _____ (lose) money last year.",
+          "answer": "to have lost"
+        },
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Core rule ? Exercise 2: People believe the archive is incomplete. ? The archive _____ incomplete.",
+          "answer": "is believed to be"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It is believed that the building is empty.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The building is believed to be empty.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Reporting verb + to-infinitive; perfect infinitive marks an earlier event.",
+      "level": "B2"
+    },
+    {
+      "id": "g28",
+      "title": "Month 04 ? passive reporting structures and impersonal passives ? Use and contrast",
+      "month": 4,
+      "explanation": "Report claims with *It is said that...* or *X is said to...*; use a perfect infinitive for earlier events.",
+      "commonError": "Calcar *people is said*; use *It is said* or *The site is said to be...*.",
+      "examples": [
+        "It is believed that the building is empty.",
+        "The building is believed to be empty."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Use and contrast ? Exercise 1: The company is reported _____ (lose) money last year.",
+          "answer": "to have lost"
+        },
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Use and contrast ? Exercise 2: People believe the archive is incomplete. ? The archive _____ incomplete.",
+          "answer": "is believed to be"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It is believed that the building is empty.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The building is believed to be empty.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Reporting verb + to-infinitive; perfect infinitive marks an earlier event.",
+      "level": "B2"
+    },
+    {
+      "id": "g29",
+      "title": "Month 04 ? passive reporting structures and impersonal passives ? Cambridge application",
+      "month": 4,
+      "explanation": "Report claims with *It is said that...* or *X is said to...*; use a perfect infinitive for earlier events.",
+      "commonError": "Calcar *people is said*; use *It is said* or *The site is said to be...*.",
+      "examples": [
+        "It is believed that the building is empty.",
+        "The building is believed to be empty."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Cambridge application ? Exercise 1: The company is reported _____ (lose) money last year.",
+          "answer": "to have lost"
+        },
+        {
+          "prompt": "Month 04 ? passive reporting structures and impersonal passives ? Cambridge application ? Exercise 2: People believe the archive is incomplete. ? The archive _____ incomplete.",
+          "answer": "is believed to be"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It is believed that the building is empty.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The building is believed to be empty.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Reporting verb + to-infinitive; perfect infinitive marks an earlier event.",
+      "level": "B2"
+    },
+    {
+      "id": "g30",
+      "title": "Month 05 ? gerund and infinitive patterns with meaning change ? Core rule",
+      "month": 5,
+      "explanation": "Gerund or infinitive depends on the governing verb; some verbs change meaning with the form.",
+      "commonError": "Usar infinitivo tras todos los verbos: *suggest to invest* ? *suggest investing*.",
+      "examples": [
+        "They stopped to inspect the bridge.",
+        "They stopped repairing it at dusk."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Core rule ? Exercise 1: The council suggested _____ (reduce) the speed limit.",
+          "answer": "reducing"
+        },
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Core rule ? Exercise 2: She stopped _____ (check) the map before continuing.",
+          "answer": "to check"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "They stopped to inspect the bridge.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They stopped repairing it at dusk.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Learn the pattern; *stop doing* differs from *stop to do*.",
+      "level": "B2"
+    },
+    {
+      "id": "g31",
+      "title": "Month 05 ? gerund and infinitive patterns with meaning change ? Use and contrast",
+      "month": 5,
+      "explanation": "Gerund or infinitive depends on the governing verb; some verbs change meaning with the form.",
+      "commonError": "Usar infinitivo tras todos los verbos: *suggest to invest* ? *suggest investing*.",
+      "examples": [
+        "They stopped to inspect the bridge.",
+        "They stopped repairing it at dusk."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Use and contrast ? Exercise 1: The council suggested _____ (reduce) the speed limit.",
+          "answer": "reducing"
+        },
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Use and contrast ? Exercise 2: She stopped _____ (check) the map before continuing.",
+          "answer": "to check"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "They stopped to inspect the bridge.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They stopped repairing it at dusk.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Learn the pattern; *stop doing* differs from *stop to do*.",
+      "level": "B2"
+    },
+    {
+      "id": "g32",
+      "title": "Month 05 ? gerund and infinitive patterns with meaning change ? Cambridge application",
+      "month": 5,
+      "explanation": "Gerund or infinitive depends on the governing verb; some verbs change meaning with the form.",
+      "commonError": "Usar infinitivo tras todos los verbos: *suggest to invest* ? *suggest investing*.",
+      "examples": [
+        "They stopped to inspect the bridge.",
+        "They stopped repairing it at dusk."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Cambridge application ? Exercise 1: The council suggested _____ (reduce) the speed limit.",
+          "answer": "reducing"
+        },
+        {
+          "prompt": "Month 05 ? gerund and infinitive patterns with meaning change ? Cambridge application ? Exercise 2: She stopped _____ (check) the map before continuing.",
+          "answer": "to check"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "They stopped to inspect the bridge.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They stopped repairing it at dusk.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Learn the pattern; *stop doing* differs from *stop to do*.",
+      "level": "B2"
+    },
+    {
+      "id": "g33",
+      "title": "Month 06 ? articles, quantifiers and generic reference ? Core rule",
+      "month": 6,
+      "explanation": "Articles depend on countability and whether the reference is general or specific.",
+      "commonError": "A?adir *the* a todo sustantivo: general *Information is useful*, specific *The information you sent...*.",
+      "examples": [
+        "Clean water is essential.",
+        "The water in this bottle tastes strange."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Core rule ? Exercise 1: _____ advice you gave me was practical.",
+          "answer": "The"
+        },
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Core rule ? Exercise 2: _____ public transport can reduce congestion.",
+          "answer": "Zero article"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Clean water is essential.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The water in this bottle tastes strange.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Decide whether the reference is general or identified; check countability.",
+      "level": "B2"
+    },
+    {
+      "id": "g34",
+      "title": "Month 06 ? articles, quantifiers and generic reference ? Use and contrast",
+      "month": 6,
+      "explanation": "Articles depend on countability and whether the reference is general or specific.",
+      "commonError": "A?adir *the* a todo sustantivo: general *Information is useful*, specific *The information you sent...*.",
+      "examples": [
+        "Clean water is essential.",
+        "The water in this bottle tastes strange."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Use and contrast ? Exercise 1: _____ advice you gave me was practical.",
+          "answer": "The"
+        },
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Use and contrast ? Exercise 2: _____ public transport can reduce congestion.",
+          "answer": "Zero article"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Clean water is essential.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The water in this bottle tastes strange.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Decide whether the reference is general or identified; check countability.",
+      "level": "B2"
+    },
+    {
+      "id": "g35",
+      "title": "Month 06 ? articles, quantifiers and generic reference ? Cambridge application",
+      "month": 6,
+      "explanation": "Articles depend on countability and whether the reference is general or specific.",
+      "commonError": "A?adir *the* a todo sustantivo: general *Information is useful*, specific *The information you sent...*.",
+      "examples": [
+        "Clean water is essential.",
+        "The water in this bottle tastes strange."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Cambridge application ? Exercise 1: _____ advice you gave me was practical.",
+          "answer": "The"
+        },
+        {
+          "prompt": "Month 06 ? articles, quantifiers and generic reference ? Cambridge application ? Exercise 2: _____ public transport can reduce congestion.",
+          "answer": "Zero article"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Clean water is essential.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The water in this bottle tastes strange.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Decide whether the reference is general or identified; check countability.",
+      "level": "B2"
+    },
+    {
+      "id": "g36",
+      "title": "Month 07 ? participle clauses for concise description ? Core rule",
+      "month": 7,
+      "explanation": "Participle clauses shorten clauses when their understood subject matches the main-clause subject.",
+      "commonError": "Crear un participio colgante: *Walking home, the rain started* atribuye caminar a la lluvia.",
+      "examples": [
+        "Having reviewed the figures, the team changed its forecast.",
+        "Built in 1890, the hall is still in use."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Core rule ? Exercise 1: _____ (finish) the interviews, the researcher analysed the results.",
+          "answer": "Having finished"
+        },
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Core rule ? Exercise 2: _____ (situate) near the station, the hotel attracts commuters.",
+          "answer": "Situated"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Having reviewed the figures, the team changed its forecast.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Built in 1890, the hall is still in use.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "The opening participle?s understood subject must match the main subject.",
+      "level": "B2"
+    },
+    {
+      "id": "g37",
+      "title": "Month 07 ? participle clauses for concise description ? Use and contrast",
+      "month": 7,
+      "explanation": "Participle clauses shorten clauses when their understood subject matches the main-clause subject.",
+      "commonError": "Crear un participio colgante: *Walking home, the rain started* atribuye caminar a la lluvia.",
+      "examples": [
+        "Having reviewed the figures, the team changed its forecast.",
+        "Built in 1890, the hall is still in use."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Use and contrast ? Exercise 1: _____ (finish) the interviews, the researcher analysed the results.",
+          "answer": "Having finished"
+        },
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Use and contrast ? Exercise 2: _____ (situate) near the station, the hotel attracts commuters.",
+          "answer": "Situated"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Having reviewed the figures, the team changed its forecast.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Built in 1890, the hall is still in use.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "The opening participle?s understood subject must match the main subject.",
+      "level": "B2"
+    },
+    {
+      "id": "g38",
+      "title": "Month 07 ? participle clauses for concise description ? Cambridge application",
+      "month": 7,
+      "explanation": "Participle clauses shorten clauses when their understood subject matches the main-clause subject.",
+      "commonError": "Crear un participio colgante: *Walking home, the rain started* atribuye caminar a la lluvia.",
+      "examples": [
+        "Having reviewed the figures, the team changed its forecast.",
+        "Built in 1890, the hall is still in use."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Cambridge application ? Exercise 1: _____ (finish) the interviews, the researcher analysed the results.",
+          "answer": "Having finished"
+        },
+        {
+          "prompt": "Month 07 ? participle clauses for concise description ? Cambridge application ? Exercise 2: _____ (situate) near the station, the hotel attracts commuters.",
+          "answer": "Situated"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Having reviewed the figures, the team changed its forecast.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Built in 1890, the hall is still in use.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "The opening participle?s understood subject must match the main subject.",
+      "level": "B2"
+    },
+    {
+      "id": "g39",
+      "title": "Month 08 ? concession with although, despite and however ? Core rule",
+      "month": 8,
+      "explanation": "Although takes a full clause; despite/in spite of take a noun phrase or -ing form.",
+      "commonError": "Decir *despite of* o poner una oraci?n finita directamente tras *despite*.",
+      "examples": [
+        "Although the route was steep, we continued.",
+        "Despite feeling tired, they finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Core rule ? Exercise 1: _____ the weather was poor, the event went ahead.",
+          "answer": "Although"
+        },
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Core rule ? Exercise 2: Despite _____ (receive) little funding, the project expanded.",
+          "answer": "receiving"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Although the route was steep, we continued.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Despite feeling tired, they finished.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Although + clause; despite/in spite of + noun or gerund.",
+      "level": "B2"
+    },
+    {
+      "id": "g40",
+      "title": "Month 08 ? concession with although, despite and however ? Use and contrast",
+      "month": 8,
+      "explanation": "Although takes a full clause; despite/in spite of take a noun phrase or -ing form.",
+      "commonError": "Decir *despite of* o poner una oraci?n finita directamente tras *despite*.",
+      "examples": [
+        "Although the route was steep, we continued.",
+        "Despite feeling tired, they finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Use and contrast ? Exercise 1: _____ the weather was poor, the event went ahead.",
+          "answer": "Although"
+        },
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Use and contrast ? Exercise 2: Despite _____ (receive) little funding, the project expanded.",
+          "answer": "receiving"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Although the route was steep, we continued.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Despite feeling tired, they finished.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Although + clause; despite/in spite of + noun or gerund.",
+      "level": "B2"
+    },
+    {
+      "id": "g41",
+      "title": "Month 08 ? concession with although, despite and however ? Cambridge application",
+      "month": 8,
+      "explanation": "Although takes a full clause; despite/in spite of take a noun phrase or -ing form.",
+      "commonError": "Decir *despite of* o poner una oraci?n finita directamente tras *despite*.",
+      "examples": [
+        "Although the route was steep, we continued.",
+        "Despite feeling tired, they finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Cambridge application ? Exercise 1: _____ the weather was poor, the event went ahead.",
+          "answer": "Although"
+        },
+        {
+          "prompt": "Month 08 ? concession with although, despite and however ? Cambridge application ? Exercise 2: Despite _____ (receive) little funding, the project expanded.",
+          "answer": "receiving"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Although the route was steep, we continued.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Despite feeling tired, they finished.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Although + clause; despite/in spite of + noun or gerund.",
+      "level": "B2"
+    },
+    {
+      "id": "g42",
+      "title": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Core rule",
+      "month": 9,
+      "explanation": "Clefts focus information with *It was X who/that...* or *What... is X*.",
+      "commonError": "Olvidar la concordancia: *What matters are...* ? *What matters is...*.",
+      "examples": [
+        "It was local volunteers who designed the garden.",
+        "What matters is how the scheme is evaluated."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Core rule ? Exercise 1: _____ impressed the panel was the clarity of the evidence.",
+          "answer": "What"
+        },
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Core rule ? Exercise 2: It was the second trial _____ revealed the flaw.",
+          "answer": "that"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It was local volunteers who designed the garden.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "What matters is how the scheme is evaluated.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use a cleft to foreground one element without changing the fact.",
+      "level": "C1"
+    },
+    {
+      "id": "g43",
+      "title": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Use and contrast",
+      "month": 9,
+      "explanation": "Clefts focus information with *It was X who/that...* or *What... is X*.",
+      "commonError": "Olvidar la concordancia: *What matters are...* ? *What matters is...*.",
+      "examples": [
+        "It was local volunteers who designed the garden.",
+        "What matters is how the scheme is evaluated."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Use and contrast ? Exercise 1: _____ impressed the panel was the clarity of the evidence.",
+          "answer": "What"
+        },
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Use and contrast ? Exercise 2: It was the second trial _____ revealed the flaw.",
+          "answer": "that"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It was local volunteers who designed the garden.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "What matters is how the scheme is evaluated.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use a cleft to foreground one element without changing the fact.",
+      "level": "C1"
+    },
+    {
+      "id": "g44",
+      "title": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Cambridge application",
+      "month": 9,
+      "explanation": "Clefts focus information with *It was X who/that...* or *What... is X*.",
+      "commonError": "Olvidar la concordancia: *What matters are...* ? *What matters is...*.",
+      "examples": [
+        "It was local volunteers who designed the garden.",
+        "What matters is how the scheme is evaluated."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Cambridge application ? Exercise 1: _____ impressed the panel was the clarity of the evidence.",
+          "answer": "What"
+        },
+        {
+          "prompt": "Month 09 ? cleft and pseudo-cleft structures for emphasis ? Cambridge application ? Exercise 2: It was the second trial _____ revealed the flaw.",
+          "answer": "that"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "It was local volunteers who designed the garden.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "What matters is how the scheme is evaluated.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use a cleft to foreground one element without changing the fact.",
+      "level": "C1"
+    },
+    {
+      "id": "g45",
+      "title": "Month 10 ? nominalisation and dense formal style ? Core rule",
+      "month": 10,
+      "explanation": "Nominalisation turns actions or qualities into nouns for concise formal style.",
+      "commonError": "Acumular nombres sin aclarar relaciones: *implementation of policy changes* needs clear links.",
+      "examples": [
+        "The council implemented the plan.",
+        "The implementation of the plan was gradual."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Core rule ? Exercise 1: The committee decided to postpone the vote. ? The committee made a _____ to postpone it.",
+          "answer": "decision"
+        },
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Core rule ? Exercise 2: They evaluated the proposal. ? An _____ of the proposal followed.",
+          "answer": "evaluation"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The council implemented the plan.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The implementation of the plan was gradual.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Nominalise when it clarifies information; avoid dense noun chains.",
+      "level": "C1"
+    },
+    {
+      "id": "g46",
+      "title": "Month 10 ? nominalisation and dense formal style ? Use and contrast",
+      "month": 10,
+      "explanation": "Nominalisation turns actions or qualities into nouns for concise formal style.",
+      "commonError": "Acumular nombres sin aclarar relaciones: *implementation of policy changes* needs clear links.",
+      "examples": [
+        "The council implemented the plan.",
+        "The implementation of the plan was gradual."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Use and contrast ? Exercise 1: The committee decided to postpone the vote. ? The committee made a _____ to postpone it.",
+          "answer": "decision"
+        },
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Use and contrast ? Exercise 2: They evaluated the proposal. ? An _____ of the proposal followed.",
+          "answer": "evaluation"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The council implemented the plan.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The implementation of the plan was gradual.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Nominalise when it clarifies information; avoid dense noun chains.",
+      "level": "C1"
+    },
+    {
+      "id": "g47",
+      "title": "Month 10 ? nominalisation and dense formal style ? Cambridge application",
+      "month": 10,
+      "explanation": "Nominalisation turns actions or qualities into nouns for concise formal style.",
+      "commonError": "Acumular nombres sin aclarar relaciones: *implementation of policy changes* needs clear links.",
+      "examples": [
+        "The council implemented the plan.",
+        "The implementation of the plan was gradual."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Cambridge application ? Exercise 1: The committee decided to postpone the vote. ? The committee made a _____ to postpone it.",
+          "answer": "decision"
+        },
+        {
+          "prompt": "Month 10 ? nominalisation and dense formal style ? Cambridge application ? Exercise 2: They evaluated the proposal. ? An _____ of the proposal followed.",
+          "answer": "evaluation"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The council implemented the plan.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The implementation of the plan was gradual.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Nominalise when it clarifies information; avoid dense noun chains.",
+      "level": "C1"
+    },
+    {
+      "id": "g48",
+      "title": "Month 11 ? hedging with modals, adverbs and stance verbs ? Core rule",
+      "month": 11,
+      "explanation": "Hedging signals the certainty of a claim through modals, stance verbs and adverbs.",
+      "commonError": "Afirmar *This proves...* cuando la evidencia solo sugiere una interpretaci?n.",
+      "examples": [
+        "The findings may indicate a gradual shift.",
+        "It appears that costs have fallen."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Core rule ? Exercise 1: The survey _____ suggest that remote work improves retention.",
+          "answer": "may"
+        },
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Core rule ? Exercise 2: It _____ that the decline began before the policy changed.",
+          "answer": "appears"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The findings may indicate a gradual shift.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "It appears that costs have fallen.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Match claim strength to evidence strength.",
+      "level": "C1"
+    },
+    {
+      "id": "g49",
+      "title": "Month 11 ? hedging with modals, adverbs and stance verbs ? Use and contrast",
+      "month": 11,
+      "explanation": "Hedging signals the certainty of a claim through modals, stance verbs and adverbs.",
+      "commonError": "Afirmar *This proves...* cuando la evidencia solo sugiere una interpretaci?n.",
+      "examples": [
+        "The findings may indicate a gradual shift.",
+        "It appears that costs have fallen."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Use and contrast ? Exercise 1: The survey _____ suggest that remote work improves retention.",
+          "answer": "may"
+        },
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Use and contrast ? Exercise 2: It _____ that the decline began before the policy changed.",
+          "answer": "appears"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The findings may indicate a gradual shift.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "It appears that costs have fallen.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Match claim strength to evidence strength.",
+      "level": "C1"
+    },
+    {
+      "id": "g50",
+      "title": "Month 11 ? hedging with modals, adverbs and stance verbs ? Cambridge application",
+      "month": 11,
+      "explanation": "Hedging signals the certainty of a claim through modals, stance verbs and adverbs.",
+      "commonError": "Afirmar *This proves...* cuando la evidencia solo sugiere una interpretaci?n.",
+      "examples": [
+        "The findings may indicate a gradual shift.",
+        "It appears that costs have fallen."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Cambridge application ? Exercise 1: The survey _____ suggest that remote work improves retention.",
+          "answer": "may"
+        },
+        {
+          "prompt": "Month 11 ? hedging with modals, adverbs and stance verbs ? Cambridge application ? Exercise 2: It _____ that the decline began before the policy changed.",
+          "answer": "appears"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The findings may indicate a gradual shift.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "It appears that costs have fallen.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Match claim strength to evidence strength.",
+      "level": "C1"
+    },
+    {
+      "id": "g51",
+      "title": "Month 12 ? prepositions in complex relative clauses ? Core rule",
+      "month": 12,
+      "explanation": "Formal relative clauses can front a preposition before whom/which; informal English often strands it.",
+      "commonError": "Decir *the person with who...*; after a fronted preposition use whom/which.",
+      "examples": [
+        "The colleague with whom I worked has moved.",
+        "The issue about which they argued remains unresolved."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 12 ? prepositions in complex relative clauses ? Core rule ? Exercise 1: The principle _____ the policy is based is widely accepted.",
+          "answer": "on which"
+        },
+        {
+          "prompt": "Month 12 ? prepositions in complex relative clauses ? Core rule ? Exercise 2: The organisation for _____ she works is expanding.",
+          "answer": "which"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The colleague with whom I worked has moved.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The issue about which they argued remains unresolved.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Preposition + whom for people, which for things.",
+      "level": "C1"
+    },
+    {
+      "id": "g52",
+      "title": "Month 12 ? prepositions in complex relative clauses ? Use and contrast",
+      "month": 12,
+      "explanation": "Formal relative clauses can front a preposition before whom/which; informal English often strands it.",
+      "commonError": "Decir *the person with who...*; after a fronted preposition use whom/which.",
+      "examples": [
+        "The colleague with whom I worked has moved.",
+        "The issue about which they argued remains unresolved."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 12 ? prepositions in complex relative clauses ? Use and contrast ? Exercise 1: The principle _____ the policy is based is widely accepted.",
+          "answer": "on which"
+        },
+        {
+          "prompt": "Month 12 ? prepositions in complex relative clauses ? Use and contrast ? Exercise 2: The organisation for _____ she works is expanding.",
+          "answer": "which"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The colleague with whom I worked has moved.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The issue about which they argued remains unresolved.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Preposition + whom for people, which for things.",
+      "level": "C1"
+    },
+    {
+      "id": "g53",
+      "title": "Month 13 ? reported speech with tense and viewpoint choices ? Core rule",
+      "month": 13,
+      "explanation": "Reported speech can shift tense, pronouns and time expressions when the reporting viewpoint is past.",
+      "commonError": "Cambiar los tiempos siempre o dejar *tomorrow* sin adaptar al nuevo punto de vista.",
+      "examples": [
+        "?I am busy today.? ? He said he was busy that day.",
+        "?We have finished.? ? They said they had finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 13 ? reported speech with tense and viewpoint choices ? Core rule ? Exercise 1: ?We have finished,? they said. ? They said they _____ finished.",
+          "answer": "had"
+        },
+        {
+          "prompt": "Month 13 ? reported speech with tense and viewpoint choices ? Core rule ? Exercise 2: ?I will return tomorrow.? ? She said she would return _____.",
+          "answer": "the following day"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "?I am busy today.? ? He said he was busy that day.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "?We have finished.? ? They said they had finished.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Shift only what the reporting viewpoint requires.",
+      "level": "C1"
+    },
+    {
+      "id": "g54",
+      "title": "Month 13 ? reported speech with tense and viewpoint choices ? Use and contrast",
+      "month": 13,
+      "explanation": "Reported speech can shift tense, pronouns and time expressions when the reporting viewpoint is past.",
+      "commonError": "Cambiar los tiempos siempre o dejar *tomorrow* sin adaptar al nuevo punto de vista.",
+      "examples": [
+        "?I am busy today.? ? He said he was busy that day.",
+        "?We have finished.? ? They said they had finished."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 13 ? reported speech with tense and viewpoint choices ? Use and contrast ? Exercise 1: ?We have finished,? they said. ? They said they _____ finished.",
+          "answer": "had"
+        },
+        {
+          "prompt": "Month 13 ? reported speech with tense and viewpoint choices ? Use and contrast ? Exercise 2: ?I will return tomorrow.? ? She said she would return _____.",
+          "answer": "the following day"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "?I am busy today.? ? He said he was busy that day.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "?We have finished.? ? They said they had finished.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Shift only what the reporting viewpoint requires.",
+      "level": "C1"
+    },
+    {
+      "id": "g55",
+      "title": "Month 14 ? mandative subjunctive and formal alternatives ? Core rule",
+      "month": 14,
+      "explanation": "Formal recommendations use the mandative subjunctive (base form) or should + base verb.",
+      "commonError": "A?adir -s: *They recommended that he applies* ? *apply*.",
+      "examples": [
+        "The panel recommended that each applicant be interviewed.",
+        "They insisted that she should attend."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 14 ? mandative subjunctive and formal alternatives ? Core rule ? Exercise 1: The report recommends that the data _____ (be) published.",
+          "answer": "be"
+        },
+        {
+          "prompt": "Month 14 ? mandative subjunctive and formal alternatives ? Core rule ? Exercise 2: The doctor insisted that he _____ (rest) for a week.",
+          "answer": "rest"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The panel recommended that each applicant be interviewed.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They insisted that she should attend.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "After recommend/insist/demand use that + subject + base form.",
+      "level": "C1"
+    },
+    {
+      "id": "g56",
+      "title": "Month 14 ? mandative subjunctive and formal alternatives ? Use and contrast",
+      "month": 14,
+      "explanation": "Formal recommendations use the mandative subjunctive (base form) or should + base verb.",
+      "commonError": "A?adir -s: *They recommended that he applies* ? *apply*.",
+      "examples": [
+        "The panel recommended that each applicant be interviewed.",
+        "They insisted that she should attend."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 14 ? mandative subjunctive and formal alternatives ? Use and contrast ? Exercise 1: The report recommends that the data _____ (be) published.",
+          "answer": "be"
+        },
+        {
+          "prompt": "Month 14 ? mandative subjunctive and formal alternatives ? Use and contrast ? Exercise 2: The doctor insisted that he _____ (rest) for a week.",
+          "answer": "rest"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The panel recommended that each applicant be interviewed.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They insisted that she should attend.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "After recommend/insist/demand use that + subject + base form.",
+      "level": "C1"
+    },
+    {
+      "id": "g57",
+      "title": "Month 15 ? modal perfects for criticism, deduction and possibility ? Core rule",
+      "month": 15,
+      "explanation": "Modal perfects express past deduction, criticism, regret or unrealised possibility.",
+      "commonError": "Decir *must had*; use modal + have + past participle.",
+      "examples": [
+        "She must have misunderstood the email.",
+        "You should have checked the figures."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 15 ? modal perfects for criticism, deduction and possibility ? Core rule ? Exercise 1: The lights are off; they _____ (leave) already.",
+          "answer": "must have left"
+        },
+        {
+          "prompt": "Month 15 ? modal perfects for criticism, deduction and possibility ? Core rule ? Exercise 2: You _____ (tell) us the venue had changed.",
+          "answer": "should have told"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "She must have misunderstood the email.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "You should have checked the figures.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Modal + have + past participle; modal choice shows attitude/certainty.",
+      "level": "C1"
+    },
+    {
+      "id": "g58",
+      "title": "Month 15 ? modal perfects for criticism, deduction and possibility ? Use and contrast",
+      "month": 15,
+      "explanation": "Modal perfects express past deduction, criticism, regret or unrealised possibility.",
+      "commonError": "Decir *must had*; use modal + have + past participle.",
+      "examples": [
+        "She must have misunderstood the email.",
+        "You should have checked the figures."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 15 ? modal perfects for criticism, deduction and possibility ? Use and contrast ? Exercise 1: The lights are off; they _____ (leave) already.",
+          "answer": "must have left"
+        },
+        {
+          "prompt": "Month 15 ? modal perfects for criticism, deduction and possibility ? Use and contrast ? Exercise 2: You _____ (tell) us the venue had changed.",
+          "answer": "should have told"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "She must have misunderstood the email.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "You should have checked the figures.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Modal + have + past participle; modal choice shows attitude/certainty.",
+      "level": "C1"
+    },
+    {
+      "id": "g59",
+      "title": "Month 16 ? fronted limiting expressions and inversion ? Core rule",
+      "month": 16,
+      "explanation": "Fronted restrictive expressions such as *under no circumstances* require inversion.",
+      "commonError": "Poner orden afirmativo tras un inicio negativo: *Under no circumstances the files should...*.",
+      "examples": [
+        "Under no circumstances should the files be shared.",
+        "At no point did the witness change her account."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 16 ? fronted limiting expressions and inversion ? Core rule ? Exercise 1: Under no circumstances _____ (the results / be) altered.",
+          "answer": "should the results be"
+        },
+        {
+          "prompt": "Month 16 ? fronted limiting expressions and inversion ? Core rule ? Exercise 2: Not until Monday _____ (we / receive) a reply.",
+          "answer": "did we receive"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Under no circumstances should the files be shared.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "At no point did the witness change her account.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Negative opener + auxiliary/modal + subject + verb.",
+      "level": "C1"
+    },
+    {
+      "id": "g60",
+      "title": "Month 16 ? fronted limiting expressions and inversion ? Use and contrast",
+      "month": 16,
+      "explanation": "Fronted restrictive expressions such as *under no circumstances* require inversion.",
+      "commonError": "Poner orden afirmativo tras un inicio negativo: *Under no circumstances the files should...*.",
+      "examples": [
+        "Under no circumstances should the files be shared.",
+        "At no point did the witness change her account."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 16 ? fronted limiting expressions and inversion ? Use and contrast ? Exercise 1: Under no circumstances _____ (the results / be) altered.",
+          "answer": "should the results be"
+        },
+        {
+          "prompt": "Month 16 ? fronted limiting expressions and inversion ? Use and contrast ? Exercise 2: Not until Monday _____ (we / receive) a reply.",
+          "answer": "did we receive"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Under no circumstances should the files be shared.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "At no point did the witness change her account.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Negative opener + auxiliary/modal + subject + verb.",
+      "level": "C1"
+    },
+    {
+      "id": "g61",
+      "title": "Month 17 ? inverted conditionals without if ? Core rule",
+      "month": 17,
+      "explanation": "Inverted conditionals omit *if* and place an auxiliary before the subject.",
+      "commonError": "Decir *If had I known*; sin *if*, la forma es *Had I known*.",
+      "examples": [
+        "Had the team checked the source, it would have spotted the error.",
+        "Were I in charge, I would publish the data."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 17 ? inverted conditionals without if ? Core rule ? Exercise 1: _____ (the council / act) sooner, the damage might have been limited.",
+          "answer": "Had the council acted"
+        },
+        {
+          "prompt": "Month 17 ? inverted conditionals without if ? Core rule ? Exercise 2: _____ the figures to be confirmed, the grant will be released.",
+          "answer": "Were"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Had the team checked the source, it would have spotted the error.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Were I in charge, I would publish the data.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use Had + subject + participle; Were + subject; or Should + subject + base verb.",
+      "level": "C1"
+    },
+    {
+      "id": "g62",
+      "title": "Month 17 ? inverted conditionals without if ? Use and contrast",
+      "month": 17,
+      "explanation": "Inverted conditionals omit *if* and place an auxiliary before the subject.",
+      "commonError": "Decir *If had I known*; sin *if*, la forma es *Had I known*.",
+      "examples": [
+        "Had the team checked the source, it would have spotted the error.",
+        "Were I in charge, I would publish the data."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 17 ? inverted conditionals without if ? Use and contrast ? Exercise 1: _____ (the council / act) sooner, the damage might have been limited.",
+          "answer": "Had the council acted"
+        },
+        {
+          "prompt": "Month 17 ? inverted conditionals without if ? Use and contrast ? Exercise 2: _____ the figures to be confirmed, the grant will be released.",
+          "answer": "Were"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Had the team checked the source, it would have spotted the error.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Were I in charge, I would publish the data.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use Had + subject + participle; Were + subject; or Should + subject + base verb.",
+      "level": "C1"
+    },
+    {
+      "id": "g63",
+      "title": "Month 18 ? ellipsis and substitution in cohesive discourse ? Core rule",
+      "month": 18,
+      "explanation": "Ellipsis and substitution avoid repetition with forms such as *so, not, do* and *one(s)*.",
+      "commonError": "Repetir sustantivos o usar *one* para reemplazar un sustantivo incontable.",
+      "examples": [
+        "Maya thought the plan would work, and I did too.",
+        "I need a red folder; the blue one is yours."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 18 ? ellipsis and substitution in cohesive discourse ? Core rule ? Exercise 1: ?Will the results arrive today?? ?I hope _____.?",
+          "answer": "so"
+        },
+        {
+          "prompt": "Month 18 ? ellipsis and substitution in cohesive discourse ? Core rule ? Exercise 2: We have several proposals; the strongest _____ has a clear budget.",
+          "answer": "one"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Maya thought the plan would work, and I did too.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "I need a red folder; the blue one is yours.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use a substitute only when its reference is clear; one/ones replace countables.",
+      "level": "C1"
+    },
+    {
+      "id": "g64",
+      "title": "Month 18 ? ellipsis and substitution in cohesive discourse ? Use and contrast",
+      "month": 18,
+      "explanation": "Ellipsis and substitution avoid repetition with forms such as *so, not, do* and *one(s)*.",
+      "commonError": "Repetir sustantivos o usar *one* para reemplazar un sustantivo incontable.",
+      "examples": [
+        "Maya thought the plan would work, and I did too.",
+        "I need a red folder; the blue one is yours."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 18 ? ellipsis and substitution in cohesive discourse ? Use and contrast ? Exercise 1: ?Will the results arrive today?? ?I hope _____.?",
+          "answer": "so"
+        },
+        {
+          "prompt": "Month 18 ? ellipsis and substitution in cohesive discourse ? Use and contrast ? Exercise 2: We have several proposals; the strongest _____ has a clear budget.",
+          "answer": "one"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Maya thought the plan would work, and I did too.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "I need a red folder; the blue one is yours.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use a substitute only when its reference is clear; one/ones replace countables.",
+      "level": "C1"
+    },
+    {
+      "id": "g65",
+      "title": "Month 19 ? future perfect and future continuous contrasts ? Core rule",
+      "month": 19,
+      "explanation": "Future continuous shows an action in progress at a future time; future perfect shows completion before a future point.",
+      "commonError": "Decir *will be travel*; use *will be travelling*.",
+      "examples": [
+        "At noon tomorrow, we will be meeting the curator.",
+        "By June, they will have completed the survey."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 19 ? future perfect and future continuous contrasts ? Core rule ? Exercise 1: At this time next week, I _____ (present) the findings.",
+          "answer": "will be presenting"
+        },
+        {
+          "prompt": "Month 19 ? future perfect and future continuous contrasts ? Core rule ? Exercise 2: By the time the grant ends, the team _____ (publish) its results.",
+          "answer": "will have published"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "At noon tomorrow, we will be meeting the curator.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "By June, they will have completed the survey.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Will be + -ing for progress; will have + participle for completion.",
+      "level": "C1"
+    },
+    {
+      "id": "g66",
+      "title": "Month 19 ? future perfect and future continuous contrasts ? Use and contrast",
+      "month": 19,
+      "explanation": "Future continuous shows an action in progress at a future time; future perfect shows completion before a future point.",
+      "commonError": "Decir *will be travel*; use *will be travelling*.",
+      "examples": [
+        "At noon tomorrow, we will be meeting the curator.",
+        "By June, they will have completed the survey."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 19 ? future perfect and future continuous contrasts ? Use and contrast ? Exercise 1: At this time next week, I _____ (present) the findings.",
+          "answer": "will be presenting"
+        },
+        {
+          "prompt": "Month 19 ? future perfect and future continuous contrasts ? Use and contrast ? Exercise 2: By the time the grant ends, the team _____ (publish) its results.",
+          "answer": "will have published"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "At noon tomorrow, we will be meeting the curator.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "By June, they will have completed the survey.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Will be + -ing for progress; will have + participle for completion.",
+      "level": "C1"
+    },
+    {
+      "id": "g67",
+      "title": "Month 20 ? narrative tense shifts and viewpoint distance ? Core rule",
+      "month": 20,
+      "explanation": "Narrative tenses distinguish background, main events and earlier past events.",
+      "commonError": "Poner toda la narraci?n en past perfect; ?salo para el evento anterior.",
+      "examples": [
+        "While the team was travelling, the storm began.",
+        "They had left before the road closed."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 20 ? narrative tense shifts and viewpoint distance ? Core rule ? Exercise 1: While I _____ (walk) home, I noticed the gallery was open.",
+          "answer": "was walking"
+        },
+        {
+          "prompt": "Month 20 ? narrative tense shifts and viewpoint distance ? Core rule ? Exercise 2: By the time we arrived, the lecture _____ (begin).",
+          "answer": "had begun"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "While the team was travelling, the storm began.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They had left before the road closed.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Past continuous sets the scene; past simple advances events; past perfect marks earlier past.",
+      "level": "C1"
+    },
+    {
+      "id": "g68",
+      "title": "Month 20 ? narrative tense shifts and viewpoint distance ? Use and contrast",
+      "month": 20,
+      "explanation": "Narrative tenses distinguish background, main events and earlier past events.",
+      "commonError": "Poner toda la narraci?n en past perfect; ?salo para el evento anterior.",
+      "examples": [
+        "While the team was travelling, the storm began.",
+        "They had left before the road closed."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 20 ? narrative tense shifts and viewpoint distance ? Use and contrast ? Exercise 1: While I _____ (walk) home, I noticed the gallery was open.",
+          "answer": "was walking"
+        },
+        {
+          "prompt": "Month 20 ? narrative tense shifts and viewpoint distance ? Use and contrast ? Exercise 2: By the time we arrived, the lecture _____ (begin).",
+          "answer": "had begun"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "While the team was travelling, the storm began.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They had left before the road closed.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Past continuous sets the scene; past simple advances events; past perfect marks earlier past.",
+      "level": "C1"
+    },
+    {
+      "id": "g69",
+      "title": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Core rule",
+      "month": 21,
+      "explanation": "Gradable adjectives take very/comparatives; non-gradable adjectives favour absolutely/completely.",
+      "commonError": "Usar *very exhausted* or *absolutely interested* sin atender al tipo de adjetivo.",
+      "examples": [
+        "The proposal is very ambitious.",
+        "The evidence is absolutely conclusive."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Core rule ? Exercise 1: The instructions were _____ clear after revision.",
+          "answer": "much clearer"
+        },
+        {
+          "prompt": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Core rule ? Exercise 2: The team was _____ exhausted to continue.",
+          "answer": "completely"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The proposal is very ambitious.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The evidence is absolutely conclusive.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose modifiers that fit the adjective; much/far intensify comparatives.",
+      "level": "C1"
+    },
+    {
+      "id": "g70",
+      "title": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Use and contrast",
+      "month": 21,
+      "explanation": "Gradable adjectives take very/comparatives; non-gradable adjectives favour absolutely/completely.",
+      "commonError": "Usar *very exhausted* or *absolutely interested* sin atender al tipo de adjetivo.",
+      "examples": [
+        "The proposal is very ambitious.",
+        "The evidence is absolutely conclusive."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Use and contrast ? Exercise 1: The instructions were _____ clear after revision.",
+          "answer": "much clearer"
+        },
+        {
+          "prompt": "Month 21 ? gradable and non-gradable adjectives with modifiers ? Use and contrast ? Exercise 2: The team was _____ exhausted to continue.",
+          "answer": "completely"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The proposal is very ambitious.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The evidence is absolutely conclusive.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose modifiers that fit the adjective; much/far intensify comparatives.",
+      "level": "C1"
+    },
+    {
+      "id": "g71",
+      "title": "Month 22 ? discourse markers for qualification and reformulation ? Core rule",
+      "month": 22,
+      "explanation": "Discourse markers show whether ideas are added, qualified, reformulated or contrasted.",
+      "commonError": "Usar *on the contrary* como sin?nimo general de *however*.",
+      "examples": [
+        "The plan is costly; nevertheless, it may save money.",
+        "In other words, the estimate excludes maintenance."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 22 ? discourse markers for qualification and reformulation ? Core rule ? Exercise 1: The sample was small; _____, the results offer a useful start.",
+          "answer": "nevertheless"
+        },
+        {
+          "prompt": "Month 22 ? discourse markers for qualification and reformulation ? Core rule ? Exercise 2: The policy reduced waste. _____, it created new reporting costs.",
+          "answer": "However"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The plan is costly; nevertheless, it may save money.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "In other words, the estimate excludes maintenance.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose a marker for its logical relationship, not as decoration.",
+      "level": "C1"
+    },
+    {
+      "id": "g72",
+      "title": "Month 22 ? discourse markers for qualification and reformulation ? Use and contrast",
+      "month": 22,
+      "explanation": "Discourse markers show whether ideas are added, qualified, reformulated or contrasted.",
+      "commonError": "Usar *on the contrary* como sin?nimo general de *however*.",
+      "examples": [
+        "The plan is costly; nevertheless, it may save money.",
+        "In other words, the estimate excludes maintenance."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 22 ? discourse markers for qualification and reformulation ? Use and contrast ? Exercise 1: The sample was small; _____, the results offer a useful start.",
+          "answer": "nevertheless"
+        },
+        {
+          "prompt": "Month 22 ? discourse markers for qualification and reformulation ? Use and contrast ? Exercise 2: The policy reduced waste. _____, it created new reporting costs.",
+          "answer": "However"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The plan is costly; nevertheless, it may save money.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "In other words, the estimate excludes maintenance.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose a marker for its logical relationship, not as decoration.",
+      "level": "C1"
+    },
+    {
+      "id": "g73",
+      "title": "Month 23 ? comparative structures with the, by far and all the ? Core rule",
+      "month": 23,
+      "explanation": "Comparative patterns include the more..., the more..., far less and by far the most.",
+      "commonError": "Omitir *the* en ambas partes: *More you practise, more fluent...*.",
+      "examples": [
+        "The more varied the evidence, the more reliable the conclusion.",
+        "This is by far the least expensive option."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 23 ? comparative structures with the, by far and all the ? Core rule ? Exercise 1: The longer the delay, _____ the passengers became.",
+          "answer": "the more frustrated"
+        },
+        {
+          "prompt": "Month 23 ? comparative structures with the, by far and all the ? Core rule ? Exercise 2: This is _____ the most detailed account we have.",
+          "answer": "by far"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The more varied the evidence, the more reliable the conclusion.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "This is by far the least expensive option.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use the in both correlative clauses; by far intensifies a superlative.",
+      "level": "C1"
+    },
+    {
+      "id": "g74",
+      "title": "Month 23 ? comparative structures with the, by far and all the ? Use and contrast",
+      "month": 23,
+      "explanation": "Comparative patterns include the more..., the more..., far less and by far the most.",
+      "commonError": "Omitir *the* en ambas partes: *More you practise, more fluent...*.",
+      "examples": [
+        "The more varied the evidence, the more reliable the conclusion.",
+        "This is by far the least expensive option."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 23 ? comparative structures with the, by far and all the ? Use and contrast ? Exercise 1: The longer the delay, _____ the passengers became.",
+          "answer": "the more frustrated"
+        },
+        {
+          "prompt": "Month 23 ? comparative structures with the, by far and all the ? Use and contrast ? Exercise 2: This is _____ the most detailed account we have.",
+          "answer": "by far"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The more varied the evidence, the more reliable the conclusion.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "This is by far the least expensive option.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use the in both correlative clauses; by far intensifies a superlative.",
+      "level": "C1"
+    },
+    {
+      "id": "g75",
+      "title": "Month 24 ? complex passive constructions and agent suppression ? Core rule",
+      "month": 24,
+      "explanation": "Complex passives foreground processes/results and combine with modals, perfects or reporting verbs.",
+      "commonError": "Omitir *be*: *must completed* ? *must be completed*.",
+      "examples": [
+        "The application must be submitted online.",
+        "The records are believed to have been destroyed."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 24 ? complex passive constructions and agent suppression ? Core rule ? Exercise 1: All applications _____ (must / submit) by Friday.",
+          "answer": "must be submitted"
+        },
+        {
+          "prompt": "Month 24 ? complex passive constructions and agent suppression ? Core rule ? Exercise 2: The paintings are thought _____ (move) during renovation.",
+          "answer": "to have been moved"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The application must be submitted online.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The records are believed to have been destroyed.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Passive = be + participle; keep tense/modal in the auxiliary.",
+      "level": "C1"
+    },
+    {
+      "id": "g76",
+      "title": "Month 24 ? complex passive constructions and agent suppression ? Use and contrast",
+      "month": 24,
+      "explanation": "Complex passives foreground processes/results and combine with modals, perfects or reporting verbs.",
+      "commonError": "Omitir *be*: *must completed* ? *must be completed*.",
+      "examples": [
+        "The application must be submitted online.",
+        "The records are believed to have been destroyed."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 24 ? complex passive constructions and agent suppression ? Use and contrast ? Exercise 1: All applications _____ (must / submit) by Friday.",
+          "answer": "must be submitted"
+        },
+        {
+          "prompt": "Month 24 ? complex passive constructions and agent suppression ? Use and contrast ? Exercise 2: The paintings are thought _____ (move) during renovation.",
+          "answer": "to have been moved"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The application must be submitted online.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The records are believed to have been destroyed.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Passive = be + participle; keep tense/modal in the auxiliary.",
+      "level": "C1"
+    },
+    {
+      "id": "g77",
+      "title": "Month 25 ? stance and evidentiality through lexical grammar ? Core rule",
+      "month": 25,
+      "explanation": "Stance/evidential language signals the source and reliability of a claim.",
+      "commonError": "Tratar apparently, reportedly and certainly como si expresaran la misma certeza.",
+      "examples": [
+        "The figures reportedly came from a regional survey.",
+        "The pattern appears to be consistent."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 25 ? stance and evidentiality through lexical grammar ? Core rule ? Exercise 1: _____ to the published records, the trial began in April.",
+          "answer": "According"
+        },
+        {
+          "prompt": "Month 25 ? stance and evidentiality through lexical grammar ? Core rule ? Exercise 2: The explanation is _____ plausible, though more evidence is needed.",
+          "answer": "arguably"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The figures reportedly came from a regional survey.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The pattern appears to be consistent.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Distinguish direct evidence, reported information and interpretation.",
+      "level": "C2"
+    },
+    {
+      "id": "g78",
+      "title": "Month 25 ? stance and evidentiality through lexical grammar ? Use and contrast",
+      "month": 25,
+      "explanation": "Stance/evidential language signals the source and reliability of a claim.",
+      "commonError": "Tratar apparently, reportedly and certainly como si expresaran la misma certeza.",
+      "examples": [
+        "The figures reportedly came from a regional survey.",
+        "The pattern appears to be consistent."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 25 ? stance and evidentiality through lexical grammar ? Use and contrast ? Exercise 1: _____ to the published records, the trial began in April.",
+          "answer": "According"
+        },
+        {
+          "prompt": "Month 25 ? stance and evidentiality through lexical grammar ? Use and contrast ? Exercise 2: The explanation is _____ plausible, though more evidence is needed.",
+          "answer": "arguably"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The figures reportedly came from a regional survey.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The pattern appears to be consistent.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Distinguish direct evidence, reported information and interpretation.",
+      "level": "C2"
+    },
+    {
+      "id": "g79",
+      "title": "Month 26 ? thematic progression across complex clauses ? Core rule",
+      "month": 26,
+      "explanation": "Thematic progression links known information to new information from sentence to sentence.",
+      "commonError": "Empezar cada frase con un tema nuevo, creando saltos y referencias ambiguas.",
+      "examples": [
+        "The survey covered six towns. These towns reflect different income levels.",
+        "The pilot was extended. This decision followed strong results."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 26 ? thematic progression across complex clauses ? Core rule ? Exercise 1: The report compares three approaches. _____ approaches differ in cost.",
+          "answer": "These"
+        },
+        {
+          "prompt": "Month 26 ? thematic progression across complex clauses ? Core rule ? Exercise 2: The pilot was extended. This decision _____ from stronger results.",
+          "answer": "followed"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The survey covered six towns. These towns reflect different income levels.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The pilot was extended. This decision followed strong results.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Carry a clear idea forward with precise reference before adding new information.",
+      "level": "C2"
+    },
+    {
+      "id": "g80",
+      "title": "Month 26 ? thematic progression across complex clauses ? Use and contrast",
+      "month": 26,
+      "explanation": "Thematic progression links known information to new information from sentence to sentence.",
+      "commonError": "Empezar cada frase con un tema nuevo, creando saltos y referencias ambiguas.",
+      "examples": [
+        "The survey covered six towns. These towns reflect different income levels.",
+        "The pilot was extended. This decision followed strong results."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 26 ? thematic progression across complex clauses ? Use and contrast ? Exercise 1: The report compares three approaches. _____ approaches differ in cost.",
+          "answer": "These"
+        },
+        {
+          "prompt": "Month 26 ? thematic progression across complex clauses ? Use and contrast ? Exercise 2: The pilot was extended. This decision _____ from stronger results.",
+          "answer": "followed"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The survey covered six towns. These towns reflect different income levels.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The pilot was extended. This decision followed strong results.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Carry a clear idea forward with precise reference before adding new information.",
+      "level": "C2"
+    },
+    {
+      "id": "g81",
+      "title": "Month 27 ? reduced relative clauses and supplementive phrases ? Core rule",
+      "month": 27,
+      "explanation": "Reduced relative clauses use participles or infinitives to make noun phrases concise.",
+      "commonError": "Reducir una cl?usula si el sustantivo no realiza ni recibe la acci?n indicada.",
+      "examples": [
+        "Researchers working in the field interviewed residents.",
+        "The method used in the trial was later revised."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 27 ? reduced relative clauses and supplementive phrases ? Core rule ? Exercise 1: The documents _____ (store) in the basement were damaged.",
+          "answer": "stored"
+        },
+        {
+          "prompt": "Month 27 ? reduced relative clauses and supplementive phrases ? Core rule ? Exercise 2: Applicants _____ (wish) to appeal must do so in writing.",
+          "answer": "wishing"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Researchers working in the field interviewed residents.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The method used in the trial was later revised.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use -ing for active, past participle for passive, and to-infinitive for certain purposes.",
+      "level": "C2"
+    },
+    {
+      "id": "g82",
+      "title": "Month 27 ? reduced relative clauses and supplementive phrases ? Use and contrast",
+      "month": 27,
+      "explanation": "Reduced relative clauses use participles or infinitives to make noun phrases concise.",
+      "commonError": "Reducir una cl?usula si el sustantivo no realiza ni recibe la acci?n indicada.",
+      "examples": [
+        "Researchers working in the field interviewed residents.",
+        "The method used in the trial was later revised."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 27 ? reduced relative clauses and supplementive phrases ? Use and contrast ? Exercise 1: The documents _____ (store) in the basement were damaged.",
+          "answer": "stored"
+        },
+        {
+          "prompt": "Month 27 ? reduced relative clauses and supplementive phrases ? Use and contrast ? Exercise 2: Applicants _____ (wish) to appeal must do so in writing.",
+          "answer": "wishing"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Researchers working in the field interviewed residents.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The method used in the trial was later revised.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Use -ing for active, past participle for passive, and to-infinitive for certain purposes.",
+      "level": "C2"
+    },
+    {
+      "id": "g83",
+      "title": "Month 28 ? lexical patterns that disambiguate complex sentences ? Core rule",
+      "month": 28,
+      "explanation": "Context and syntax resolve lexical ambiguity; check word class and collocation.",
+      "commonError": "Elegir por traducci?n directa sin comprobar colocaci?n o categor?a gramatical.",
+      "examples": [
+        "The bank raised interest rates.",
+        "They sat on the river bank."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 28 ? lexical patterns that disambiguate complex sentences ? Core rule ? Exercise 1: The new policy may _____ small charities. (affect/effect)",
+          "answer": "affect"
+        },
+        {
+          "prompt": "Month 28 ? lexical patterns that disambiguate complex sentences ? Core rule ? Exercise 2: The committee hopes to _____ a change in attitudes.",
+          "answer": "effect"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The bank raised interest rates.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They sat on the river bank.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Affect is usually a verb; effect is usually a noun (or a formal verb).",
+      "level": "C2"
+    },
+    {
+      "id": "g84",
+      "title": "Month 28 ? lexical patterns that disambiguate complex sentences ? Use and contrast",
+      "month": 28,
+      "explanation": "Context and syntax resolve lexical ambiguity; check word class and collocation.",
+      "commonError": "Elegir por traducci?n directa sin comprobar colocaci?n o categor?a gramatical.",
+      "examples": [
+        "The bank raised interest rates.",
+        "They sat on the river bank."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 28 ? lexical patterns that disambiguate complex sentences ? Use and contrast ? Exercise 1: The new policy may _____ small charities. (affect/effect)",
+          "answer": "affect"
+        },
+        {
+          "prompt": "Month 28 ? lexical patterns that disambiguate complex sentences ? Use and contrast ? Exercise 2: The committee hopes to _____ a change in attitudes.",
+          "answer": "effect"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The bank raised interest rates.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They sat on the river bank.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Affect is usually a verb; effect is usually a noun (or a formal verb).",
+      "level": "C2"
+    },
+    {
+      "id": "g85",
+      "title": "Month 29 ? concessive conditionals and counter-expectation ? Core rule",
+      "month": 29,
+      "explanation": "Concessive conditionals pair an unexpected condition with a result that still holds.",
+      "commonError": "Usar *even although* o combinar *whatever* con una cl?usula incorrecta.",
+      "examples": [
+        "Even if the forecast improves, the event will go ahead.",
+        "However carefully you plan, delays can occur."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 29 ? concessive conditionals and counter-expectation ? Core rule ? Exercise 1: _____ the cost may be, the archive should be preserved.",
+          "answer": "Whatever"
+        },
+        {
+          "prompt": "Month 29 ? concessive conditionals and counter-expectation ? Core rule ? Exercise 2: Even if she _____ (disagree), she will support the decision.",
+          "answer": "disagrees"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Even if the forecast improves, the event will go ahead.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "However carefully you plan, delays can occur.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Even if + clause; whatever/however + phrase or clause as required.",
+      "level": "C2"
+    },
+    {
+      "id": "g86",
+      "title": "Month 29 ? concessive conditionals and counter-expectation ? Use and contrast",
+      "month": 29,
+      "explanation": "Concessive conditionals pair an unexpected condition with a result that still holds.",
+      "commonError": "Usar *even although* o combinar *whatever* con una cl?usula incorrecta.",
+      "examples": [
+        "Even if the forecast improves, the event will go ahead.",
+        "However carefully you plan, delays can occur."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 29 ? concessive conditionals and counter-expectation ? Use and contrast ? Exercise 1: _____ the cost may be, the archive should be preserved.",
+          "answer": "Whatever"
+        },
+        {
+          "prompt": "Month 29 ? concessive conditionals and counter-expectation ? Use and contrast ? Exercise 2: Even if she _____ (disagree), she will support the decision.",
+          "answer": "disagrees"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Even if the forecast improves, the event will go ahead.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "However carefully you plan, delays can occur.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Even if + clause; whatever/however + phrase or clause as required.",
+      "level": "C2"
+    },
+    {
+      "id": "g87",
+      "title": "Month 30 ? parallelism, antithesis and balanced structures ? Core rule",
+      "month": 30,
+      "explanation": "Parallel structures give equal grammatical form to coordinated ideas.",
+      "commonError": "Mezclar infinitivo, gerundio y nombres en una lista coordinada.",
+      "examples": [
+        "The role involves planning events, managing budgets and reporting outcomes.",
+        "They research carefully, communicate clearly and justify decisions."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 30 ? parallelism, antithesis and balanced structures ? Core rule ? Exercise 1: The course improves analysis, _____ and clear writing.",
+          "answer": "critical thinking"
+        },
+        {
+          "prompt": "Month 30 ? parallelism, antithesis and balanced structures ? Core rule ? Exercise 2: They value candidates who research, communicate and _____ decisions.",
+          "answer": "justify"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The role involves planning events, managing budgets and reporting outcomes.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They research carefully, communicate clearly and justify decisions.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Keep coordinated items grammatically parallel and logically balanced.",
+      "level": "C2"
+    },
+    {
+      "id": "g88",
+      "title": "Month 30 ? parallelism, antithesis and balanced structures ? Use and contrast",
+      "month": 30,
+      "explanation": "Parallel structures give equal grammatical form to coordinated ideas.",
+      "commonError": "Mezclar infinitivo, gerundio y nombres en una lista coordinada.",
+      "examples": [
+        "The role involves planning events, managing budgets and reporting outcomes.",
+        "They research carefully, communicate clearly and justify decisions."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 30 ? parallelism, antithesis and balanced structures ? Use and contrast ? Exercise 1: The course improves analysis, _____ and clear writing.",
+          "answer": "critical thinking"
+        },
+        {
+          "prompt": "Month 30 ? parallelism, antithesis and balanced structures ? Use and contrast ? Exercise 2: They value candidates who research, communicate and _____ decisions.",
+          "answer": "justify"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The role involves planning events, managing budgets and reporting outcomes.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "They research carefully, communicate clearly and justify decisions.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Keep coordinated items grammatically parallel and logically balanced.",
+      "level": "C2"
+    },
+    {
+      "id": "g89",
+      "title": "Month 31 ? fronting and inversion for contrastive focus ? Core rule",
+      "month": 31,
+      "explanation": "Fronting places contrastive information first; inversion follows negative/restrictive fronted adverbials.",
+      "commonError": "Invertir tras cualquier elemento inicial: Yesterday did I see... is not neutral standard English.",
+      "examples": [
+        "Only after the audit did the board revise its figures.",
+        "This proposal, I cannot support."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 31 ? fronting and inversion for contrastive focus ? Core rule ? Exercise 1: Only when the figures arrived _____ the discrepancy.",
+          "answer": "did the team notice"
+        },
+        {
+          "prompt": "Month 31 ? fronting and inversion for contrastive focus ? Core rule ? Exercise 2: This conclusion, _____ without more evidence.",
+          "answer": "I cannot accept"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Only after the audit did the board revise its figures.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "This proposal, I cannot support.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Inversion is triggered by restrictive/negative fronting, not every fronted phrase.",
+      "level": "C2"
+    },
+    {
+      "id": "g90",
+      "title": "Month 31 ? fronting and inversion for contrastive focus ? Use and contrast",
+      "month": 31,
+      "explanation": "Fronting places contrastive information first; inversion follows negative/restrictive fronted adverbials.",
+      "commonError": "Invertir tras cualquier elemento inicial: Yesterday did I see... is not neutral standard English.",
+      "examples": [
+        "Only after the audit did the board revise its figures.",
+        "This proposal, I cannot support."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 31 ? fronting and inversion for contrastive focus ? Use and contrast ? Exercise 1: Only when the figures arrived _____ the discrepancy.",
+          "answer": "did the team notice"
+        },
+        {
+          "prompt": "Month 31 ? fronting and inversion for contrastive focus ? Use and contrast ? Exercise 2: This conclusion, _____ without more evidence.",
+          "answer": "I cannot accept"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Only after the audit did the board revise its figures.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "This proposal, I cannot support.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Inversion is triggered by restrictive/negative fronting, not every fronted phrase.",
+      "level": "C2"
+    },
+    {
+      "id": "g91",
+      "title": "Month 32 ? complex noun phrases and post-modification ? Core rule",
+      "month": 32,
+      "explanation": "Complex noun phrases pack detail before/after a head noun; modifiers must attach clearly.",
+      "commonError": "Crear cadenas largas de nombres que oscurecen la relaci?n entre ellos.",
+      "examples": [
+        "A survey of regional transport use revealed a decline.",
+        "The committee reviewed a report prepared by researchers."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 32 ? complex noun phrases and post-modification ? Core rule ? Exercise 1: The report _____ (prepare) by independent researchers was reviewed.",
+          "answer": "prepared"
+        },
+        {
+          "prompt": "Month 32 ? complex noun phrases and post-modification ? Core rule ? Exercise 2: They support families _____ (live) in temporary housing.",
+          "answer": "living"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "A survey of regional transport use revealed a decline.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The committee reviewed a report prepared by researchers.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Identify the head noun and make modifier relationships clear.",
+      "level": "C2"
+    },
+    {
+      "id": "g92",
+      "title": "Month 32 ? complex noun phrases and post-modification ? Use and contrast",
+      "month": 32,
+      "explanation": "Complex noun phrases pack detail before/after a head noun; modifiers must attach clearly.",
+      "commonError": "Crear cadenas largas de nombres que oscurecen la relaci?n entre ellos.",
+      "examples": [
+        "A survey of regional transport use revealed a decline.",
+        "The committee reviewed a report prepared by researchers."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 32 ? complex noun phrases and post-modification ? Use and contrast ? Exercise 1: The report _____ (prepare) by independent researchers was reviewed.",
+          "answer": "prepared"
+        },
+        {
+          "prompt": "Month 32 ? complex noun phrases and post-modification ? Use and contrast ? Exercise 2: They support families _____ (live) in temporary housing.",
+          "answer": "living"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "A survey of regional transport use revealed a decline.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The committee reviewed a report prepared by researchers.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Identify the head noun and make modifier relationships clear.",
+      "level": "C2"
+    },
+    {
+      "id": "g93",
+      "title": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Core rule",
+      "month": 33,
+      "explanation": "Modal hedging marks possibility, probability and obligation at different strengths.",
+      "commonError": "Usar must para posibilidad d?bil o should para obligaci?n legal estricta.",
+      "examples": [
+        "The delay may reflect staff shortages.",
+        "Providers must retain records for five years."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Core rule ? Exercise 1: The decline _____ be due to seasonal variation.",
+          "answer": "might"
+        },
+        {
+          "prompt": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Core rule ? Exercise 2: Under the regulations, every provider _____ retain the records.",
+          "answer": "must"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The delay may reflect staff shortages.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Providers must retain records for five years.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose modals by evidential strength and obligation, not direct translation.",
+      "level": "C2"
+    },
+    {
+      "id": "g94",
+      "title": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Use and contrast",
+      "month": 33,
+      "explanation": "Modal hedging marks possibility, probability and obligation at different strengths.",
+      "commonError": "Usar must para posibilidad d?bil o should para obligaci?n legal estricta.",
+      "examples": [
+        "The delay may reflect staff shortages.",
+        "Providers must retain records for five years."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Use and contrast ? Exercise 1: The decline _____ be due to seasonal variation.",
+          "answer": "might"
+        },
+        {
+          "prompt": "Month 33 ? fine-grained modal hedging and degrees of obligation ? Use and contrast ? Exercise 2: Under the regulations, every provider _____ retain the records.",
+          "answer": "must"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The delay may reflect staff shortages.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Providers must retain records for five years.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Choose modals by evidential strength and obligation, not direct translation.",
+      "level": "C2"
+    },
+    {
+      "id": "g95",
+      "title": "Month 34 ? aspectual choices in layered narrative time ? Core rule",
+      "month": 34,
+      "explanation": "Narrative aspect distinguishes ongoing, completed and repeated events in layered timelines.",
+      "commonError": "Usar past simple para una acci?n que estaba en curso cuando ocurri? otra.",
+      "examples": [
+        "The archivist was cataloguing letters when she found the diary.",
+        "She recognised the building because she had visited it as a child."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 34 ? aspectual choices in layered narrative time ? Core rule ? Exercise 1: When the lights went out, the audience _____ for the speaker.",
+          "answer": "was waiting"
+        },
+        {
+          "prompt": "Month 34 ? aspectual choices in layered narrative time ? Core rule ? Exercise 2: She recognised the building because she _____ it before.",
+          "answer": "had visited"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The archivist was cataloguing letters when she found the diary.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "She recognised the building because she had visited it as a child.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Progressive for ongoing background; perfect for an earlier completed event.",
+      "level": "C2"
+    },
+    {
+      "id": "g96",
+      "title": "Month 34 ? aspectual choices in layered narrative time ? Use and contrast",
+      "month": 34,
+      "explanation": "Narrative aspect distinguishes ongoing, completed and repeated events in layered timelines.",
+      "commonError": "Usar past simple para una acci?n que estaba en curso cuando ocurri? otra.",
+      "examples": [
+        "The archivist was cataloguing letters when she found the diary.",
+        "She recognised the building because she had visited it as a child."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 34 ? aspectual choices in layered narrative time ? Use and contrast ? Exercise 1: When the lights went out, the audience _____ for the speaker.",
+          "answer": "was waiting"
+        },
+        {
+          "prompt": "Month 34 ? aspectual choices in layered narrative time ? Use and contrast ? Exercise 2: She recognised the building because she _____ it before.",
+          "answer": "had visited"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "The archivist was cataloguing letters when she found the diary.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "She recognised the building because she had visited it as a child.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Progressive for ongoing background; perfect for an earlier completed event.",
+      "level": "C2"
+    },
+    {
+      "id": "g97",
+      "title": "Month 35 ? syntactic qualification and scope of assertion ? Core rule",
+      "month": 35,
+      "explanation": "Qualification narrows claim scope with quantifiers, adverbs and subordinate clauses.",
+      "commonError": "Generalizar cuando la evidencia solo cubre cierto grupo o periodo.",
+      "examples": [
+        "In most cases, the scheme reduced waiting times.",
+        "The results are broadly consistent with earlier work."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 35 ? syntactic qualification and scope of assertion ? Core rule ? Exercise 1: The findings apply _____ to participants under 25.",
+          "answer": "primarily"
+        },
+        {
+          "prompt": "Month 35 ? syntactic qualification and scope of assertion ? Core rule ? Exercise 2: The policy appears effective, _____ in rural areas.",
+          "answer": "particularly"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "In most cases, the scheme reduced waiting times.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The results are broadly consistent with earlier work.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "State who/what/when a claim covers; keep qualifiers close to the claim.",
+      "level": "C2"
+    },
+    {
+      "id": "g98",
+      "title": "Month 35 ? syntactic qualification and scope of assertion ? Use and contrast",
+      "month": 35,
+      "explanation": "Qualification narrows claim scope with quantifiers, adverbs and subordinate clauses.",
+      "commonError": "Generalizar cuando la evidencia solo cubre cierto grupo o periodo.",
+      "examples": [
+        "In most cases, the scheme reduced waiting times.",
+        "The results are broadly consistent with earlier work."
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 35 ? syntactic qualification and scope of assertion ? Use and contrast ? Exercise 1: The findings apply _____ to participants under 25.",
+          "answer": "primarily"
+        },
+        {
+          "prompt": "Month 35 ? syntactic qualification and scope of assertion ? Use and contrast ? Exercise 2: The policy appears effective, _____ in rural areas.",
+          "answer": "particularly"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "In most cases, the scheme reduced waiting times.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "The results are broadly consistent with earlier work.",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "State who/what/when a claim covers; keep qualifiers close to the claim.",
+      "level": "C2"
+    },
+    {
+      "id": "g99",
+      "title": "Month 36 ? register shifts across formal, neutral and conversational English ? Core rule",
+      "month": 36,
+      "explanation": "Register shifts affect vocabulary, contractions, directness and sentence structure for audience and purpose.",
+      "commonError": "Usar slang or direct commands in formal reports, or stiff formulas in friendly messages.",
+      "examples": [
+        "Formal: We would be grateful if you could respond.",
+        "Neutral: Could you reply when you have a moment?"
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 36 ? register shifts across formal, neutral and conversational English ? Core rule ? Exercise 1: Formalise: ?Send us the figures ASAP.? ? We would be grateful if you _____ the figures.",
+          "answer": "could send us"
+        },
+        {
+          "prompt": "Month 36 ? register shifts across formal, neutral and conversational English ? Core rule ? Exercise 2: Make this polite: ?I need the report now.? ? ?_____?",
+          "answer": "Could you send me the report when you have a chance?"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Formal: We would be grateful if you could respond.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Neutral: Could you reply when you have a moment?",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Adapt tone without changing the message; formality is not simply longer words.",
+      "level": "C2"
+    },
+    {
+      "id": "g100",
+      "title": "Month 36 ? register shifts across formal, neutral and conversational English ? Use and contrast",
+      "month": 36,
+      "explanation": "Register shifts affect vocabulary, contractions, directness and sentence structure for audience and purpose.",
+      "commonError": "Usar slang or direct commands in formal reports, or stiff formulas in friendly messages.",
+      "examples": [
+        "Formal: We would be grateful if you could respond.",
+        "Neutral: Could you reply when you have a moment?"
+      ],
+      "exercises": [
+        {
+          "prompt": "Month 36 ? register shifts across formal, neutral and conversational English ? Use and contrast ? Exercise 1: Formalise: ?Send us the figures ASAP.? ? We would be grateful if you _____ the figures.",
+          "answer": "could send us"
+        },
+        {
+          "prompt": "Month 36 ? register shifts across formal, neutral and conversational English ? Use and contrast ? Exercise 2: Make this polite: ?I need the report now.? ? ?_____?",
+          "answer": "Could you send me the report when you have a chance?"
+        }
+      ],
+      "blocks": [
+        [
+          [
+            "Formal: We would be grateful if you could respond.",
+            "s"
+          ]
+        ],
+        [
+          [
+            "Neutral: Could you reply when you have a moment?",
+            "s"
+          ]
+        ]
+      ],
+      "trick": "Adapt tone without changing the message; formality is not simply longer words.",
       "level": "C2"
     }
   ]

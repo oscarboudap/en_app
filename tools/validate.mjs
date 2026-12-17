@@ -13,11 +13,13 @@ const minimumCounts = {
   cloze: 120,
   'multiple-choice-cloze': 120,
   'word-formation': 120,
-  'writing-prompts': 120
+  'writing-prompts': 120,
+  'grammar-lessons': 100
 };
 const sentenceFields = new Set(['text', 'sentence', 's', 'prompt', 'example', 'es']);
 const failures = [];
 const counts = [];
+let roadmapLevels = new Map();
 
 function fail(file, message) {
   failures.push(`${file}: ${message}`);
@@ -102,6 +104,23 @@ function collectSentences(value, key, output) {
 }
 
 function validateAnswers(name, item, file) {
+  if (name === 'grammar-lessons') {
+    if (!Number.isInteger(item.month) || item.month < 1 || item.month > 36) {
+      fail(file, `${item.id} month must be an integer from 1 to 36`);
+    } else if (roadmapLevels.has(item.month) && roadmapLevels.get(item.month) !== item.level) {
+      fail(file, `${item.id} level does not match curriculum month ${item.month}`);
+    }
+    if (typeof item.explanation !== 'string' || !item.explanation.trim()) fail(file, `${item.id} has no explanation`);
+    if (typeof item.commonError !== 'string' || !item.commonError.trim()) fail(file, `${item.id} has no Spanish-speaker error note`);
+    if (!Array.isArray(item.examples) || item.examples.length < 2) fail(file, `${item.id} needs at least two examples`);
+    if (!Array.isArray(item.exercises) || item.exercises.length < 2 ||
+        item.exercises.some(exercise => !isObject(exercise) ||
+          Object.keys(exercise).sort().join('|') !== 'answer|prompt' ||
+          typeof exercise.prompt !== 'string' || !exercise.prompt.trim() ||
+          typeof exercise.answer !== 'string' || !exercise.answer.trim())) {
+      fail(file, `${item.id} needs at least two exercises with answers`);
+    }
+  }
   if (name === 'transformations' && (!Array.isArray(item.m) || !item.m.some(value => typeof value === 'string' && value.trim()))) {
     fail(file, `${item.id} has no model answer`);
   }
@@ -196,6 +215,12 @@ for (const file of files) {
   }
   checkNonEmpty(bank, file, 'bank');
   const name = path.basename(file, '.json');
+  if (name === 'curriculum') {
+    roadmapLevels = new Map(bank.items.map(item => [item.month, item.level]));
+    for (let month = 1; month <= 36; month++) {
+      if (!roadmapLevels.has(month)) fail(file, `missing roadmap month ${month}`);
+    }
+  }
   const declaredFields = Object.keys(bank.schema).sort();
   if (!declaredFields.includes('id') || !declaredFields.includes('level')) {
     fail(file, 'schema must declare id and level');

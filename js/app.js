@@ -107,7 +107,7 @@ function defState(){return {v:2,upd:0,startDate:todayStr(),profile:{pet:'Kernel'
 var S=defState();
 try{var raw=localStorage.getItem(LS);if(raw){S=Object.assign(defState(),JSON.parse(raw))}}catch(e){console.error('Could not read legacy localStorage progress.',e)}
 var db=null,uid=null,sample=null,saveT=null,dirty=false,saving=false,where='navegador',apiKey='',timerHandle=null,timerRemaining=0;
-var ui={tab:'today',rx:0,rf:'All',rv:['','',''],rres:null,vmode:'cards',vq:[],vi:0,flip:false,vsearch:'',wres:null,di:0,dres:null,wi:0,wf:'All',wbuilt:[],wpool:[],wres2:null,song:null,sres:{},gq:null,gi:0,gstate:null,isearch:'',examIndex:0,examCurrent:null,li:0,showListen:false,listenAnswers:{}};
+var ui={tab:'today',rx:0,rf:'All',rv:['','',''],rres:null,vmode:'cards',vq:[],vi:0,flip:false,vsearch:'',wres:null,di:0,dres:null,wi:0,wf:'All',wbuilt:[],wpool:[],wres2:null,song:null,sres:{},gq:null,gi:0,gstate:null,isearch:'',grammarMonth:0,examIndex:0,examCurrent:null,li:0,showListen:false,listenAnswers:{}};
 
 function day(){var t=todayStr();if(!S.days[t])S.days[t]={p:0,reform:0,cards:0,dict:0,order:0,extra:0,seconds:0,attempts:{},correct:{},topicAttempts:{},topicCorrect:{}};if(!S.days[t].seconds)S.days[t].seconds=0;if(!S.days[t].attempts)S.days[t].attempts={};if(!S.days[t].correct)S.days[t].correct={};if(!S.days[t].topicAttempts)S.days[t].topicAttempts={};if(!S.days[t].topicCorrect)S.days[t].topicCorrect={};return S.days[t]}
 function save(){S.upd=Date.now();saveState(S,LS);dirty=true;clearTimeout(saveT);saveT=setTimeout(flush,1500)}
@@ -627,14 +627,21 @@ async function claudeBatch(kind){
 function rGram(){
   var h='<div class="stack"><div><p class="mono mut">Track 6</p><h2>Gramática</h2></div>';
   h+='<div class="legend">'+Object.keys(D.roles).map(function(k){return '<span class="blk r-'+k+'">'+D.roles[k]+'</span>'}).join('')+'</div>';
-  D.gram.forEach(function(g,gi){
-    h+='<div class="card"><h3>'+(gi+1)+'. '+esc(g.title)+'</h3><div class="stack" style="margin:12px 0">';
+  h+='<label class="lab" for="grammarMonth">Ruta mensual</label><select id="grammarMonth" data-in="grammarMonth"><option value="0"'+(!ui.grammarMonth?' selected':'')+'>Todos los meses</option>'+(D.curriculum||[]).map(function(c){return '<option value="'+c.month+'"'+(ui.grammarMonth===c.month?' selected':'')+'>Mes '+String(c.month).padStart(2,'0')+' · '+esc(c.theme)+'</option>'}).join('')+'</select>';
+  var lessons=D.gram.filter(function(g){return !ui.grammarMonth||g.month===ui.grammarMonth});
+  h+='<p class="mono mut">'+lessons.length+' lecciones · 36 meses</p>';
+  lessons.forEach(function(g,gi){
+    var monthInfo=(D.curriculum||[]).filter(function(c){return c.month===g.month})[0];
+    h+='<div class="card"><div class="row"><span class="pill">'+esc(g.level)+'</span><span class="mono mut">Mes '+String(g.month).padStart(2,'0')+(monthInfo?' · '+esc(monthInfo.theme):'')+'</span></div><h3 style="margin-top:8px">'+(gi+1)+'. '+esc(g.title)+'</h3><p><b>Explicación</b><br>'+esc(g.explanation)+'</p><p class="note warn"><b>Error típico de hispanohablantes</b><br>'+esc(g.commonError)+'</p><div class="stack" style="margin:12px 0">'+(g.examples||[]).map(function(example){return '<p class="trick"><b>'+esc(example)+'</b><br>'+aud(example)+'</p>'}).join('')+'</div>';
+    if((g.blocks||[]).some(function(block){return block.length>1})){h+='<div class="stack" style="margin:12px 0">';
     g.blocks.forEach(function(b){
       var txt=b.map(function(x){return x[0]}).join(' ').replace(/ ,/g,',');
       h+='<div><div class="blocks">'+b.map(function(x){return '<div class="blk r-'+x[1]+'"><span>'+esc(x[0])+'</span><small>'+esc(x[2]||D.roles[x[1]])+'</small></div>'}).join('')+'</div><div style="margin-top:6px">'+aud(txt)+'</div></div>';
     });
+    h+='</div>'}
+    h+='<details class="note"><summary>Ejercicios (2)</summary><div class="stack" style="margin-top:8px">'+(g.exercises||[]).map(function(ex){return '<div><p>'+esc(ex.prompt)+'</p><details><summary>Ver respuesta</summary><p class="good">'+esc(ex.answer)+'</p></details></div>'}).join('')+'</div></details>';
     var review=S.cards['grammar:'+g.id]||{},due=isDue(review);
-    h+='</div><p class="trick">Truco: '+esc(g.trick)+'</p><p class="mono mut">'+(due?'Repaso pendiente':'Próximo repaso: '+esc(review.dueDate||''))+'</p>'+(due?'<div class="row"><button class="btn sm" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="2">Difícil</button><button class="btn sm pri" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="4">Lo sé</button></div>':'')+'</div>';
+    h+='<p class="trick">Clave: '+esc(g.trick)+'</p><p class="mono mut">'+(due?'Repaso pendiente':'Próximo repaso: '+esc(review.dueDate||''))+'</p>'+(due?'<div class="row"><button class="btn sm" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="2">Difícil</button><button class="btn sm pri" data-act="gradeGrammar" data-id="'+esc(g.id)+'" data-q="4">Lo sé</button></div>':'')+'</div>';
   });
   h+='<div class="card"><h3>30 frases hechas</h3><div class="row" style="margin:10px 0"><button class="btn pri" data-act="igame">Minijuego (5 preguntas)</button></div><div id="igame"></div><label class="lab" for="is">Buscar</label><input id="is" data-in="isearch" value="'+esc(ui.isearch)+'"><div class="wlist" id="ilist" style="margin-top:10px">'+idiomList()+'</div></div>';
   h+='<div class="card"><h3>Collocations</h3><div class="wlist" style="margin-top:8px">'+(D.banks.collocations||[]).map(function(x){return '<div class="wi"><div class="t"><b>'+esc(x.collocation)+'</b><br>'+esc(x.meaning)+'<br><span class="mut">'+esc(x.example)+'</span></div>'+aud(x.collocation)+'</div>'}).join('')+'</div></div>';
@@ -799,6 +806,13 @@ document.addEventListener('input',function(e){
   if(k==='rv')ui.rv[parseInt(t.dataset.k,10)]=t.value;
   else if(k==='vsearch'){ui.vsearch=t.value;$('#vlist').innerHTML=vList()}
   else if(k==='isearch'){ui.isearch=t.value;$('#ilist').innerHTML=idiomList()}
+});
+document.addEventListener('change',function(e){
+  var t=e.target;
+  if(t&&t.dataset&&t.dataset.in==='grammarMonth'){
+    ui.grammarMonth=parseInt(t.value,10)||0;
+    rGram();
+  }
 });
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.id==='wa'){var b=$('[data-act="wcheck"]');if(b&&!b.disabled)b.click()}if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('flash')){e.preventDefault();e.target.click()}});
 
