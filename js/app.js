@@ -102,7 +102,7 @@ async function loadContent(){
 
 /* ---------- state ---------- */
 var LS='english-setlist-v1';
-function defState(){return {v:2,upd:0,startDate:todayStr(),profile:{pet:'Kernel',friend:'Dani',sis:'Laia',food:'tortilla'},goal:100,days:{},cards:{},errors:[],extraEx:[],extraWO:[],woOk:{},songs:[],idiomsAdded:[],artists:[],exDone:{},sessionPlans:{},lastBackup:0,lessonIndex:0}}
+function defState(){return {v:2,upd:0,startDate:todayStr(),profile:{pet:'Kernel',friend:'Dani',sis:'Laia',food:'tortilla'},goal:100,days:{},cards:{},words:[],errors:[],extraEx:[],extraWO:[],woOk:{},songs:[],idiomsAdded:[],artists:[],exDone:{},sessionPlans:{},lastBackup:0,lessonIndex:0}}
 var S=defState();
 try{var raw=localStorage.getItem(LS);if(raw){S=Object.assign(defState(),JSON.parse(raw))}}catch(e){console.error('Could not read legacy localStorage progress.',e)}
 var db=null,uid=null,sample=null,saveT=null,dirty=false,saving=false,where='navegador',apiKey='',timerHandle=null,timerRemaining=0;
@@ -477,7 +477,7 @@ function allWords(){
   (D.banks.collocations||[]).forEach(function(x){base.push({w:x.collocation,pos:'collocation',es:x.meaning,ex:x.example})});
   (D.banks['phrasal-verbs']||[]).forEach(function(x){base.push({w:x.verb,pos:'phrasal verb',es:x.meaning,ex:x.example})});
   D.idioms.forEach(function(x){base.push({w:x[0],pos:'idiom',es:x[2],ex:x[3]})});
-  var seen={};return base.concat(S.words).filter(function(x){var k=norm(x.w);if(seen[k])return false;seen[k]=true;return true});
+  var seen={};return base.concat(S.words||[]).filter(function(x){var k=norm(x.w);if(seen[k])return false;seen[k]=true;return true});
 }
 function cardState(w){return S.cards[w]||{box:1,due:todayStr(),dueDate:todayStr(),ease:2.5,interval:0,lapses:0,seen:0}}
 function grade(w,ok){
@@ -822,7 +822,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.id=
 setStatus();
 (async function(){
   try{await loadContent()}catch(contentError){console.error(contentError);$('#saveState').textContent=contentError.message;return}
-  S=await loadState(LS,defState);S.errors=S.errors||[];S.cards=S.cards||{};
+  S=await loadState(LS,defState);S.errors=S.errors||[];S.cards=S.cards||{};S.words=S.words||[];
   S.errors.forEach(function(error){if(!error.id){error.id='legacy'+Date.now()+Math.random().toString(36).slice(2,7);S.cards['error:'+error.id]=reviewItem({},1)}});
   P=S.profile||defState().profile;build();header();go('today');
   if(!S.startDate)S.startDate=todayStr();
