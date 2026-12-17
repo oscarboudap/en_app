@@ -130,6 +130,9 @@ function calcStreak(){
   while(studied(d)){n++;d=addDays(d,-1)}
   return n;
 }
+function studyDayCount(){
+  return Object.keys(S.days).filter(function(date){var stats=S.days[date];return !!(stats&&(stats.p>0||(stats.seconds||0)>0))}).length;
+}
 function header(){
   $('#hStreak').textContent=calcStreak()+(calcStreak()===1?' día':' días');
   $('#hPts').textContent=day().p+'/'+S.goal;
@@ -243,8 +246,8 @@ function rToday(){
    [['pet','Mascota'],['friend','Amigo/a o compañero/a con manías'],['sis','Familiar o pareja'],['food','Comida favorita']].map(function(f){return '<div><label class="lab" for="pf-'+f[0]+'">'+f[1]+'</label><input id="pf-'+f[0]+'" value="'+esc(P[f[0]])+'"></div>'}).join('')+
    '<div><label class="lab" for="pf-goal">Objetivo diario (puntos)</label><input id="pf-goal" type="number" min="20" max="500" value="'+S.goal+'"></div></div><div class="row" style="margin-top:12px"><button class="btn pri" data-act="saveProfile">Guardar perfil</button></div></div>';
   h+='<div class="card"><h3>Copia de seguridad</h3><p class="mut" style="margin:6px 0 12px">Tu progreso vive solo en este dispositivo. Descarga una copia de vez en cuando, o restáurala en otro móvil.</p><div class="row"><button class="btn" data-act="export">Descargar copia</button><button class="btn" data-act="import">Restaurar copia</button><input id="impf" type="file" accept="application/json,.json" hidden></div></div>';
-  var backupAge=S.lastBackup?Math.floor((Date.now()-S.lastBackup)/86400000):99;
-  if(backupAge>=7)h+='<div class="card note warn"><b>Recordatorio de copia</b><p>Han pasado '+(S.lastBackup?backupAge:'más de 7')+' días desde la última copia. Descárgala para proteger tu progreso.</p></div>';
+  var backupAge=Math.floor((Date.now()-S.lastBackup)/86400000);
+  if(backupAge>=7&&studyDayCount()>=7)h+='<div class="card note warn"><b>Recordatorio de copia</b><p>Han pasado '+backupAge+' días desde la última copia. Descárgala para proteger tu progreso.</p></div>';
   h+='</div>';
   $('#p-today').innerHTML=h;
 }
@@ -716,7 +719,7 @@ document.addEventListener('click',async function(e){
   var act=a.dataset.act,v=a.dataset.v;
   switch(act){
   case 'export':{try{var backup=Object.assign({},S,{lastBackup:Date.now()}),blob=new Blob([JSON.stringify(backup)],{type:'application/json'});var u=URL.createObjectURL(blob);var an=document.createElement('a');an.href=u;an.download='english-setlist-'+todayStr()+'.json';document.body.appendChild(an);an.click();an.remove();S.lastBackup=backup.lastBackup;save();setTimeout(function(){URL.revokeObjectURL(u)},4000);toast('Copia descargada')}catch(er){console.error(er);toast('No se pudo descargar')}break}
-  case 'import':{var f=$('#impf');f.onchange=function(){var fl=f.files&&f.files[0];if(!fl)return;var rd=new FileReader();rd.onload=function(){try{var o=JSON.parse(rd.result);if(!o||typeof o!=='object'||!o.days)throw 0;S=Object.assign(defState(),o);P=S.profile;build();save();header();go('today');toast('Copia restaurada')}catch(er){toast('Ese archivo no es una copia válida')}};rd.readAsText(fl)};f.click();break}
+  case 'import':{var f=$('#impf');f.onchange=function(){var fl=f.files&&f.files[0];if(!fl)return;var rd=new FileReader();rd.onload=function(){try{var o=JSON.parse(rd.result);if(!o||typeof o!=='object'||!o.days)throw 0;S=Object.assign(defState(),o);if(!S.lastBackup)S.lastBackup=Date.now();P=S.profile;build();save();header();go('today');toast('Copia restaurada')}catch(er){toast('Ese archivo no es una copia válida')}};rd.readAsText(fl)};f.click();break}
   case 'tab':go(a.dataset.t);break;
   case 'gradeGrammar':{var grammarId=a.dataset.id,grammarItem=D.gram.filter(function(g){return g.id===grammarId})[0];if(grammarItem){var grammarKey='grammar:'+grammarId,qg=parseInt(a.dataset.q,10),gday=day(),topic=grammarItem.title;S.cards[grammarKey]=reviewItem(S.cards[grammarKey]||{},qg);gday.topicAttempts[topic]=(gday.topicAttempts[topic]||0)+1;if(qg>=3)gday.topicCorrect[topic]=(gday.topicCorrect[topic]||0)+1;else recErr('grammar · '+topic,topic,'','Revisit the rule and examples');save();rGram()}break}
   case 'gradeError':{var errorId=a.dataset.id,errorKey='error:'+errorId;S.cards[errorKey]=reviewItem(S.cards[errorKey]||{},parseInt(a.dataset.q,10));save();rToday();break}
@@ -823,6 +826,7 @@ setStatus();
 (async function(){
   try{await loadContent()}catch(contentError){console.error(contentError);$('#saveState').textContent=contentError.message;return}
   S=await loadState(LS,defState);S.errors=S.errors||[];S.cards=S.cards||{};S.words=S.words||[];
+  if(!Number.isFinite(S.lastBackup)||S.lastBackup<=0){S.lastBackup=Date.now();save()}
   S.errors.forEach(function(error){if(!error.id){error.id='legacy'+Date.now()+Math.random().toString(36).slice(2,7);S.cards['error:'+error.id]=reviewItem({},1)}});
   P=S.profile||defState().profile;build();header();go('today');
   if(!S.startDate)S.startDate=todayStr();
