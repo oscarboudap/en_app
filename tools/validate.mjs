@@ -14,7 +14,9 @@ const minimumCounts = {
   'multiple-choice-cloze': 120,
   'word-formation': 120,
   'writing-prompts': 120,
-  'grammar-lessons': 100
+  'grammar-lessons': 100,
+  'listening-texts': 100,
+  dictations: 100
 };
 const sentenceFields = new Set(['text', 'sentence', 's', 'prompt', 'example', 'es']);
 const failures = [];
@@ -159,7 +161,7 @@ function validateAnswers(name, item, file) {
       return;
     }
     const words = item.text.trim().split(/\s+/).length;
-    if (words < 80 || words > 200) fail(file, `${item.id} has ${words} words; expected 80-200`);
+    if (words < 100 || words > 200) fail(file, `${item.id} has ${words} words; expected 100-200`);
     if (!Array.isArray(item.questions) || item.questions.length < 3 || item.questions.length > 5) {
       fail(file, `${item.id} must have 3-5 comprehension questions`);
       return;
@@ -190,7 +192,8 @@ function validateAnswers(name, item, file) {
       return;
     }
     const sentences = item.text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)?.filter(sentence => sentence.trim()) || [];
-    if (sentences.length < 1 || sentences.length > 2) fail(file, `${item.id} must contain 1-2 sentences`);
+    if (sentences.length !== 2) fail(file, `${item.id} must contain exactly two sentences`);
+    if (typeof item.focus !== 'string' || !item.focus.trim()) fail(file, `${item.id} has no language focus`);
   }
 }
 

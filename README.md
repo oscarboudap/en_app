@@ -24,6 +24,8 @@ Learning bank files use a top-level `schemaVersion`, a `schema` description and 
 
 The grammar course contains 100 lessons linked to the 36-month roadmap. Each lesson includes a short English explanation, a Spanish-speaker error note, examples, and two answer-keyed exercises; the Grammar screen can be filtered by roadmap month.
 
+The listening bank contains 100 texts of 100-200 words with four multiple-choice comprehension questions each. The 100 dictations contain exactly two sentences and label their listening focus, including connectors, inversion and English word stress.
+
 ## Progress and AI
 
 Progress is stored in IndexedDB and legacy `english-setlist-v1` localStorage data is migrated on first load. JSON backups are managed from Hoy; the API key is stored separately in IndexedDB and is not included in exports. AI requests go directly from the browser to Anthropic only after the learner saves a key in Ajustes. The app remains usable without the key.

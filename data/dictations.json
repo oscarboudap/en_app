@@ -1,109 +1,610 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "schema": {
     "id": "string",
     "text": "string",
+    "focus": "string",
     "level": "B2 | C1 | C2"
   },
   "items": [
     {
       "id": "d1",
-      "text": "Although the weather was awful, the outdoor concert went ahead as planned.",
-      "level": "B2"
+      "text": "Although the weather was awful, the outdoor concert went ahead as planned. Nevertheless, the organisers kept the performers informed.",
+      "level": "B2",
+      "focus": "concession connectors"
     },
     {
       "id": "d2",
-      "text": "By the time we arrived, the last seats had already been taken.",
-      "level": "B2"
+      "text": "By the time we arrived, the last seats had already been taken. Consequently, they had to wait for the next available train.",
+      "level": "B2",
+      "focus": "time connectors"
     },
     {
       "id": "d3",
-      "text": "If you had told me earlier, I could have helped you prepare.",
-      "level": "B2"
+      "text": "If you had told me earlier, I could have helped you prepare. Otherwise, the team would have struggled to meet the deadline.",
+      "level": "B2",
+      "focus": "third conditional"
     },
     {
       "id": "d4",
-      "text": "She tends to put off difficult tasks until the very last minute.",
-      "level": "B2"
+      "text": "She tends to put off difficult tasks until the very last minute. In the end, she completed the task before the office closed.",
+      "level": "B2",
+      "focus": "phrasal verbs"
     },
     {
       "id": "d5",
-      "text": "Not only did the team win, but they also broke the league record.",
-      "level": "B2"
+      "text": "Not only did the team win, but they also broke the league record. Only after the vote did the chair explain the decision.",
+      "level": "B2",
+      "focus": "inversion"
     },
     {
       "id": "d6",
-      "text": "The museum is worth visiting, especially if you are interested in local history.",
-      "level": "B2"
+      "text": "The museum is worth visiting, especially if you are interested in local history. The researcher whose notes were missing contacted the archive.",
+      "level": "B2",
+      "focus": "relative clauses"
     },
     {
       "id": "d7",
-      "text": "I would rather walk home than wait another hour for the bus.",
-      "level": "B2"
+      "text": "I would rather walk home than wait another hour for the bus. The final report was carefully prepared for the public.",
+      "level": "B2",
+      "focus": "contrastive stress"
     },
     {
       "id": "d8",
-      "text": "We were surprised by how quickly the situation changed.",
-      "level": "C1"
+      "text": "We were surprised by how quickly the situation changed. The more closely we listened, the clearer the contrast became.",
+      "level": "C1",
+      "focus": "comparison"
     },
     {
       "id": "d9",
-      "text": "The more carefully you listen, the easier the details become to recognise.",
-      "level": "C1"
+      "text": "The more carefully you listen, the easier the details become to recognise. By then, the committee had already reviewed the evidence.",
+      "level": "C1",
+      "focus": "past perfect"
     },
     {
       "id": "d10",
-      "text": "He apologised for being late and promised it would not happen again.",
-      "level": "C1"
+      "text": "He apologised for being late and promised it would not happen again. She is interested in learning how the system works.",
+      "level": "C1",
+      "focus": "gerund after a preposition"
     },
     {
       "id": "d11",
-      "text": "Despite having little experience, she handled the interview confidently.",
-      "level": "C1"
+      "text": "Despite having little experience, she handled the interview confidently. In spite of the delay, the visitors remained patient.",
+      "level": "C1",
+      "focus": "concession with despite"
     },
     {
       "id": "d12",
-      "text": "It is essential that every applicant complete the form before Friday.",
-      "level": "C1"
+      "text": "It is essential that every applicant complete the form before Friday. The panel recommended that every applicant complete the form.",
+      "level": "C1",
+      "focus": "mandative subjunctive"
     },
     {
       "id": "d13",
-      "text": "They have been renovating the old theatre since the beginning of spring.",
-      "level": "C1"
+      "text": "They have been renovating the old theatre since the beginning of spring. They have been renovating the theatre since early spring.",
+      "level": "C1",
+      "focus": "present perfect duration"
     },
     {
       "id": "d14",
-      "text": "Rarely have I heard such a convincing explanation of the problem.",
-      "level": "C1"
+      "text": "Rarely have I heard such a convincing explanation of the problem. Rarely have I heard such a convincing explanation.",
+      "level": "C1",
+      "focus": "negative inversion"
     },
     {
       "id": "d15",
-      "text": "We had barely started dinner when the doorbell rang.",
-      "level": "C2"
+      "text": "We had barely started dinner when the doorbell rang. We had barely started dinner when the doorbell rang.",
+      "level": "C2",
+      "focus": "past perfect with barely"
     },
     {
       "id": "d16",
-      "text": "The report highlights several issues that deserve further investigation.",
-      "level": "C2"
+      "text": "The report highlights several issues that deserve further investigation. The findings deserve further investigation before publication.",
+      "level": "C2",
+      "focus": "academic vocabulary"
     },
     {
       "id": "d17",
-      "text": "Unless we leave now, we will miss the beginning of the performance.",
-      "level": "C2"
+      "text": "Unless we leave now, we will miss the beginning of the performance. Unless we leave now, we will miss the beginning.",
+      "level": "C2",
+      "focus": "unless condition"
     },
     {
       "id": "d18",
-      "text": "Her latest novel explores the impact of technology on family life.",
-      "level": "C2"
+      "text": "Her latest novel explores the impact of technology on family life. Please record the new permit before you issue it.",
+      "level": "C2",
+      "focus": "word stress: REcord (noun) / reCORD (verb)"
     },
     {
       "id": "d19",
-      "text": "Having reviewed the evidence, the panel reached a unanimous decision.",
-      "level": "C2"
+      "text": "Having reviewed the evidence, the panel reached a unanimous decision. Having reviewed the evidence, the panel reached a decision.",
+      "level": "C2",
+      "focus": "participle clauses"
     },
     {
       "id": "d20",
-      "text": "What matters most is that everyone has an opportunity to contribute.",
+      "text": "What matters most is that everyone has an opportunity to contribute. What matters most is that everyone can contribute.",
+      "level": "C2",
+      "focus": "cleft sentences"
+    },
+    {
+      "id": "d21",
+      "text": "Although the forecast for identity, family and changing relationships was uncertain, the organisers kept the event open. As a result, visitors checked for updates before setting out, which is also relevant to discussions of identity, family and changing relationships.",
+      "focus": "concession connectors",
+      "level": "B2"
+    },
+    {
+      "id": "d22",
+      "text": "Rarely have researchers observed such a rapid change in identity, family and changing relationships. Only after the review did they identify its main cause, which is also relevant to discussions of identity, family and changing relationships.",
+      "focus": "negative inversion",
+      "level": "B2"
+    },
+    {
+      "id": "d23",
+      "text": "The committee kept a record of the permits it had issued. Staff will record each new request before the deadline, which is also relevant to discussions of identity, family and changing relationships.",
+      "focus": "word stress: REcord / reCORD",
+      "level": "B2"
+    },
+    {
+      "id": "d24",
+      "text": "By the time the exhibition opened, the team had finished its safety checks. As soon as the doors closed, the curator began counting visitors, which is also relevant to discussions of learning strategies and memory.",
+      "focus": "time connectors",
+      "level": "B2"
+    },
+    {
+      "id": "d25",
+      "text": "If the council had acted earlier, the repairs would have cost less. Unless the rain stops, the outdoor rehearsal will move indoors, which is also relevant to discussions of learning strategies and memory.",
+      "focus": "conditional forms",
+      "level": "B2"
+    },
+    {
+      "id": "d26",
+      "text": "The first survey measured cost, whereas the second focused on access. The team changed the timetable, not the location, which is also relevant to discussions of biodiversity and ecosystem balance.",
+      "focus": "contrastive stress",
+      "level": "B2"
+    },
+    {
+      "id": "d27",
+      "text": "Not until the final figures arrived did researchers publish their report. At no point did they claim that the results applied to everyone, which is also relevant to discussions of biodiversity and ecosystem balance.",
+      "focus": "restrictive inversion",
+      "level": "B2"
+    },
+    {
+      "id": "d28",
+      "text": "The panel agreed to reconsider the proposal after hearing from residents. They avoided making a decision before the evidence was complete, which is also relevant to discussions of privacy, algorithms and digital consent.",
+      "focus": "gerund and infinitive patterns",
+      "level": "B2"
+    },
+    {
+      "id": "d29",
+      "text": "The permit was displayed beside the entrance to the building. The council will permit late applications only in exceptional cases, which is also relevant to discussions of privacy, algorithms and digital consent.",
+      "focus": "word stress: PERmit / perMIT",
+      "level": "B2"
+    },
+    {
+      "id": "d30",
+      "text": "The archive, which reopened last month, has extended its weekend hours. Visitors whose tickets were booked online can enter through the side door, which is also relevant to discussions of career transitions and meaningful work.",
+      "focus": "relative clauses",
+      "level": "B2"
+    },
+    {
+      "id": "d31",
+      "text": "The chair said the figures would be checked again the following week. She explained that the revised timetable had already been sent to staff, which is also relevant to discussions of career transitions and meaningful work.",
+      "focus": "reported speech",
+      "level": "B2"
+    },
+    {
+      "id": "d32",
+      "text": "Despite having limited funds, the group repaired the community hall. Although the work took longer than expected, the building reopened in May, which is also relevant to discussions of career transitions and meaningful work.",
+      "focus": "concession with despite",
+      "level": "B2"
+    },
+    {
+      "id": "d33",
+      "text": "The adviser recommended that each applicant provide two references. The board insisted that the records be kept for five years, which is also relevant to discussions of food systems, tradition and nutrition.",
+      "focus": "mandative subjunctive",
+      "level": "B2"
+    },
+    {
+      "id": "d34",
+      "text": "The lights are still on, so someone must be working upstairs. They might have missed the last announcement because of the noise, which is also relevant to discussions of food systems, tradition and nutrition.",
+      "focus": "past modal deduction",
+      "level": "B2"
+    },
+    {
+      "id": "d35",
+      "text": "The object was placed beside the catalogue for inspection. Several residents object to closing the library on Saturdays, which is also relevant to discussions of urban design and liveable neighbourhoods.",
+      "focus": "word stress: OBject / obJECT",
+      "level": "B2"
+    },
+    {
+      "id": "d36",
+      "text": "Having checked the measurements, the engineers approved the design. Built with locally sourced stone, the wall should last for decades, which is also relevant to discussions of urban design and liveable neighbourhoods.",
+      "focus": "participle clauses",
+      "level": "B2"
+    },
+    {
+      "id": "d37",
+      "text": "By next June, the team will have completed its three-year survey. At this time tomorrow, staff will be meeting the new volunteers, which is also relevant to discussions of responsible travel and local economies.",
+      "focus": "future perfect and continuous",
+      "level": "B2"
+    },
+    {
+      "id": "d38",
+      "text": "The sample was small; nevertheless, the findings were worth discussing. Furthermore, researchers published their methods alongside the results, which is also relevant to discussions of responsible travel and local economies.",
+      "focus": "discourse connectors",
+      "level": "B2"
+    },
+    {
+      "id": "d39",
+      "text": "The present arrangement will remain in place until the review ends. The director will present the revised plan at tomorrow's meeting, which is also relevant to discussions of scientific discovery and public responsibility.",
+      "focus": "word stress: PREsent / preSENT",
+      "level": "C1"
+    },
+    {
+      "id": "d40",
+      "text": "What surprised the reviewers was how quickly the costs had risen. It was local volunteers who suggested the simpler design, which is also relevant to discussions of scientific discovery and public responsibility.",
+      "focus": "cleft sentences",
+      "level": "C1"
+    },
+    {
+      "id": "d41",
+      "text": "Although the forecast for public policy and civic participation was uncertain, the organisers kept the event open. As a result, visitors checked for updates before setting out, which is also relevant to discussions of public policy and civic participation.",
+      "focus": "concession connectors",
+      "level": "C1"
+    },
+    {
+      "id": "d42",
+      "text": "Rarely have researchers observed such a rapid change in public policy and civic participation. Only after the review did they identify its main cause, which is also relevant to discussions of public policy and civic participation.",
+      "focus": "negative inversion",
+      "level": "C1"
+    },
+    {
+      "id": "d43",
+      "text": "The committee kept a record of the permits it had issued. Staff will record each new request before the deadline, which is also relevant to discussions of public policy and civic participation.",
+      "focus": "word stress: REcord / reCORD",
+      "level": "C1"
+    },
+    {
+      "id": "d44",
+      "text": "By the time the exhibition opened, the team had finished its safety checks. As soon as the doors closed, the curator began counting visitors, which is also relevant to discussions of personal finance and consumer influence.",
+      "focus": "time connectors",
+      "level": "C1"
+    },
+    {
+      "id": "d45",
+      "text": "If the council had acted earlier, the repairs would have cost less. Unless the rain stops, the outdoor rehearsal will move indoors, which is also relevant to discussions of personal finance and consumer influence.",
+      "focus": "conditional forms",
+      "level": "C1"
+    },
+    {
+      "id": "d46",
+      "text": "The first survey measured cost, whereas the second focused on access. The team changed the timetable, not the location, which is also relevant to discussions of performing arts and cultural investment.",
+      "focus": "contrastive stress",
+      "level": "C1"
+    },
+    {
+      "id": "d47",
+      "text": "Not until the final figures arrived did researchers publish their report. At no point did they claim that the results applied to everyone, which is also relevant to discussions of performing arts and cultural investment.",
+      "focus": "restrictive inversion",
+      "level": "C1"
+    },
+    {
+      "id": "d48",
+      "text": "The panel agreed to reconsider the proposal after hearing from residents. They avoided making a decision before the evidence was complete, which is also relevant to discussions of news ecosystems and evaluating evidence.",
+      "focus": "gerund and infinitive patterns",
+      "level": "C1"
+    },
+    {
+      "id": "d49",
+      "text": "The permit was displayed beside the entrance to the building. The council will permit late applications only in exceptional cases, which is also relevant to discussions of news ecosystems and evaluating evidence.",
+      "focus": "word stress: PERmit / perMIT",
+      "level": "C1"
+    },
+    {
+      "id": "d50",
+      "text": "The archive, which reopened last month, has extended its weekend hours. Visitors whose tickets were booked online can enter through the side door, which is also relevant to discussions of migration stories and multiple identities.",
+      "focus": "relative clauses",
+      "level": "C1"
+    },
+    {
+      "id": "d51",
+      "text": "The chair said the figures would be checked again the following week. She explained that the revised timetable had already been sent to staff, which is also relevant to discussions of migration stories and multiple identities.",
+      "focus": "reported speech",
+      "level": "C1"
+    },
+    {
+      "id": "d52",
+      "text": "Despite having limited funds, the group repaired the community hall. Although the work took longer than expected, the building reopened in May, which is also relevant to discussions of migration stories and multiple identities.",
+      "focus": "concession with despite",
+      "level": "C1"
+    },
+    {
+      "id": "d53",
+      "text": "The adviser recommended that each applicant provide two references. The board insisted that the records be kept for five years, which is also relevant to discussions of healthy ageing and medical communication.",
+      "focus": "mandative subjunctive",
+      "level": "C1"
+    },
+    {
+      "id": "d54",
+      "text": "The lights are still on, so someone must be working upstairs. They might have missed the last announcement because of the noise, which is also relevant to discussions of healthy ageing and medical communication.",
+      "focus": "past modal deduction",
+      "level": "C1"
+    },
+    {
+      "id": "d55",
+      "text": "The object was placed beside the catalogue for inspection. Several residents object to closing the library on Saturdays, which is also relevant to discussions of justice, rehabilitation and legal safeguards.",
+      "focus": "word stress: OBject / obJECT",
+      "level": "C1"
+    },
+    {
+      "id": "d56",
+      "text": "Having checked the measurements, the engineers approved the design. Built with locally sourced stone, the wall should last for decades, which is also relevant to discussions of justice, rehabilitation and legal safeguards.",
+      "focus": "participle clauses",
+      "level": "C1"
+    },
+    {
+      "id": "d57",
+      "text": "By next June, the team will have completed its three-year survey. At this time tomorrow, staff will be meeting the new volunteers, which is also relevant to discussions of wildlife protection and conservation trade-offs.",
+      "focus": "future perfect and continuous",
+      "level": "C1"
+    },
+    {
+      "id": "d58",
+      "text": "The sample was small; nevertheless, the findings were worth discussing. Furthermore, researchers published their methods alongside the results, which is also relevant to discussions of wildlife protection and conservation trade-offs.",
+      "focus": "discourse connectors",
+      "level": "C1"
+    },
+    {
+      "id": "d59",
+      "text": "The present arrangement will remain in place until the review ends. The director will present the revised plan at tomorrow's meeting, which is also relevant to discussions of educational access and social mobility.",
+      "focus": "word stress: PREsent / preSENT",
+      "level": "C1"
+    },
+    {
+      "id": "d60",
+      "text": "What surprised the reviewers was how quickly the costs had risen. It was local volunteers who suggested the simpler design, which is also relevant to discussions of educational access and social mobility.",
+      "focus": "cleft sentences",
+      "level": "C1"
+    },
+    {
+      "id": "d61",
+      "text": "Although the forecast for transport innovation and the future of mobility was uncertain, the organisers kept the event open. As a result, visitors checked for updates before setting out, which is also relevant to discussions of transport innovation and the future of mobility.",
+      "focus": "concession connectors",
+      "level": "C1"
+    },
+    {
+      "id": "d62",
+      "text": "Rarely have researchers observed such a rapid change in transport innovation and the future of mobility. Only after the review did they identify its main cause, which is also relevant to discussions of transport innovation and the future of mobility.",
+      "focus": "negative inversion",
+      "level": "C1"
+    },
+    {
+      "id": "d63",
+      "text": "The committee kept a record of the permits it had issued. Staff will record each new request before the deadline, which is also relevant to discussions of transport innovation and the future of mobility.",
+      "focus": "word stress: REcord / reCORD",
+      "level": "C1"
+    },
+    {
+      "id": "d64",
+      "text": "By the time the exhibition opened, the team had finished its safety checks. As soon as the doors closed, the curator began counting visitors, which is also relevant to discussions of historical memory and competing accounts.",
+      "focus": "time connectors",
+      "level": "C1"
+    },
+    {
+      "id": "d65",
+      "text": "If the council had acted earlier, the repairs would have cost less. Unless the rain stops, the outdoor rehearsal will move indoors, which is also relevant to discussions of historical memory and competing accounts.",
+      "focus": "conditional forms",
+      "level": "C1"
+    },
+    {
+      "id": "d66",
+      "text": "The first survey measured cost, whereas the second focused on access. The team changed the timetable, not the location, which is also relevant to discussions of workplace culture and psychological safety.",
+      "focus": "contrastive stress",
+      "level": "C1"
+    },
+    {
+      "id": "d67",
+      "text": "Not until the final figures arrived did researchers publish their report. At no point did they claim that the results applied to everyone, which is also relevant to discussions of workplace culture and psychological safety.",
+      "focus": "restrictive inversion",
+      "level": "C1"
+    },
+    {
+      "id": "d68",
+      "text": "The panel agreed to reconsider the proposal after hearing from residents. They avoided making a decision before the evidence was complete, which is also relevant to discussions of language contact and multilingual communities.",
+      "focus": "gerund and infinitive patterns",
+      "level": "C1"
+    },
+    {
+      "id": "d69",
+      "text": "The permit was displayed beside the entrance to the building. The council will permit late applications only in exceptional cases, which is also relevant to discussions of language contact and multilingual communities.",
+      "focus": "word stress: PERmit / perMIT",
+      "level": "C1"
+    },
+    {
+      "id": "d70",
+      "text": "The archive, which reopened last month, has extended its weekend hours. Visitors whose tickets were booked online can enter through the side door, which is also relevant to discussions of public architecture and contested space.",
+      "focus": "relative clauses",
+      "level": "C1"
+    },
+    {
+      "id": "d71",
+      "text": "The chair said the figures would be checked again the following week. She explained that the revised timetable had already been sent to staff, which is also relevant to discussions of public architecture and contested space.",
+      "focus": "reported speech",
+      "level": "C1"
+    },
+    {
+      "id": "d72",
+      "text": "Despite having limited funds, the group repaired the community hall. Although the work took longer than expected, the building reopened in May, which is also relevant to discussions of public architecture and contested space.",
+      "focus": "concession with despite",
+      "level": "C1"
+    },
+    {
+      "id": "d73",
+      "text": "The adviser recommended that each applicant provide two references. The board insisted that the records be kept for five years, which is also relevant to discussions of climate adaptation and resilient infrastructure.",
+      "focus": "mandative subjunctive",
+      "level": "C1"
+    },
+    {
+      "id": "d74",
+      "text": "The lights are still on, so someone must be working upstairs. They might have missed the last announcement because of the noise, which is also relevant to discussions of climate adaptation and resilient infrastructure.",
+      "focus": "past modal deduction",
+      "level": "C1"
+    },
+    {
+      "id": "d75",
+      "text": "The object was placed beside the catalogue for inspection. Several residents object to closing the library on Saturdays, which is also relevant to discussions of philosophical arguments about knowledge.",
+      "focus": "word stress: OBject / obJECT",
+      "level": "C2"
+    },
+    {
+      "id": "d76",
+      "text": "Having checked the measurements, the engineers approved the design. Built with locally sourced stone, the wall should last for decades, which is also relevant to discussions of philosophical arguments about knowledge.",
+      "focus": "participle clauses",
+      "level": "C2"
+    },
+    {
+      "id": "d77",
+      "text": "By next June, the team will have completed its three-year survey. At this time tomorrow, staff will be meeting the new volunteers, which is also relevant to discussions of international institutions and shared responsibility.",
+      "focus": "future perfect and continuous",
+      "level": "C2"
+    },
+    {
+      "id": "d78",
+      "text": "The sample was small; nevertheless, the findings were worth discussing. Furthermore, researchers published their methods alongside the results, which is also relevant to discussions of international institutions and shared responsibility.",
+      "focus": "discourse connectors",
+      "level": "C2"
+    },
+    {
+      "id": "d79",
+      "text": "The present arrangement will remain in place until the review ends. The director will present the revised plan at tomorrow's meeting, which is also relevant to discussions of online identity and the boundaries of self.",
+      "focus": "word stress: PREsent / preSENT",
+      "level": "C2"
+    },
+    {
+      "id": "d80",
+      "text": "What surprised the reviewers was how quickly the costs had risen. It was local volunteers who suggested the simpler design, which is also relevant to discussions of online identity and the boundaries of self.",
+      "focus": "cleft sentences",
+      "level": "C2"
+    },
+    {
+      "id": "d81",
+      "text": "Although the forecast for ambiguity, humour and interpretation was uncertain, the organisers kept the event open. As a result, visitors checked for updates before setting out, which is also relevant to discussions of ambiguity, humour and interpretation.",
+      "focus": "concession connectors",
+      "level": "C2"
+    },
+    {
+      "id": "d82",
+      "text": "Rarely have researchers observed such a rapid change in ambiguity, humour and interpretation. Only after the review did they identify its main cause, which is also relevant to discussions of ambiguity, humour and interpretation.",
+      "focus": "negative inversion",
+      "level": "C2"
+    },
+    {
+      "id": "d83",
+      "text": "The committee kept a record of the permits it had issued. Staff will record each new request before the deadline, which is also relevant to discussions of ambiguity, humour and interpretation.",
+      "focus": "word stress: REcord / reCORD",
+      "level": "C2"
+    },
+    {
+      "id": "d84",
+      "text": "By the time the exhibition opened, the team had finished its safety checks. As soon as the doors closed, the curator began counting visitors, which is also relevant to discussions of art criticism and the limits of interpretation.",
+      "focus": "time connectors",
+      "level": "C2"
+    },
+    {
+      "id": "d85",
+      "text": "If the council had acted earlier, the repairs would have cost less. Unless the rain stops, the outdoor rehearsal will move indoors, which is also relevant to discussions of art criticism and the limits of interpretation.",
+      "focus": "conditional forms",
+      "level": "C2"
+    },
+    {
+      "id": "d86",
+      "text": "The first survey measured cost, whereas the second focused on access. The team changed the timetable, not the location, which is also relevant to discussions of rhetoric, persuasion and public speech.",
+      "focus": "contrastive stress",
+      "level": "C2"
+    },
+    {
+      "id": "d87",
+      "text": "Not until the final figures arrived did researchers publish their report. At no point did they claim that the results applied to everyone, which is also relevant to discussions of rhetoric, persuasion and public speech.",
+      "focus": "restrictive inversion",
+      "level": "C2"
+    },
+    {
+      "id": "d88",
+      "text": "The panel agreed to reconsider the proposal after hearing from residents. They avoided making a decision before the evidence was complete, which is also relevant to discussions of crisis communication and decision-making.",
+      "focus": "gerund and infinitive patterns",
+      "level": "C2"
+    },
+    {
+      "id": "d89",
+      "text": "The permit was displayed beside the entrance to the building. The council will permit late applications only in exceptional cases, which is also relevant to discussions of crisis communication and decision-making.",
+      "focus": "word stress: PERmit / perMIT",
+      "level": "C2"
+    },
+    {
+      "id": "d90",
+      "text": "The archive, which reopened last month, has extended its weekend hours. Visitors whose tickets were booked online can enter through the side door, which is also relevant to discussions of academic argument and disciplinary voice.",
+      "focus": "relative clauses",
+      "level": "C2"
+    },
+    {
+      "id": "d91",
+      "text": "The chair said the figures would be checked again the following week. She explained that the revised timetable had already been sent to staff, which is also relevant to discussions of academic argument and disciplinary voice.",
+      "focus": "reported speech",
+      "level": "C2"
+    },
+    {
+      "id": "d92",
+      "text": "Despite having limited funds, the group repaired the community hall. Although the work took longer than expected, the building reopened in May, which is also relevant to discussions of academic argument and disciplinary voice.",
+      "focus": "concession with despite",
+      "level": "C2"
+    },
+    {
+      "id": "d93",
+      "text": "The adviser recommended that each applicant provide two references. The board insisted that the records be kept for five years, which is also relevant to discussions of moral dilemmas in technology and medicine.",
+      "focus": "mandative subjunctive",
+      "level": "C2"
+    },
+    {
+      "id": "d94",
+      "text": "The lights are still on, so someone must be working upstairs. They might have missed the last announcement because of the noise, which is also relevant to discussions of moral dilemmas in technology and medicine.",
+      "focus": "past modal deduction",
+      "level": "C2"
+    },
+    {
+      "id": "d95",
+      "text": "The object was placed beside the catalogue for inspection. Several residents object to closing the library on Saturdays, which is also relevant to discussions of cultural memory and the reinterpretation of history.",
+      "focus": "word stress: OBject / obJECT",
+      "level": "C2"
+    },
+    {
+      "id": "d96",
+      "text": "Having checked the measurements, the engineers approved the design. Built with locally sourced stone, the wall should last for decades, which is also relevant to discussions of cultural memory and the reinterpretation of history.",
+      "focus": "participle clauses",
+      "level": "C2"
+    },
+    {
+      "id": "d97",
+      "text": "By next June, the team will have completed its three-year survey. At this time tomorrow, staff will be meeting the new volunteers, which is also relevant to discussions of evidence, uncertainty and responsible claims.",
+      "focus": "future perfect and continuous",
+      "level": "C2"
+    },
+    {
+      "id": "d98",
+      "text": "The sample was small; nevertheless, the findings were worth discussing. Furthermore, researchers published their methods alongside the results, which is also relevant to discussions of evidence, uncertainty and responsible claims.",
+      "focus": "discourse connectors",
+      "level": "C2"
+    },
+    {
+      "id": "d99",
+      "text": "The present arrangement will remain in place until the review ends. The director will present the revised plan at tomorrow's meeting, which is also relevant to discussions of mastery: adapting English to audience and purpose.",
+      "focus": "word stress: PREsent / preSENT",
+      "level": "C2"
+    },
+    {
+      "id": "d100",
+      "text": "What surprised the reviewers was how quickly the costs had risen. It was local volunteers who suggested the simpler design, which is also relevant to discussions of mastery: adapting English to audience and purpose.",
+      "focus": "cleft sentences",
       "level": "C2"
     }
   ]
